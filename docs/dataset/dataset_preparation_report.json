@@ -1,0 +1,49 @@
+{
+  "original_image_count": 764,
+  "original_annotation_count": 764,
+  "original_object_count": 1451,
+  "original_class_distribution": {
+    "With Helmet": 962,
+    "Without Helmet": 489
+  },
+  "repaired_boxes": 17,
+  "excluded_empty_annotations": [
+    "BikesHelmets35",
+    "BikesHelmets459",
+    "BikesHelmets735"
+  ],
+  "resulting_image_count": 761,
+  "resulting_object_count": 1451,
+  "split_counts": {
+    "train": 532,
+    "val": 152,
+    "test": 77
+  },
+  "split_class_distribution": {
+    "train": {
+      "With Helmet": 664,
+      "Without Helmet": 344
+    },
+    "val": {
+      "With Helmet": 216,
+      "Without Helmet": 85
+    },
+    "test": {
+      "Without Helmet": 60,
+      "With Helmet": 82
+    }
+  },
+  "missing_pairs": [],
+  "validation_errors": [],
+  "conversion_errors": [],
+  "random_seed": 42,
+  "class_mapping": {
+    "With Helmet": 0,
+    "Without Helmet": 1
+  },
+  "excluded_empty_stems": [
+    "BikesHelmets35",
+    "BikesHelmets459",
+    "BikesHelmets735"
+  ]
+}
