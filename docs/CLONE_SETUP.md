@@ -20,10 +20,10 @@ npm.cmd --version
 
 ## 2. Clone
 
-Copy the actual repository URL from its GitHub Code button. Replace `<repository-url>` below; it is a placeholder, not an executable URL.
+Clone the project repository using this exact command:
 
 ```powershell
-git clone <repository-url> Zunoor-FYP-Helmet-Detection-System
+git clone https://github.com/ZunoorAhmad/Automated-Helmet-Detection-System.git Zunoor-FYP-Helmet-Detection-System
 Set-Location .\Zunoor-FYP-Helmet-Detection-System
 ```
 
