@@ -1,0 +1,58 @@
+{
+  "python": {
+    "passed": 79,
+    "failed": 0,
+    "warnings": 2
+  },
+  "playwright": {
+    "passed": 6,
+    "failed": 0
+  },
+  "frontend_build": "passed",
+  "backend_port": 8001,
+  "frontend_port": 5173,
+  "live_model_info": {
+    "architecture": "Ultralytics YOLO11n",
+    "checkpoint": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/best.pt",
+    "inference_size": 640,
+    "selected_final_model": true,
+    "classes": {
+      "0": "With Helmet",
+      "1": "Without Helmet"
+    },
+    "training": {
+      "epochs": 87,
+      "best_epoch": 67,
+      "device": "Tesla T4 GPU 0",
+      "image_size": 640,
+      "batch": 54,
+      "seed": 42
+    },
+    "dataset": {
+      "name": "Bike Helmets Detection",
+      "url": "https://www.kaggle.com/datasets/brendan45774/bike-helmets-detection",
+      "credit": "MakeML"
+    }
+  },
+  "protected_files_unchanged": 1173,
+  "physical_webcam": "verified in Tkinter and headed Chrome; sampled frames returned zero detections",
+  "integration_changed_files": [
+    "src/helmet_detection.py",
+    "backend/main.py",
+    "scripts/run_helmet_demo.py",
+    "frontend/src/App.jsx",
+    "frontend/index.html",
+    "tests/test_helmet_detection.py",
+    "tests/test_web_backend.py",
+    "frontend/tests/web.spec.js",
+    ".gitignore",
+    "README.md",
+    "RUN_GUIDE.md",
+    "docs/FINAL_PROJECT_STATUS.md",
+    "docs/application_verification/cpu_performance.json",
+    "docs/application_verification/desktop_camera.json",
+    "docs/application_verification/browser_camera.json",
+    "docs/application_verification/final_audit.json",
+    "docs/application_verification/integration_results.json"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\models\\experiments\\yolov8s_cloud_v2_20261229T213751Z_6846b928\\training\\weights\\best.pt",
+  "load_ms": 2455.1946000065072,
+  "warm_median_ms": 82.0879499988223,
+  "warm_mean_ms": 94.15089166759572,
+  "warm_samples": 12,
+  "PNG_Pillow_RGB_matches_OpenCV_BGR_to_RGB": true,
+  "direct_image_frame_predictions_exact_match": true,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "With Helmet",
+      "confidence": 0.8201176524162292,
+      "box": [
+        197.19207763671875,
+        101.95804595947266,
+        218.38424682617188,
+        124.43546295166016
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "With Helmet",
+      "confidence": 0.8153064250946045,
+      "box": [
+        67.40986633300781,
+        100.86304473876953,
+        87.07611846923828,
+        121.92058563232422
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "With Helmet",
+      "confidence": 0.7308783531188965,
+      "box": [
+        284.4906311035156,
+        106.82330322265625,
+        301.19317626953125,
+        124.9140853881836
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "Without Helmet",
+      "confidence": 0.5285885334014893,
+      "box": [
+        109.72786712646484,
+        102.72357177734375,
+        132.6589813232422,
+        124.55525207519531
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "With Helmet",
+      "confidence": 0.32819250226020813,
+      "box": [
+        260.7664794921875,
+        108.69595336914062,
+        276.5894775390625,
+        126.71902465820312
+      ]
+    }
+  ],
+  "note": "Validation image functional/performance test, not a new accuracy evaluation. load_ms includes checkpoint hash and first lazy Ultralytics import, excludes interpreter startup."
+}

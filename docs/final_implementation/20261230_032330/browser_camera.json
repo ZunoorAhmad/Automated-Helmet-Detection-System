@@ -1,0 +1,378 @@
+{
+  "model": {
+    "architecture": "Ultralytics YOLOv8s",
+    "model_id": "yolov8s",
+    "checkpoint_sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd",
+    "evaluation": {
+      "split": "held-out comparison",
+      "images": 75,
+      "precision": 0.7171001075476344,
+      "recall": 0.8218475073313782,
+      "ap50": 0.7828803198276932,
+      "ap50_95": 0.447006888611456
+    },
+    "checkpoint": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt",
+    "inference_size": 640,
+    "selected_final_model": true,
+    "classes": {
+      "0": "With Helmet",
+      "1": "Without Helmet"
+    },
+    "training": {
+      "epochs": 40,
+      "best_epoch": 30,
+      "device": "Tesla T4 GPU 0",
+      "image_size": 640,
+      "batch": 8,
+      "seed": 42
+    },
+    "dataset": {
+      "name": "Bike Helmets Detection",
+      "url": "https://www.kaggle.com/datasets/brendan45774/bike-helmets-detection",
+      "credit": "MakeML"
+    }
+  },
+  "sessions": [
+    {
+      "settings": {
+        "aspectRatio": 1.3333333333333333,
+        "brightness": 0,
+        "colorTemperature": 4000,
+        "contrast": 32,
+        "deviceId": "c2d3b08996bc3584fddcbef1b3a17b8aaf3132ed6ffb2190f070c36319ecae17",
+        "exposureCompensation": 0,
+        "exposureMode": "continuous",
+        "exposureTime": 312.5,
+        "facingMode": "user",
+        "frameRate": 30,
+        "groupId": "43402bbf46e85425c20225e81f6c75bcfb1f4ab398593e6317a34df721bcc95a",
+        "height": 480,
+        "resizeMode": "none",
+        "saturation": 64,
+        "sharpness": 0,
+        "whiteBalanceMode": "continuous",
+        "width": 640
+      },
+      "released": true
+    },
+    {
+      "settings": {
+        "aspectRatio": 1.3333333333333333,
+        "brightness": 0,
+        "colorTemperature": 4000,
+        "contrast": 32,
+        "deviceId": "c2d3b08996bc3584fddcbef1b3a17b8aaf3132ed6ffb2190f070c36319ecae17",
+        "exposureCompensation": 0,
+        "exposureMode": "continuous",
+        "exposureTime": 312.5,
+        "facingMode": "user",
+        "frameRate": 30,
+        "groupId": "43402bbf46e85425c20225e81f6c75bcfb1f4ab398593e6317a34df721bcc95a",
+        "height": 480,
+        "resizeMode": "none",
+        "saturation": 64,
+        "sharpness": 0,
+        "whiteBalanceMode": "continuous",
+        "width": 640
+      },
+      "released": true
+    }
+  ],
+  "frames": [
+    {
+      "at": 1863.7999999970198,
+      "http_ms": 152.39999999850988,
+      "capture_to_response_ms": 204.39999999850988,
+      "processing_ms": 141.8,
+      "detections": []
+    },
+    {
+      "at": 2040.5,
+      "http_ms": 137.20000000298023,
+      "capture_to_response_ms": 151,
+      "processing_ms": 128.6,
+      "detections": []
+    },
+    {
+      "at": 2339.5,
+      "http_ms": 212.40000000596046,
+      "capture_to_response_ms": 227.10000000149012,
+      "processing_ms": 199.7,
+      "detections": []
+    },
+    {
+      "at": 2573.1999999955297,
+      "http_ms": 187.5,
+      "capture_to_response_ms": 208.89999999850988,
+      "processing_ms": 176.3,
+      "detections": []
+    },
+    {
+      "at": 2721.89999999851,
+      "http_ms": 120.60000000149012,
+      "capture_to_response_ms": 136.10000000149012,
+      "processing_ms": 112,
+      "detections": []
+    },
+    {
+      "at": 2905.6999999955297,
+      "http_ms": 121.89999999850988,
+      "capture_to_response_ms": 133.60000000149012,
+      "processing_ms": 114.8,
+      "detections": []
+    },
+    {
+      "at": 3087.5999999940395,
+      "http_ms": 120.59999999403954,
+      "capture_to_response_ms": 128.79999999701977,
+      "processing_ms": 112.3,
+      "detections": []
+    },
+    {
+      "at": 3272.6999999955297,
+      "http_ms": 121.89999999850988,
+      "capture_to_response_ms": 127.39999999850988,
+      "processing_ms": 114.3,
+      "detections": []
+    },
+    {
+      "at": 3530.89999999851,
+      "http_ms": 196.80000000447035,
+      "capture_to_response_ms": 203.39999999850988,
+      "processing_ms": 186.4,
+      "detections": []
+    },
+    {
+      "at": 3670.2999999970198,
+      "http_ms": 119.20000000298023,
+      "capture_to_response_ms": 127.70000000298023,
+      "processing_ms": 111.1,
+      "detections": []
+    },
+    {
+      "at": 3846.0999999940395,
+      "http_ms": 112,
+      "capture_to_response_ms": 116.69999999552965,
+      "processing_ms": 104,
+      "detections": []
+    },
+    {
+      "at": 4032.5,
+      "http_ms": 116,
+      "capture_to_response_ms": 123,
+      "processing_ms": 107.5,
+      "detections": []
+    },
+    {
+      "at": 4229.5,
+      "http_ms": 126.30000000447035,
+      "capture_to_response_ms": 133.40000000596046,
+      "processing_ms": 117.7,
+      "detections": []
+    },
+    {
+      "at": 4465.89999999851,
+      "http_ms": 165.70000000298023,
+      "capture_to_response_ms": 184.60000000149012,
+      "processing_ms": 158.4,
+      "detections": []
+    },
+    {
+      "at": 4593.89999999851,
+      "http_ms": 108.70000000298023,
+      "capture_to_response_ms": 117.39999999850988,
+      "processing_ms": 101,
+      "detections": []
+    },
+    {
+      "at": 4778.39999999851,
+      "http_ms": 110.89999999850988,
+      "capture_to_response_ms": 115.39999999850988,
+      "processing_ms": 103.3,
+      "detections": []
+    },
+    {
+      "at": 4978.19999999553,
+      "http_ms": 111.29999999701977,
+      "capture_to_response_ms": 130.29999999701977,
+      "processing_ms": 103.5,
+      "detections": []
+    },
+    {
+      "at": 5165.89999999851,
+      "http_ms": 116.20000000298023,
+      "capture_to_response_ms": 134.5,
+      "processing_ms": 108.4,
+      "detections": []
+    },
+    {
+      "at": 5325.5999999940395,
+      "http_ms": 107.69999999552965,
+      "capture_to_response_ms": 112.79999999701977,
+      "processing_ms": 100.1,
+      "detections": []
+    },
+    {
+      "at": 5521.39999999851,
+      "http_ms": 120.70000000298023,
+      "capture_to_response_ms": 125.60000000149012,
+      "processing_ms": 113.2,
+      "detections": []
+    },
+    {
+      "at": 5819.89999999851,
+      "http_ms": 159.30000000447035,
+      "capture_to_response_ms": 239.80000000447035,
+      "processing_ms": 108.6,
+      "detections": []
+    },
+    {
+      "at": 6696.69999999553,
+      "http_ms": 123.39999999850988,
+      "capture_to_response_ms": 132.10000000149012,
+      "processing_ms": 115.4,
+      "detections": []
+    },
+    {
+      "at": 6871.5,
+      "http_ms": 119.70000000298023,
+      "capture_to_response_ms": 125.20000000298023,
+      "processing_ms": 111.7,
+      "detections": []
+    },
+    {
+      "at": 7110,
+      "http_ms": 158.10000000149012,
+      "capture_to_response_ms": 178.40000000596046,
+      "processing_ms": 148.2,
+      "detections": []
+    },
+    {
+      "at": 7329.89999999851,
+      "http_ms": 188.70000000298023,
+      "capture_to_response_ms": 200.80000000447035,
+      "processing_ms": 180.4,
+      "detections": []
+    },
+    {
+      "at": 7570.89999999851,
+      "http_ms": 214.30000000447035,
+      "capture_to_response_ms": 225.39999999850988,
+      "processing_ms": 204.1,
+      "detections": []
+    },
+    {
+      "at": 7774.19999999553,
+      "http_ms": 162,
+      "capture_to_response_ms": 177.10000000149012,
+      "processing_ms": 149.6,
+      "detections": []
+    },
+    {
+      "at": 7926,
+      "http_ms": 125.10000000149012,
+      "capture_to_response_ms": 138,
+      "processing_ms": 117.2,
+      "detections": []
+    },
+    {
+      "at": 8103.69999999553,
+      "http_ms": 120.19999999552965,
+      "capture_to_response_ms": 135.89999999850988,
+      "processing_ms": 111.9,
+      "detections": []
+    },
+    {
+      "at": 8292.69999999553,
+      "http_ms": 125.89999999850988,
+      "capture_to_response_ms": 144.89999999850988,
+      "processing_ms": 117.8,
+      "detections": []
+    },
+    {
+      "at": 8463.09999999404,
+      "http_ms": 127.59999999403954,
+      "capture_to_response_ms": 134.19999999552965,
+      "processing_ms": 119.5,
+      "detections": []
+    },
+    {
+      "at": 8708.29999999702,
+      "http_ms": 174.70000000298023,
+      "capture_to_response_ms": 193.79999999701977,
+      "processing_ms": 166.8,
+      "detections": []
+    },
+    {
+      "at": 8852.29999999702,
+      "http_ms": 118.70000000298023,
+      "capture_to_response_ms": 128.89999999850988,
+      "processing_ms": 110.2,
+      "detections": []
+    },
+    {
+      "at": 9090.69999999553,
+      "http_ms": 173.60000000149012,
+      "capture_to_response_ms": 187.19999999552965,
+      "processing_ms": 163.8,
+      "detections": []
+    },
+    {
+      "at": 9235.59999999404,
+      "http_ms": 112.89999999850988,
+      "capture_to_response_ms": 130.79999999701977,
+      "processing_ms": 104.3,
+      "detections": []
+    },
+    {
+      "at": 9417,
+      "http_ms": 116.80000000447035,
+      "capture_to_response_ms": 121.80000000447035,
+      "processing_ms": 108.8,
+      "detections": []
+    },
+    {
+      "at": 9600.89999999851,
+      "http_ms": 117.5,
+      "capture_to_response_ms": 125.89999999850988,
+      "processing_ms": 109.3,
+      "detections": []
+    },
+    {
+      "at": 9786,
+      "http_ms": 118.70000000298023,
+      "capture_to_response_ms": 123.20000000298023,
+      "processing_ms": 111,
+      "detections": []
+    },
+    {
+      "at": 10015.69999999553,
+      "http_ms": 165.89999999850988,
+      "capture_to_response_ms": 173.10000000149012,
+      "processing_ms": 157.6,
+      "detections": []
+    },
+    {
+      "at": 10152.59999999404,
+      "http_ms": 117.5,
+      "capture_to_response_ms": 125.69999999552965,
+      "processing_ms": 109.7,
+      "detections": []
+    },
+    {
+      "at": 10332.29999999702,
+      "http_ms": 115.70000000298023,
+      "capture_to_response_ms": 124.5,
+      "processing_ms": 107.8,
+      "detections": []
+    }
+  ],
+  "maxPending": 1,
+  "image_after_camera": {
+    "with_helmet": 4,
+    "without_helmet": 1
+  },
+  "page_errors": [],
+  "physical_camera": true,
+  "staged_accuracy_scenarios": false
+}

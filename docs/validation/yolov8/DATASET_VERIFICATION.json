@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "counts": {
+    "train": {
+      "images": 373,
+      "with_helmet": 479,
+      "without_helmet": 236
+    },
+    "val": {
+      "images": 76,
+      "with_helmet": 91,
+      "without_helmet": 48
+    },
+    "test": {
+      "images": 75,
+      "with_helmet": 93,
+      "without_helmet": 44
+    }
+  },
+  "files_verified": 1048,
+  "held_out_access": "integrity checks only; no held-out inference, training or model selection"
+}

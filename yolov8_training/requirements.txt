@@ -1,0 +1,5 @@
+# Existing local runtime supports YOLOv8. Do not pip-install torch over a cloud CUDA runtime.
+ultralytics==8.4.250
+Pillow>=10,<13
+PyYAML>=6,<7
+numpy>=1.26,<3

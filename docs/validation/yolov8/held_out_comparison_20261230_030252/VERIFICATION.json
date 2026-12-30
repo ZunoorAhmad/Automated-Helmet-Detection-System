@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "source_zip_verified": true,
+  "nested_archives_and_payload_hashes": "PASS",
+  "protocol_frozen_before_inference": true,
+  "protocol_sha256": "762f9e4f4b39f3868c2b785e4f46ecf91f2bfa4fbd46861f39fa5df8f51acd7c",
+  "images_per_model": 75,
+  "objects_per_model": 137,
+  "device": "cpu",
+  "models": [
+    "yolov8n",
+    "yolov8s",
+    "yolo11n"
+  ],
+  "protected_files": {
+    "files": 1126,
+    "changed": []
+  },
+  "weights_unchanged": true,
+  "retraining": false,
+  "threshold_tuning": false,
+  "production_changes": false,
+  "test_selection_caveat_recorded": true,
+  "focused_tests_passed": 9,
+  "report": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\docs\\validation\\yolov8\\held_out_comparison_20261230_030252\\COMPARISON.md"
+}

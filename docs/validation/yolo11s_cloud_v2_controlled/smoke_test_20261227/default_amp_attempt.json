@@ -1,0 +1,97 @@
+{
+  "outcome": "FAIL \u2014 CONFIGURATION",
+  "held_out_evaluation": false,
+  "full_training": false,
+  "environment": {
+    "gpu": "Tesla T4",
+    "device": 0,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "python": "3.13.16",
+    "startup_memory": {
+      "allocated_peak_bytes": 0,
+      "reserved_peak_bytes": 0,
+      "free_bytes": 15419113472,
+      "total_bytes": 15636037632
+    },
+    "ultralytics": "8.4.250"
+  },
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "dataset_counts": {
+    "train": 373,
+    "val": 76,
+    "test": 75
+  },
+  "dataset_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2",
+  "tools_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-cloud-tools-v2/helmet-cloud-tools-v2-remediated",
+  "requested_training": {
+    "imgsz": 640,
+    "epochs": 1,
+    "patience": 20,
+    "batch": 54,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 2,
+    "val": true,
+    "save": true,
+    "plots": true,
+    "cache": false,
+    "amp": true,
+    "hsv_h": 0.01,
+    "hsv_s": 0.35,
+    "hsv_v": 0.25,
+    "degrees": 8.0,
+    "translate": 0.08,
+    "scale": 0.25,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "mosaic": 0.5,
+    "close_mosaic": 0,
+    "mixup": 0.0
+  },
+  "notes": [
+    "One epoch. Mosaic remains active.",
+    "Ultralytics caps warmup to zero for one epoch."
+  ],
+  "training": {
+    "batch_sizes": [
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      49
+    ],
+    "adamw_updates": [],
+    "validation": [],
+    "effective_batch": 54,
+    "image_size": 640,
+    "amp": true,
+    "epoch_validation_loader_batch": 76,
+    "epoch_batches_completed": true,
+    "duration_seconds": 20.357731366000053,
+    "memory": {
+      "allocated_peak_bytes": 12803766784,
+      "reserved_peak_bytes": 13516144640,
+      "free_bytes": 1798111232,
+      "total_bytes": 15636037632
+    }
+  },
+  "error": {
+    "type": "AssertionError",
+    "message": ""
+  },
+  "memory_at_error": {
+    "allocated_peak_bytes": 12803766784,
+    "reserved_peak_bytes": 13516144640,
+    "free_bytes": 1798111232,
+    "total_bytes": 15636037632
+  }
+}

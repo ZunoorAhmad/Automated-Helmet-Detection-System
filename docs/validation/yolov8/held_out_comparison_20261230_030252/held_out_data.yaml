@@ -1,0 +1,7 @@
+path: D:\Projects\Zunoor-FYP-Helmet-Detection-System\docs\validation\yolov8\held_out_comparison_20261230_030252\inputs
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: With Helmet
+  1: Without Helmet

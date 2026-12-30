@@ -1,0 +1,43 @@
+{
+  "phase": "resume",
+  "runtime": {
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.250",
+    "gpu_free_bytes": 15526068224,
+    "gpu_total_bytes": 15636037632
+  },
+  "synthetic_manifest_sha256": "432f069680186c6d8e846989092a00142c303c6fa801177f8713dfea82266c7a",
+  "optimizer_params": 255,
+  "ema_weights_restored": true,
+  "model_weights_restored": true,
+  "ema_updates": 2,
+  "scheduler_reconstructed_at": 0,
+  "restored_lrs": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "history_at_resume": [
+    1
+  ],
+  "mounted_archive": "/kaggle/input/notebooks/zunoorahmad19/helmet-synthetic-recovery-initial-20261221/synthetic-epoch-1-recovery.zip",
+  "sha256": "96b6f23ac60e6f6ee504fb5ce597af7b5f1d5478d1f2506f09538d1c2c299b51",
+  "next_epoch_lrs": [
+    0.00067,
+    0.00067,
+    0.00067
+  ],
+  "completed_epochs": 3,
+  "completed_history": [
+    1,
+    2,
+    3
+  ],
+  "new_epochs": [
+    2,
+    3
+  ],
+  "results_sha256": "b00e19923ec8a7e960f372c2ab079b36d62fd0ef896fef4e59b94583c2e7d820"
+}

@@ -1,0 +1,62 @@
+{
+  "split": "test",
+  "architecture": "yolo11n",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "selection_sha256": "65caaad77ffd0e1b48a937711aa8f491fa24c589307cb96e6137c294d1ed4769",
+  "images": 75,
+  "objects": 137,
+  "objects_by_class": {
+    "With Helmet": 93,
+    "Without Helmet": 44
+  },
+  "gpu": "Tesla T4",
+  "gpu_vram_bytes": 15636037632,
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "ultralytics": "8.4.250",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "device": "0",
+  "effective_evaluator_options": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "rect": true,
+    "imgsz": 640,
+    "batch": 4,
+    "workers": 0,
+    "quantize": null,
+    "augment": false,
+    "split": "test",
+    "agnostic_nms": false,
+    "nms": null
+  },
+  "completed_utc": "2026-12-27T17:57:33.922279+00:00",
+  "overall": {
+    "precision": 0.7920668086211804,
+    "recall": 0.7554985337243402,
+    "mAP50": 0.7424121543764189,
+    "mAP50-95": 0.43306311932733843
+  },
+  "per_class": {
+    "With Helmet": {
+      "precision": 0.865646948197367,
+      "recall": 0.8064516129032258,
+      "mAP50": 0.829482244717446,
+      "mAP50-95": 0.5007664818696191
+    },
+    "Without Helmet": {
+      "precision": 0.7184866690449939,
+      "recall": 0.7045454545454546,
+      "mAP50": 0.6553420640353919,
+      "mAP50-95": 0.36535975678505783
+    }
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.33239512000060734,
+    "inference": 9.992563426665885,
+    "loss": 0.002532280001711721,
+    "postprocess": 2.1811286666691863
+  }
+}

@@ -1,0 +1,914 @@
+[
+  {
+    "width": 640,
+    "quality": 75,
+    "interval": 180,
+    "rows": [
+      {
+        "started": 1737.7000000029802,
+        "capture_ms": 3,
+        "jpeg_ms": 55.29999999701977,
+        "bytes": 30369,
+        "request_start": 1796.300000011921,
+        "response_at": 1887.300000011921,
+        "http_ms": 91,
+        "processing_ms": 81.5,
+        "stages": {
+          "decode_ms": 1.9899000035366043,
+          "predict_ms": 65.19690000277478,
+          "annotation_ms": 13.037700002314523,
+          "encode_and_other_ms": 1.2754999913740903
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 17.899999991059303,
+        "capture_to_raf_ms": 167.6000000089407
+      },
+      {
+        "started": 1918,
+        "capture_ms": 0.30000001192092896,
+        "jpeg_ms": 156.29999999701977,
+        "bytes": 26543,
+        "request_start": 2074.800000011921,
+        "response_at": 2148.5,
+        "http_ms": 73.69999998807907,
+        "processing_ms": 67.7,
+        "stages": {
+          "decode_ms": 2.0183000015094876,
+          "predict_ms": 62.57290000212379,
+          "annotation_ms": 1.8712000019149855,
+          "encode_and_other_ms": 1.2375999944517417
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 23.80000001192093,
+        "capture_to_raf_ms": 254.30000001192093
+      },
+      {
+        "started": 2148.7000000029802,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 20.30000001192093,
+        "bytes": 26255,
+        "request_start": 2169.300000011921,
+        "response_at": 2242,
+        "http_ms": 72.69999998807907,
+        "processing_ms": 63.7,
+        "stages": {
+          "decode_ms": 2.5239999959012493,
+          "predict_ms": 57.920999999623746,
+          "annotation_ms": 1.9433999987086281,
+          "encode_and_other_ms": 1.3116000057663797
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.400000005960464,
+        "capture_to_raf_ms": 114.70000000298023
+      },
+      {
+        "started": 2328.4000000059605,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 31.600000008940697,
+        "bytes": 24984,
+        "request_start": 2360.1000000089407,
+        "response_at": 2425.9000000059605,
+        "http_ms": 65.79999999701977,
+        "processing_ms": 58.5,
+        "stages": {
+          "decode_ms": 2.6262000028509647,
+          "predict_ms": 52.47640000015963,
+          "annotation_ms": 2.092900002025999,
+          "encode_and_other_ms": 1.3044999949634075
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 12.599999994039536,
+        "capture_to_raf_ms": 110.09999999403954
+      },
+      {
+        "started": 2510.1000000089407,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 16.5,
+        "bytes": 24391,
+        "request_start": 2526.9000000059605,
+        "response_at": 2648.9000000059605,
+        "http_ms": 122,
+        "processing_ms": 115.9,
+        "stages": {
+          "decode_ms": 2.2356999979820102,
+          "predict_ms": 108.72960000415333,
+          "annotation_ms": 3.609799998230301,
+          "encode_and_other_ms": 1.3248999996343684
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.4015148878097534,
+            "box": [
+              230.62130737304688,
+              147.1726531982422,
+              506.4279479980469,
+              431.59124755859375
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 7.9000000059604645,
+        "capture_to_raf_ms": 146.70000000298023
+      },
+      {
+        "started": 2696.800000011921,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 29.700000002980232,
+        "bytes": 24285,
+        "request_start": 2726.6000000089407,
+        "response_at": 2862.300000011921,
+        "http_ms": 135.70000000298023,
+        "processing_ms": 130.3,
+        "stages": {
+          "decode_ms": 2.05939999432303,
+          "predict_ms": 122.27249999705236,
+          "annotation_ms": 4.453899993677624,
+          "encode_and_other_ms": 1.5142000149469936
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.26601412892341614,
+            "box": [
+              228.23492431640625,
+              147.27212524414062,
+              505.68353271484375,
+              435.9595031738281
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 10.699999988079071,
+        "capture_to_raf_ms": 176.19999998807907
+      },
+      {
+        "started": 2876.800000011921,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 34.3999999910593,
+        "bytes": 24153,
+        "request_start": 2911.6000000089407,
+        "response_at": 2974.7000000029802,
+        "http_ms": 63.099999994039536,
+        "processing_ms": 57.3,
+        "stages": {
+          "decode_ms": 2.3366000095847994,
+          "predict_ms": 51.71270000573713,
+          "annotation_ms": 2.001899993047118,
+          "encode_and_other_ms": 1.2487999916309462
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 14.700000002980232,
+        "capture_to_raf_ms": 112.59999999403954
+      },
+      {
+        "started": 3063.7000000029802,
+        "capture_ms": 0.10000000894069672,
+        "jpeg_ms": 29.099999994039536,
+        "bytes": 23979,
+        "request_start": 3093,
+        "response_at": 3210.6000000089407,
+        "http_ms": 117.6000000089407,
+        "processing_ms": 110,
+        "stages": {
+          "decode_ms": 2.188500002375804,
+          "predict_ms": 102.91100000904407,
+          "annotation_ms": 3.2576999947195873,
+          "encode_and_other_ms": 1.6427999938605353
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.571101188659668,
+            "box": [
+              232.26022338867188,
+              151.01153564453125,
+              504.1604919433594,
+              441.2794189453125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 12,
+        "capture_to_raf_ms": 158.90000000596046
+      },
+      {
+        "started": 3247.1000000089407,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 31,
+        "bytes": 24056,
+        "request_start": 3278.300000011921,
+        "response_at": 3340.9000000059605,
+        "http_ms": 62.599999994039536,
+        "processing_ms": 56.3,
+        "stages": {
+          "decode_ms": 1.9911000126739964,
+          "predict_ms": 51.406399987172335,
+          "annotation_ms": 1.8284000107087195,
+          "encode_and_other_ms": 1.074099989444946
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 14.900000005960464,
+        "capture_to_raf_ms": 108.70000000298023
+      },
+      {
+        "started": 3427.1000000089407,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 32.20000000298023,
+        "bytes": 24077,
+        "request_start": 3459.7000000029802,
+        "response_at": 3523.6000000089407,
+        "http_ms": 63.900000005960464,
+        "processing_ms": 57.7,
+        "stages": {
+          "decode_ms": 2.1124000049894676,
+          "predict_ms": 51.05140000523534,
+          "annotation_ms": 3.269299995736219,
+          "encode_and_other_ms": 1.2668999940389796
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.3796704411506653,
+            "box": [
+              226.48828125,
+              146.596923828125,
+              504.677001953125,
+              435.991455078125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 15.599999994039536,
+        "capture_to_raf_ms": 112.09999999403954
+      },
+      {
+        "started": 3608.800000011921,
+        "capture_ms": 0.19999998807907104,
+        "jpeg_ms": 35,
+        "bytes": 24112,
+        "request_start": 3644.1000000089407,
+        "response_at": 3708.2000000029802,
+        "http_ms": 64.09999999403954,
+        "processing_ms": 57.5,
+        "stages": {
+          "decode_ms": 2.212799998233095,
+          "predict_ms": 51.77590000675991,
+          "annotation_ms": 2.1381999977165833,
+          "encode_and_other_ms": 1.37309999729041
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 14.400000005960464,
+        "capture_to_raf_ms": 113.79999999701977
+      },
+      {
+        "started": 3788.6000000089407,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 22.099999994039536,
+        "bytes": 24175,
+        "request_start": 3811,
+        "response_at": 3925.4000000059605,
+        "http_ms": 114.40000000596046,
+        "processing_ms": 108.6,
+        "stages": {
+          "decode_ms": 2.291900003910996,
+          "predict_ms": 103.11979999823961,
+          "annotation_ms": 1.8465000030118972,
+          "encode_and_other_ms": 1.341799994837487
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 13.599999994039536,
+        "capture_to_raf_ms": 150.3999999910593
+      },
+      {
+        "started": 3972,
+        "capture_ms": 0.30000001192092896,
+        "jpeg_ms": 18.399999991059303,
+        "bytes": 24183,
+        "request_start": 3990.7000000029802,
+        "response_at": 4052.800000011921,
+        "http_ms": 62.1000000089407,
+        "processing_ms": 56.5,
+        "stages": {
+          "decode_ms": 1.999699990847148,
+          "predict_ms": 51.387800005613826,
+          "annotation_ms": 1.862700009951368,
+          "encode_and_other_ms": 1.2497999935876578
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 5.5,
+        "capture_to_raf_ms": 86.30000001192093
+      },
+      {
+        "started": 4154.600000008941,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 5.200000002980232,
+        "bytes": 24244,
+        "request_start": 4160.100000008941,
+        "response_at": 4223.70000000298,
+        "http_ms": 63.599999994039536,
+        "processing_ms": 57.2,
+        "stages": {
+          "decode_ms": 2.0573999936459586,
+          "predict_ms": 50.343899987638,
+          "annotation_ms": 3.448000003118068,
+          "encode_and_other_ms": 1.3507000155979796
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.2693898677825928,
+            "box": [
+              225.71359252929688,
+              145.9788818359375,
+              506.2278747558594,
+              436.90936279296875
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 15.299999997019768,
+        "capture_to_raf_ms": 84.3999999910593
+      },
+      {
+        "started": 4335.4000000059605,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 5.200000002980232,
+        "bytes": 24285,
+        "request_start": 4340.800000011921,
+        "response_at": 4401.300000011921,
+        "http_ms": 60.5,
+        "processing_ms": 54.2,
+        "stages": {
+          "decode_ms": 2.106199986883439,
+          "predict_ms": 47.416599991265684,
+          "annotation_ms": 3.340299997944385,
+          "encode_and_other_ms": 1.3369000239064945
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.26699501276016235,
+            "box": [
+              232.95977783203125,
+              146.0198211669922,
+              516.85302734375,
+              435.79693603515625
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 5.399999991059303,
+        "capture_to_raf_ms": 71.29999999701977
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "288abb155e7ffa029199c45363e7a23684db8a64f185b79043acd39c9f348fe1",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "b04d3761156e1b909d0c94595183f8012791d0984912e5296d9b171382910b0a",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "288abb155e7ffa029199c45363e7a23684db8a64f185b79043acd39c9f348fe1",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "b04d3761156e1b909d0c94595183f8012791d0984912e5296d9b171382910b0a",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  },
+  {
+    "width": 640,
+    "quality": 70,
+    "interval": 80,
+    "rows": [
+      {
+        "started": 5398,
+        "capture_ms": 0.4000000059604645,
+        "jpeg_ms": 14.5,
+        "bytes": 27955,
+        "request_start": 5412.9000000059605,
+        "response_at": 5548.9000000059605,
+        "http_ms": 136,
+        "processing_ms": 123.7,
+        "stages": {
+          "decode_ms": 3.0285999964689836,
+          "predict_ms": 111.92029999801889,
+          "annotation_ms": 4.942100000334904,
+          "encode_and_other_ms": 3.809000005177225
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 28,
+        "capture_to_raf_ms": 178.90000000596046
+      },
+      {
+        "started": 5549.20000000298,
+        "capture_ms": 0.4000000059604645,
+        "jpeg_ms": 29.299999997019768,
+        "bytes": 24786,
+        "request_start": 5579,
+        "response_at": 5649.70000000298,
+        "http_ms": 70.70000000298023,
+        "processing_ms": 62.7,
+        "stages": {
+          "decode_ms": 5.053699991549365,
+          "predict_ms": 53.16700000548735,
+          "annotation_ms": 3.2275999983539805,
+          "encode_and_other_ms": 1.2517000046093045
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.31380149722099304,
+            "box": [
+              227.7177734375,
+              146.99810791015625,
+              504.87127685546875,
+              432.01837158203125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 21.900000005960464,
+        "capture_to_raf_ms": 122.40000000596046
+      },
+      {
+        "started": 5649.9000000059605,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 15.5,
+        "bytes": 23453,
+        "request_start": 5665.70000000298,
+        "response_at": 5733.300000011921,
+        "http_ms": 67.6000000089407,
+        "processing_ms": 62.1,
+        "stages": {
+          "decode_ms": 3.6087000044062734,
+          "predict_ms": 54.44149998947978,
+          "annotation_ms": 2.636400007759221,
+          "encode_and_other_ms": 1.413399998354727
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.69999998807907,
+        "capture_to_raf_ms": 105.09999999403954
+      },
+      {
+        "started": 5733.5,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 17.5,
+        "bytes": 22914,
+        "request_start": 5751.20000000298,
+        "response_at": 5920.70000000298,
+        "http_ms": 169.5,
+        "processing_ms": 163.4,
+        "stages": {
+          "decode_ms": 4.509899998083711,
+          "predict_ms": 152.41510000487324,
+          "annotation_ms": 4.792099993210286,
+          "encode_and_other_ms": 1.6829000038327706
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.38484758138656616,
+            "box": [
+              229.98983764648438,
+              148.55410766601562,
+              506.0765686035156,
+              430.4034729003906
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 18.5,
+        "capture_to_raf_ms": 205.70000000298023
+      },
+      {
+        "started": 5921.300000011921,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 8.299999997019768,
+        "bytes": 22040,
+        "request_start": 5929.9000000059605,
+        "response_at": 6007.9000000059605,
+        "http_ms": 78,
+        "processing_ms": 70.7,
+        "stages": {
+          "decode_ms": 2.6910999877145514,
+          "predict_ms": 64.39620000310242,
+          "annotation_ms": 2.1613999997498468,
+          "encode_and_other_ms": 1.451300009433183
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 30.5,
+        "capture_to_raf_ms": 117.09999999403954
+      },
+      {
+        "started": 6008.100000008941,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 23.5,
+        "bytes": 21937,
+        "request_start": 6031.9000000059605,
+        "response_at": 6100.70000000298,
+        "http_ms": 68.79999999701977,
+        "processing_ms": 62.1,
+        "stages": {
+          "decode_ms": 3.120699999271892,
+          "predict_ms": 54.483899992192164,
+          "annotation_ms": 3.2524999987799674,
+          "encode_and_other_ms": 1.242900009755978
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.25091278553009033,
+            "box": [
+              226.2403564453125,
+              146.37689208984375,
+              507.415771484375,
+              442.463134765625
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 21.600000008940697,
+        "capture_to_raf_ms": 114.20000000298023
+      },
+      {
+        "started": 6100.800000011921,
+        "capture_ms": 0.19999998807907104,
+        "jpeg_ms": 13.400000005960464,
+        "bytes": 21956,
+        "request_start": 6114.4000000059605,
+        "response_at": 6180.70000000298,
+        "http_ms": 66.29999999701977,
+        "processing_ms": 59.6,
+        "stages": {
+          "decode_ms": 2.227899996796623,
+          "predict_ms": 53.802900001755916,
+          "annotation_ms": 2.280200002132915,
+          "encode_and_other_ms": 1.288999999314548
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 24.200000002980232,
+        "capture_to_raf_ms": 104.09999999403954
+      },
+      {
+        "started": 6180.800000011921,
+        "capture_ms": 0.19999998807907104,
+        "jpeg_ms": 17.900000005960464,
+        "bytes": 21916,
+        "request_start": 6199,
+        "response_at": 6266.4000000059605,
+        "http_ms": 67.40000000596046,
+        "processing_ms": 61.9,
+        "stages": {
+          "decode_ms": 2.5793999957386404,
+          "predict_ms": 56.10849999357015,
+          "annotation_ms": 1.9767999910982326,
+          "encode_and_other_ms": 1.2353000195929766
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 22.200000002980232,
+        "capture_to_raf_ms": 107.79999999701977
+      },
+      {
+        "started": 6266.600000008941,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 14.799999997019768,
+        "bytes": 21949,
+        "request_start": 6281.70000000298,
+        "response_at": 6346,
+        "http_ms": 64.29999999701977,
+        "processing_ms": 58.8,
+        "stages": {
+          "decode_ms": 2.7937999984715134,
+          "predict_ms": 50.616900000022724,
+          "annotation_ms": 3.937500005122274,
+          "encode_and_other_ms": 1.4517999963834853
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 16.700000002980232,
+        "capture_to_raf_ms": 96.09999999403954
+      },
+      {
+        "started": 6346.100000008941,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 18.599999994039536,
+        "bytes": 21945,
+        "request_start": 6365,
+        "response_at": 6484,
+        "http_ms": 119,
+        "processing_ms": 110,
+        "stages": {
+          "decode_ms": 32.447299992782064,
+          "predict_ms": 74.30820001172833,
+          "annotation_ms": 2.0229000074323267,
+          "encode_and_other_ms": 1.221599988057278
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.100000008940697,
+        "capture_to_raf_ms": 159
+      },
+      {
+        "started": 6484.20000000298,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 15.200000002980232,
+        "bytes": 21888,
+        "request_start": 6499.70000000298,
+        "response_at": 6570.600000008941,
+        "http_ms": 70.90000000596046,
+        "processing_ms": 64.4,
+        "stages": {
+          "decode_ms": 4.435499999090098,
+          "predict_ms": 56.70219998864923,
+          "annotation_ms": 2.072000002954155,
+          "encode_and_other_ms": 1.190300009306526
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 18,
+        "capture_to_raf_ms": 104.40000000596046
+      },
+      {
+        "started": 6570.800000011921,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 10.899999991059303,
+        "bytes": 21936,
+        "request_start": 6582.100000008941,
+        "response_at": 6647.20000000298,
+        "http_ms": 65.09999999403954,
+        "processing_ms": 59.4,
+        "stages": {
+          "decode_ms": 2.5022000045282766,
+          "predict_ms": 51.19800000102259,
+          "annotation_ms": 3.854400012642145,
+          "encode_and_other_ms": 1.8453999818069846
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 13.200000002980232,
+        "capture_to_raf_ms": 89.59999999403954
+      },
+      {
+        "started": 6652.4000000059605,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 9.799999997019768,
+        "bytes": 21867,
+        "request_start": 6662.4000000059605,
+        "response_at": 6727.100000008941,
+        "http_ms": 64.70000000298023,
+        "processing_ms": 58.4,
+        "stages": {
+          "decode_ms": 2.4877999967429787,
+          "predict_ms": 51.81010000524111,
+          "annotation_ms": 2.5238999951398,
+          "encode_and_other_ms": 1.578200002876109
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 12.099999994039536,
+        "capture_to_raf_ms": 86.79999999701977
+      },
+      {
+        "started": 6739.70000000298,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 17.5,
+        "bytes": 21836,
+        "request_start": 6757.5,
+        "response_at": 6823.100000008941,
+        "http_ms": 65.6000000089407,
+        "processing_ms": 58.8,
+        "stages": {
+          "decode_ms": 2.4744999973336235,
+          "predict_ms": 51.84749999898486,
+          "annotation_ms": 3.2792999991215765,
+          "encode_and_other_ms": 1.1987000045599387
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.2718254625797272,
+            "box": [
+              226.52880859375,
+              147.61322021484375,
+              506.443603515625,
+              434.2335205078125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 22.5,
+        "capture_to_raf_ms": 105.90000000596046
+      },
+      {
+        "started": 6823.300000011921,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 24.700000002980232,
+        "bytes": 21871,
+        "request_start": 6848.300000011921,
+        "response_at": 6932.9000000059605,
+        "http_ms": 84.59999999403954,
+        "processing_ms": 77.8,
+        "stages": {
+          "decode_ms": 2.2059000039007515,
+          "predict_ms": 71.60910000675358,
+          "annotation_ms": 2.4290000001201406,
+          "encode_and_other_ms": 1.5559999892255263
+        },
+        "detections": [],
+        "status": 200
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "288abb155e7ffa029199c45363e7a23684db8a64f185b79043acd39c9f348fe1",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "b04d3761156e1b909d0c94595183f8012791d0984912e5296d9b171382910b0a",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "288abb155e7ffa029199c45363e7a23684db8a64f185b79043acd39c9f348fe1",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "b04d3761156e1b909d0c94595183f8012791d0984912e5296d9b171382910b0a",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  }
+]

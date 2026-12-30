@@ -1,0 +1,109 @@
+{
+  "counts": {
+    "train": 373,
+    "val": 81,
+    "test": 81
+  },
+  "classes": {
+    "train": {
+      "1": 236,
+      "0": 479
+    },
+    "val": {
+      "0": 101,
+      "1": 50
+    },
+    "test": {
+      "0": 101,
+      "1": 50
+    }
+  },
+  "manifest_status": {
+    "retained": 535,
+    "excluded: exact decoded-pixel duplicate group": 226
+  },
+  "flagged": [
+    {
+      "left": "train/BikesHelmets11.png",
+      "right": "train/BikesHelmets97.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": false,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "train/BikesHelmets18.png",
+      "right": "train/BikesHelmets233.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": false,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "train/BikesHelmets369.png",
+      "right": "train/BikesHelmets471.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": false,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "train/BikesHelmets415.png",
+      "right": "train/BikesHelmets530.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": false,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "train/BikesHelmets558.png",
+      "right": "val/BikesHelmets8.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": true,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "train/BikesHelmets693.png",
+      "right": "val/BikesHelmets648.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": true,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "val/BikesHelmets100.png",
+      "right": "val/BikesHelmets209.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": false,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    },
+    {
+      "left": "val/BikesHelmets344.png",
+      "right": "test/BikesHelmets514.png",
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "mirrored": false,
+      "cross_original_split": true,
+      "tier": "strong candidate",
+      "similarity": "pHash 0 | dHash 0 | mirrored: False | strong candidate"
+    }
+  ],
+  "secondary_threshold": 0.86,
+  "additional_candidates": []
+}

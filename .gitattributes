@@ -1,0 +1,15 @@
+# Stable source checkout across Windows and other operating systems.
+* text=auto eol=lf
+*.pt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+# Preserve exact frozen hashes and historical evidence bytes on Windows.
+data/processed/helmet_detection_cloud_v2/manifest.json -text
+models/experiments/** -text
+docs/validation/** -text
+notebooks/*.ipynb -text
+data/processed/helmet_detection_cloud_v2/** -text
+yolov8_training/** -text
+cloud_training/** -text

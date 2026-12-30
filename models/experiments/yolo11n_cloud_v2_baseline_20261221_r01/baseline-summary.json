@@ -1,0 +1,367 @@
+{
+  "run_name": "yolo11n_cloud_v2_baseline_20261221_r01",
+  "experiment": {
+    "status": "completed",
+    "architecture": "yolo11n",
+    "pretrained": "yolo11n.pt",
+    "pretrained_path": "/kaggle/working/cloud_v2_preflight/yolo11n.pt",
+    "pretrained_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "requested_training": {
+      "imgsz": 640,
+      "epochs": 100,
+      "patience": 20,
+      "batch": -1,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "lrf": 0.01,
+      "weight_decay": 0.0005,
+      "seed": 42,
+      "deterministic": true,
+      "workers": 2,
+      "val": true,
+      "save": true,
+      "plots": true,
+      "cache": false,
+      "amp": true,
+      "hsv_h": 0.01,
+      "hsv_s": 0.35,
+      "hsv_v": 0.25,
+      "degrees": 8.0,
+      "translate": 0.08,
+      "scale": 0.25,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "mosaic": 0.5,
+      "close_mosaic": 10,
+      "mixup": 0.0
+    },
+    "split_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+    "dataset_yaml": "/kaggle/working/yolo11n_cloud_v2_baseline_20261221_r01/dataset_train.yaml",
+    "split_counts": {
+      "train": 373,
+      "val": 76,
+      "test": 75
+    },
+    "gpu": [
+      {
+        "name": "Tesla T4",
+        "memory_bytes": 15636037632,
+        "capability": [
+          7,
+          5
+        ]
+      },
+      {
+        "name": "Tesla T4",
+        "memory_bytes": 15636037632,
+        "capability": [
+          7,
+          5
+        ]
+      }
+    ],
+    "device_used": 0,
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.250",
+    "python": "3.13.16",
+    "run_directory": "training",
+    "effective_batch": 54,
+    "effective_amp": true,
+    "deterministic": true,
+    "epochs_completed": 87,
+    "early_stopped": true,
+    "artifact_sha256": {
+      "weights/best.pt": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+      "weights/last.pt": "780bf451763a57c98eb0b154c638d2e4639088bdcf4c934e81fccd6612f491dd",
+      "args.yaml": "490fcc3a0c333838fb9a44cbb2056734cf438b38317d404c944c3b50b2d6c28e",
+      "results.csv": "cdfcb150d6ae49d47e6f3c6b2c275822f8a24f11c7f3ecbfeffeb6a977687381"
+    }
+  },
+  "best_checkpoint": {
+    "epoch": 67,
+    "training_checkpoint_sha256": "4d82424c90eb6d8cfbd35a4fa2139b002da61b2362b8d07c0dbf3767da592239",
+    "fitness": 0.45759
+  },
+  "best_epoch_row": {
+    "epoch": "67",
+    "time": "472.362",
+    "train/box_loss": "0.83736",
+    "train/cls_loss": "0.5056",
+    "train/dfl_loss": "0.99591",
+    "metrics/precision(B)": "0.76347",
+    "metrics/recall(B)": "0.70674",
+    "metrics/mAP50(B)": "0.78623",
+    "metrics/mAP50-95(B)": "0.45759",
+    "val/box_loss": "1.40678",
+    "val/cls_loss": "0.93266",
+    "val/dfl_loss": "1.35792",
+    "lr/pg0": "0.0003466",
+    "lr/pg1": "0.0003466",
+    "lr/pg2": "0.0003466"
+  },
+  "last_epoch_row": {
+    "epoch": "87",
+    "time": "608.225",
+    "train/box_loss": "0.71241",
+    "train/cls_loss": "0.41292",
+    "train/dfl_loss": "0.9347",
+    "metrics/precision(B)": "0.7857",
+    "metrics/recall(B)": "0.67949",
+    "metrics/mAP50(B)": "0.75911",
+    "metrics/mAP50-95(B)": "0.44538",
+    "val/box_loss": "1.437",
+    "val/cls_loss": "1.03554",
+    "val/dfl_loss": "1.37012",
+    "lr/pg0": "0.0001486",
+    "lr/pg1": "0.0001486",
+    "lr/pg2": "0.0001486"
+  },
+  "validation": {
+    "split": "val",
+    "architecture": "yolo11n",
+    "image_size": 640,
+    "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+    "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+    "device": "0",
+    "batch": 4,
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.250",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "gpu": "Tesla T4",
+    "overall": {
+      "precision": 0.7508976003775525,
+      "recall": 0.7145683416338312,
+      "mAP50": 0.7879247924997421,
+      "mAP50-95": 0.45777174668789555
+    },
+    "per_class": {
+      "With Helmet": {
+        "precision": 0.7663286042244157,
+        "recall": 0.720803349934329,
+        "mAP50": 0.8072273788269202,
+        "mAP50-95": 0.4903535776123375
+      },
+      "Without Helmet": {
+        "precision": 0.7354665965306891,
+        "recall": 0.7083333333333334,
+        "mAP50": 0.7686222061725642,
+        "mAP50-95": 0.4251899157634534
+      }
+    },
+    "speed_ms_per_image": {
+      "preprocess": 0.36340272368151044,
+      "inference": 8.448842157891153,
+      "loss": 0.002442539476688628,
+      "postprocess": 1.3117326315801547
+    }
+  },
+  "training_plots": [
+    "BoxF1_curve.svg",
+    "BoxPR_curve.svg",
+    "BoxP_curve.svg",
+    "BoxR_curve.svg",
+    "confusion_matrix.svg",
+    "confusion_matrix_normalized.svg",
+    "labels.jpg",
+    "results.svg",
+    "train_batch0.jpg",
+    "train_batch1.jpg",
+    "train_batch2.jpg",
+    "val_batch0_labels.jpg",
+    "val_batch0_pred.jpg"
+  ],
+  "validation_plots": [
+    "BoxF1_curve.svg",
+    "BoxPR_curve.svg",
+    "BoxP_curve.svg",
+    "BoxR_curve.svg",
+    "confusion_matrix.svg",
+    "confusion_matrix_normalized.svg",
+    "val_batch0_labels.jpg",
+    "val_batch0_pred.jpg",
+    "val_batch1_labels.jpg",
+    "val_batch1_pred.jpg",
+    "val_batch2_labels.jpg",
+    "val_batch2_pred.jpg"
+  ],
+  "recovery_versions": [
+    {
+      "epoch": 1,
+      "version": 3,
+      "files": {
+        "baseline-epoch-001-recovery.zip.bin": "1bd380ee3a48eba3def6ccae6bd9772d2aa163a93a9a9dedf2ade8e6fd49a0cb",
+        "results.csv": "249ec623932b7d478dc82fe9ef4e13d9ee840f70a07d102b8d5bed7285d027c4",
+        "training-progress.json": "4f205c7b7ccd438d755fcb8e73ff5da4e87e6eb6772539c9fb3dbd6c3b0d0ed5"
+      }
+    },
+    {
+      "epoch": 5,
+      "version": 4,
+      "files": {
+        "baseline-epoch-005-recovery.zip.bin": "f23099df70752ea5dfb7b96701f6f2915fb525e88553e07108620c9ebdb689df",
+        "results.csv": "425d694283cf629a971f395d58bfacb785fa7b0eb6c5b9a61edcb44552ded85d",
+        "training-progress.json": "4952015720834d9321d7211977933f04f7d504880b7c4249e7f848e646e89ec5"
+      }
+    },
+    {
+      "epoch": 10,
+      "version": 5,
+      "files": {
+        "baseline-epoch-010-recovery.zip.bin": "b7fcd895b44f729668daa6c06a490b4aa5becaa6df91fc973b2040677dd28a65",
+        "results.csv": "8710bfc17b31185d90701c155cbc59dc0cd0ddb97cf8dbbaf052058fbab5ca28",
+        "training-progress.json": "55e0a90a00d6ab0156aabd13d18542108f18ea88bbc66e9005749537bea1258b"
+      }
+    },
+    {
+      "epoch": 15,
+      "version": 6,
+      "files": {
+        "baseline-epoch-015-recovery.zip.bin": "39603723535666048694b9890e9e4c7b90d0f86e5925e44e1a3d10ff31a46cd8",
+        "results.csv": "5ee27039eec60610ec4d1de31149be3930db13c6a627d3d55b532004a12875e4",
+        "training-progress.json": "b0d42735ee6453e971ad157b148087eb785b37c2c346c341f2a5f51a204df5e9"
+      }
+    },
+    {
+      "epoch": 20,
+      "version": 7,
+      "files": {
+        "baseline-epoch-020-recovery.zip.bin": "9eb745176ad546655cef3c163148c32877e9c98dbdbc22bfcfab54265196042e",
+        "results.csv": "640cc605cb75acefa2ff11146103269e8efdca47c8f135ed8f5d563aa8fa49f8",
+        "training-progress.json": "0af3c977240f805eee27cb128b741877f445b5f8d9fb33b45296603a904b58c8"
+      }
+    },
+    {
+      "epoch": 25,
+      "version": 8,
+      "files": {
+        "baseline-epoch-025-recovery.zip.bin": "a71261f57d2905362c7de8d7fb8639c58538ef6d00609f722ebac056c09a521e",
+        "results.csv": "1868dc65acb4ecc221fd4b6dcb5190bfba40334e79ff37dee5978d9388acaca7",
+        "training-progress.json": "447d315b4fa5d3a3d991a065486f979bab0c2f7802694a33a6dba8f87894f2b5"
+      }
+    },
+    {
+      "epoch": 30,
+      "version": 9,
+      "files": {
+        "baseline-epoch-030-recovery.zip.bin": "543bc4f3272b2ab0b73385b876d4b130b64715fdd9489d7672a26d80d24304ca",
+        "results.csv": "97c510ccd0eca87df4cfde8a1addd6c47d585dd29f3af09954892c3845a6676a",
+        "training-progress.json": "c8246ab472a0cd1b335c3682ec4c4df9deaf5c4f64464d34a9377cf6b6bae5c8"
+      }
+    },
+    {
+      "epoch": 35,
+      "version": 10,
+      "files": {
+        "baseline-epoch-035-recovery.zip.bin": "0465859d47389c002eda79b0690b10d9915342f544a448512c64f1cd021c16f9",
+        "results.csv": "a7cae53ad3033fd66295523e39f2c2b544149d55d9be13fc2072181b670e1054",
+        "training-progress.json": "51aa2223efcff574ed2d905bb6c323c0bd0210af7eee650f44564162ad872371"
+      }
+    },
+    {
+      "epoch": 40,
+      "version": 11,
+      "files": {
+        "baseline-epoch-040-recovery.zip.bin": "942258014e2c01fd211097c3bed1d50185fdb3ec02341f8b8e99b6dbaaedcaea",
+        "results.csv": "122a5945e36668e2dc817489473b7a65d2ce26e8646ba7d4ca2d02cf5676e44c",
+        "training-progress.json": "f420a165a30fd0424eca8d2dc6d8f5b74a040d20046c43f4ce04b1198f13e53b"
+      }
+    },
+    {
+      "epoch": 45,
+      "version": 12,
+      "files": {
+        "baseline-epoch-045-recovery.zip.bin": "36ec38d94969480efb4e5c603f0b176ba41b1e4113503f5f39a8a7b7236d294b",
+        "results.csv": "4f1ef3cc8c5406f1a797f3290d3afe695eaf64dc22c902f637ff95e1d4686382",
+        "training-progress.json": "b494536daf67a746f73aca7ad67cde333092a2cac94a0989d640635342ab1dab"
+      }
+    },
+    {
+      "epoch": 50,
+      "version": 13,
+      "files": {
+        "baseline-epoch-050-recovery.zip.bin": "51e2f92c0562dccdcf0d3ba2a2b04b4724cefb07f95eadb32b14de94acd4cc9d",
+        "results.csv": "df9d88e16917a73662c77deec1cdf4c8b5c9935e3866204e9d1677f1dc5b6a79",
+        "training-progress.json": "3eaa5c6590b655b581f0f627f0938d4fe1c5d51e655d3590e24e0469562e01a2"
+      }
+    },
+    {
+      "epoch": 55,
+      "version": 14,
+      "files": {
+        "baseline-epoch-055-recovery.zip.bin": "05b3b2f84b3f21b7d1744c101b06998a037cf16f3ccf588dc6514d9decbec521",
+        "results.csv": "994154db7a38081b6cefe93d08846d11a319f20f9ab981f595eee6f4af09f573",
+        "training-progress.json": "12ada86b8d62cb06da2bb369ce86d31599c24ee950335ff7073329721a932917"
+      }
+    },
+    {
+      "epoch": 60,
+      "version": 15,
+      "files": {
+        "baseline-epoch-060-recovery.zip.bin": "a14b0a4b83834dc0883df45b9b65757bd7c849290615d1417e9103f493bf3f6e",
+        "results.csv": "0769603c391d898f7db013bf385a93a8fe2bb501d0a69d27c5e7d157021364d0",
+        "training-progress.json": "465ab1d84c8395d3db4edcf7a8c5cf82876a87c0db22748a86c2507ee848ab8b"
+      }
+    },
+    {
+      "epoch": 65,
+      "version": 16,
+      "files": {
+        "baseline-epoch-065-recovery.zip.bin": "33b4186075ec848261928fe430597ae86cb192c29d128be0c7ed21a0ec61fe78",
+        "results.csv": "755c6f5b2668292283e4ee5baeefbdaaf2d9b676ee09b7f648224b0921772352",
+        "training-progress.json": "324256e422de002a63b74044e3b320b5f8a15548ad4ad7865510c78de6ede58e"
+      }
+    },
+    {
+      "epoch": 70,
+      "version": 17,
+      "files": {
+        "baseline-epoch-070-recovery.zip.bin": "2689ca965ee7cd29c0dbcc10d7b9da0ee661533bc797cce78dedaaac05bad9b7",
+        "results.csv": "e516d3a151f21f6e0c2070d0bfc821ffca8cd2db1095b8986ea4d4e620a147bf",
+        "training-progress.json": "9159136f0cb13c94d248246718e658a26f5240bb77269de2ed50c343801b8511"
+      }
+    },
+    {
+      "epoch": 75,
+      "version": 18,
+      "files": {
+        "baseline-epoch-075-recovery.zip.bin": "f66b4826058f62e6b74d96267999c00866ad08a3eec140c164e550908e70633c",
+        "results.csv": "8d43c4015d3a257dca05c68c0bb95c0117e28734096627f6f819018ed04c6f7d",
+        "training-progress.json": "f1c8be8047d91a2a4caed12bad62fdf11fbf961e1b149ade5233978f6159bfc8"
+      }
+    },
+    {
+      "epoch": 80,
+      "version": 19,
+      "files": {
+        "baseline-epoch-080-recovery.zip.bin": "158c2cf92c3ab2513398e22a156286d2445f10de1a0a9a56e75110e31f0ae11b",
+        "results.csv": "438309486cf28012ad8f90af8c01a7b1be3e405882f1177633a8074ac6997265",
+        "training-progress.json": "86d1b4484105d8030be7d0768dd29f720209322011c93df1979b82ae2a9a6afb"
+      }
+    },
+    {
+      "epoch": 85,
+      "version": 20,
+      "files": {
+        "baseline-epoch-085-recovery.zip.bin": "2eeef852c854b4dd7b8251ad8b11d8ae66e5dae3190e5ed291c6ea8ae61fe3d7",
+        "results.csv": "fb9127eb29f20830f34568e564571fcde33c7b8973ae4fdbca2efdf122e31d0e",
+        "training-progress.json": "822ae2fbc23efdbd0ee86c2042668d3f2f54dd3b154c4131cea6df4580676d3c"
+      }
+    },
+    {
+      "epoch": 87,
+      "version": 21,
+      "files": {
+        "baseline-epoch-087-recovery.zip.bin": "16c7aa0db8858e6b69d1c59591c0958ce73edb3bed3ff30061ac70ab32e602ff",
+        "results.csv": "cdfcb150d6ae49d47e6f3c6b2c275822f8a24f11c7f3ecbfeffeb6a977687381",
+        "training-progress.json": "10335c94a9b972e8124629999ab3afd0ba9aa92c47a01924e387375cd8b9f743"
+      }
+    }
+  ],
+  "held_out_evaluation": false,
+  "model_selection_frozen": false,
+  "export_zip": {
+    "filename": "yolo11n_cloud_v2_baseline_20261221_r01_export.zip",
+    "sha256": "d4604d7ec24baea958b329358982ce55d443291e8e94f102af129c06ba162843"
+  }
+}

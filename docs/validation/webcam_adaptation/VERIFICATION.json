@@ -1,0 +1,32 @@
+{
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "protected_files_checked": 6385,
+  "changed_protected_files": [],
+  "python_tests": "87 passed (original 79 plus 8 new), 2 existing dependency warnings, 10.79 seconds",
+  "focused_capture_and_camera_tests": "16 passed",
+  "physical_camera_check": "success; actual 640x480 frame read; no images saved; camera released",
+  "human_manual_capture_session_tested": false,
+  "cuda_available": false,
+  "gpu_hardware": [
+    "AMD Radeon (TM) Graphics"
+  ],
+  "cloud_gpu_checked": false,
+  "captured_images": 0,
+  "training_started": false,
+  "training_ready": false,
+  "existing_project_files_modified": [],
+  "files_created": [
+    "src/webcam_collection.py",
+    "scripts/capture_webcam_adaptation.py",
+    "tests/test_webcam_collection.py",
+    "configs/webcam_adaptation_v1.yaml",
+    "data/webcam_adaptation/README.md",
+    "data/webcam_adaptation/manifests/dataset_manifest.json",
+    "data/webcam_adaptation/collection_notes/README.md",
+    "docs/validation/webcam_adaptation/DATA_COLLECTION_GUIDE.md",
+    "docs/validation/webcam_adaptation/EXPERIMENT_PLAN.md",
+    "docs/validation/webcam_adaptation/BASELINE.md",
+    "docs/validation/webcam_adaptation/inspection.json",
+    "docs/validation/webcam_adaptation/VERIFICATION.json"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "verified_at_utc": "2026-12-27T17:40:55.343089+00:00",
+  "selection_sha256": "65caaad77ffd0e1b48a937711aa8f491fa24c589307cb96e6137c294d1ed4769",
+  "evaluator_selection_sha256": "e7eb4a45bc840289c10d5d189fd71778ca250477c35f838656f9e7324164da5e",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "test_image_or_label_bytes_read_before_freeze": false
+}

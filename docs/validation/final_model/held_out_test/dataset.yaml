@@ -1,0 +1,7 @@
+names:
+  0: With Helmet
+  1: Without Helmet
+path: /kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2
+test: images/test
+train: images/train
+val: images/val

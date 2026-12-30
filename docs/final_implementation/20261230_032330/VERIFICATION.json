@@ -1,0 +1,145 @@
+{
+  "production_model": "yolov8s",
+  "checkpoint": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt",
+  "checkpoint_sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd",
+  "archive_sha256": "d0947e7645e79fbbcc1cc9dbd1d52784b6cb84fd9add96c88a5c3031d997dfdb",
+  "protected_files_verified": 2106,
+  "changed_protected_files": [],
+  "modified_application_files": [
+    "src/helmet_detection.py",
+    "src/webcam.py",
+    "backend/main.py",
+    "frontend/src/App.jsx",
+    "frontend/src/LivePage.jsx",
+    "frontend/tests/web.spec.js",
+    "tests/test_web_backend.py",
+    "scripts/run_helmet_demo.py",
+    "README.md",
+    "RUN_GUIDE.md"
+  ],
+  "new_files": [
+    "src/model_config.py",
+    "tests/test_model_integration.py",
+    "notebooks/Helmet_Detection_Final.ipynb",
+    "docs/FINAL_YOLOV8_VERIFICATION.md",
+    "docs/UNIVERSITY_REQUIREMENTS.md"
+  ],
+  "python_tests": {
+    "passed": 121,
+    "warnings": 2,
+    "seconds": 12.21
+  },
+  "browser_tests": {
+    "passed": 10,
+    "seconds": 10.7
+  },
+  "production_build": "PASS",
+  "performance": {
+    "browser": [
+      {
+        "frames": 21,
+        "fps": 5.236085871803492,
+        "http_median_ms": 120.59999999776483,
+        "service_median_ms": 111.55,
+        "capture_to_response_median_ms": 129.54999999701977
+      },
+      {
+        "frames": 20,
+        "fps": 5.329070077274161,
+        "http_median_ms": 125.10000000149012,
+        "service_median_ms": 117.2,
+        "capture_to_response_median_ms": 135.89999999850988
+      }
+    ],
+    "browser_method": "Actual completed responses; split sessions at >500ms gap, exclude first3 each. Includes cloned-response timing instrumentation. Not sensor-to-display latency.",
+    "desktop": {
+      "frames": 21,
+      "fps": 8.108354323615908,
+      "inference_median_ms": 101.88804999779677
+    },
+    "scenarios_staged": false
+  },
+  "cpu": {
+    "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\models\\experiments\\yolov8s_cloud_v2_20261229T213751Z_6846b928\\training\\weights\\best.pt",
+    "load_ms": 2455.1946000065072,
+    "warm_median_ms": 82.0879499988223,
+    "warm_mean_ms": 94.15089166759572,
+    "warm_samples": 12,
+    "PNG_Pillow_RGB_matches_OpenCV_BGR_to_RGB": true,
+    "direct_image_frame_predictions_exact_match": true,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.8201176524162292,
+        "box": [
+          197.19207763671875,
+          101.95804595947266,
+          218.38424682617188,
+          124.43546295166016
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.8153064250946045,
+        "box": [
+          67.40986633300781,
+          100.86304473876953,
+          87.07611846923828,
+          121.92058563232422
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7308783531188965,
+        "box": [
+          284.4906311035156,
+          106.82330322265625,
+          301.19317626953125,
+          124.9140853881836
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.5285885334014893,
+        "box": [
+          109.72786712646484,
+          102.72357177734375,
+          132.6589813232422,
+          124.55525207519531
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.32819250226020813,
+        "box": [
+          260.7664794921875,
+          108.69595336914062,
+          276.5894775390625,
+          126.71902465820312
+        ]
+      }
+    ],
+    "note": "Validation image functional/performance test, not a new accuracy evaluation. load_ms includes checkpoint hash and first lazy Ultralytics import, excludes interpreter startup."
+  },
+  "headed_browser_hardware_attempt": "Interrupted: Target page, context or browser has been closed; headless real-camera retry passed",
+  "browser_hardware": "Actual camera, headless Chrome,41 frames/two sessions; tracks ended; no page errors; both classes in image after camera",
+  "desktop_hardware": "Actual visible Tkinter,21 frames; same detector; device released; both classes in image before/after camera",
+  "accuracy_scenarios": "NOT VERIFIED: user unavailable; very dim unstaged hooded-head browser frame had zero detections",
+  "adaptation_data_ready": false,
+  "retraining": false,
+  "historical_results_changed": false,
+  "packages_installed": false,
+  "existing_submission_zips_updated": false,
+  "modified_documentation_files": [
+    "README.md",
+    "RUN_GUIDE.md",
+    "docs/FINAL_PROJECT_STATUS.md"
+  ],
+  "final_report": "docs\\FINAL_YOLOV8_VERIFICATION.md",
+  "compliance_matrix": "docs/UNIVERSITY_REQUIREMENTS.md"
+}

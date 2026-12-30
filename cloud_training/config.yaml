@@ -1,0 +1,32 @@
+models:
+  yolo11n: yolo11n.pt
+  yolo11s: yolo11s.pt
+fallback_batch: 4
+train:
+  imgsz: 640
+  epochs: 100
+  patience: 20
+  batch: -1
+  optimizer: AdamW
+  lr0: 0.001
+  lrf: 0.01
+  weight_decay: 0.0005
+  seed: 42
+  deterministic: true
+  workers: 2
+  val: true
+  save: true
+  plots: true
+  cache: false
+  amp: true
+  hsv_h: 0.01
+  hsv_s: 0.35
+  hsv_v: 0.25
+  degrees: 8.0
+  translate: 0.08
+  scale: 0.25
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 0.5
+  close_mosaic: 10
+  mixup: 0.0

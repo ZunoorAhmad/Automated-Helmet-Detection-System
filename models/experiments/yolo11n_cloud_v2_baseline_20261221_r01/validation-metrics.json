@@ -1,0 +1,39 @@
+{
+  "split": "val",
+  "architecture": "yolo11n",
+  "image_size": 640,
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "device": "0",
+  "batch": 4,
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.250",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4",
+  "overall": {
+    "precision": 0.7508976003775525,
+    "recall": 0.7145683416338312,
+    "mAP50": 0.7879247924997421,
+    "mAP50-95": 0.45777174668789555
+  },
+  "per_class": {
+    "With Helmet": {
+      "precision": 0.7663286042244157,
+      "recall": 0.720803349934329,
+      "mAP50": 0.8072273788269202,
+      "mAP50-95": 0.4903535776123375
+    },
+    "Without Helmet": {
+      "precision": 0.7354665965306891,
+      "recall": 0.7083333333333334,
+      "mAP50": 0.7686222061725642,
+      "mAP50-95": 0.4251899157634534
+    }
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.36340272368151044,
+    "inference": 8.448842157891153,
+    "loss": 0.002442539476688628,
+    "postprocess": 1.3117326315801547
+  }
+}

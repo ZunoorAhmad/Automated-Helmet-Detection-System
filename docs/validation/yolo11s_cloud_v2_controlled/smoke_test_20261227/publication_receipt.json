@@ -1,0 +1,17 @@
+{
+  "dataset": "zunoorahmad19/helmet-yolo11s-v2-controlled-recovery-20261227",
+  "version": 2,
+  "sha256": {
+    "smoke_test_report.json": "415089e2e199a4a08515f907f4bda87860b35c1f42c644365123e6bdc3c621d2",
+    "execution.log": "aae60ae5e284dd8359b8a658e0b291f311b5139c27939f40454e6981c734deb5",
+    "environment.json": "168a5fce82f108084dccb3b7066585ebf6139ed65cd77ca13faf68ba4efe7ffb",
+    "default_amp_attempt.log": "eb701ef87c289ae862f259e88c22cd49d1d727df8f964a8bd3bc4f5e7b17771b",
+    "default_amp_attempt.json": "9ad2b4c5b2a44615ebe3861eece9622fcdae3410c2a4a051351ea8e9c6a7549d",
+    "training_metadata.json": "20f768ff3007d28910ab7d22b50492325b9aa025c8e37eb4dcfa83e157c5f7ab",
+    "validation_metadata.json": "b045126e3ad99d21cec4343e3413c9a3464555e06540ae2e800a22514918f3ce",
+    "smoke_config.yaml": "02586021d70fa2105b7055f66156493f2416cd0f24b0e746e8f3da2fc5d16b38",
+    "results.csv": "1dbe7ab20725627b68bf24a74dfd56f48dee2997a0a654620bda387cb84963f2",
+    "args.yaml": "cd8bfa67d23721be3e73729ee163a652912aa0b9d90c5379e6bcd2e64338fa1a",
+    "artifact_sha256.json": "67f93fc3ad8544aee96b7bb06694480b3edad608e70c298f4f87ad4804fa0aaa"
+  }
+}

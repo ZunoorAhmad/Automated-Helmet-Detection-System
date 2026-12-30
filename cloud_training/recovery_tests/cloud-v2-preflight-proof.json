@@ -1,0 +1,20 @@
+{
+  "dataset_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2",
+  "tools_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-cloud-tools-v2/helmet-cloud-tools-v2-remediated",
+  "split_counts": {
+    "train": 373,
+    "val": 76,
+    "test": 75
+  },
+  "object_counts": {
+    "0": 663,
+    "1": 328
+  },
+  "frozen_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "official_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "probe_path": "/kaggle/input/notebooks/zunoorahmad19/helmet-recovery-probe-verify-20261221/recovery-probe-fc1037db9bf642ca9ea777fd18ee5dee.zip",
+  "probe_sha256": "9bc9313934c32abfcd98a7dd08ddc50bbe4a522665a05124d3eaaeb2b8c5aeef",
+  "gpu_preflight": true,
+  "recovery_preflight": true,
+  "run_switches_enabled": false
+}

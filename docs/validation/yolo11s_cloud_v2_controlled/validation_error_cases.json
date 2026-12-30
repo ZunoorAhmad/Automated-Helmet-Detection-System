@@ -1,0 +1,42 @@
+[
+  {
+    "image": "BikesHelmets180.png",
+    "category": "Unmatched prediction",
+    "evidence": "No matched label, Without Helmet prediction at 0.910, IoU 0.153"
+  },
+  {
+    "image": "BikesHelmets236.png",
+    "category": "Unmatched prediction",
+    "evidence": "No matched label, With Helmet prediction at 0.813, IoU 0.000"
+  },
+  {
+    "image": "BikesHelmets10.png",
+    "category": "Missed annotation",
+    "evidence": "Without Helmet label"
+  },
+  {
+    "image": "BikesHelmets220.png",
+    "category": "Poor localization",
+    "evidence": "With Helmet label, With Helmet prediction at 0.662, IoU 0.482"
+  },
+  {
+    "image": "BikesHelmets662.png",
+    "category": "Helmet status confusion",
+    "evidence": "Without Helmet label, With Helmet prediction at 0.753, IoU 0.835"
+  },
+  {
+    "image": "BikesHelmets411.png",
+    "category": "Small-object failure",
+    "evidence": "With Helmet label, 16.8 px size"
+  },
+  {
+    "image": "BikesHelmets351.png",
+    "category": "Crowded-scene failure",
+    "evidence": "With Helmet label, 7/9 labels matched"
+  },
+  {
+    "image": "BikesHelmets303.png",
+    "category": "Crowded-scene failure",
+    "evidence": "With Helmet label, 5/8 labels matched"
+  }
+]

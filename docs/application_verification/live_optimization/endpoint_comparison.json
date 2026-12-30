@@ -1,0 +1,688 @@
+[
+  {
+    "image": "bare_head/camera_config_0.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.3752569556236267,
+        "box": [
+          194.62747192382812,
+          148.97105407714844,
+          393.8258972167969,
+          393.254150390625
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.3752569556236267,
+        "box": [
+          194.62747192382812,
+          148.97105407714844,
+          393.8258972167969,
+          393.254150390625
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.3752569556236267,
+        "box": [
+          194.62747192382812,
+          148.97105407714844,
+          393.8258972167969,
+          393.254150390625
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "bare_head/camera_config_1.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5175362229347229,
+        "box": [
+          274.22967529296875,
+          135.1691131591797,
+          469.88275146484375,
+          392.87518310546875
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5175362229347229,
+        "box": [
+          274.22967529296875,
+          135.1691131591797,
+          469.88275146484375,
+          392.87518310546875
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5175362229347229,
+        "box": [
+          274.22967529296875,
+          135.1691131591797,
+          469.88275146484375,
+          392.87518310546875
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_0.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7505712509155273,
+        "box": [
+          290.257568359375,
+          171.01278686523438,
+          501.01385498046875,
+          415.8382263183594
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7505712509155273,
+        "box": [
+          290.257568359375,
+          171.01278686523438,
+          501.01385498046875,
+          415.8382263183594
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7505712509155273,
+        "box": [
+          290.257568359375,
+          171.01278686523438,
+          501.01385498046875,
+          415.8382263183594
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_1.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7890876531600952,
+        "box": [
+          217.4652099609375,
+          121.95662689208984,
+          375.3244934082031,
+          307.111572265625
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7890876531600952,
+        "box": [
+          217.4652099609375,
+          121.95662689208984,
+          375.3244934082031,
+          307.111572265625
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7890876531600952,
+        "box": [
+          217.4652099609375,
+          121.95662689208984,
+          375.3244934082031,
+          307.111572265625
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_2.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5969061255455017,
+        "box": [
+          200.59085083007812,
+          85.64698028564453,
+          296.69610595703125,
+          205.16171264648438
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5969061255455017,
+        "box": [
+          200.59085083007812,
+          85.64698028564453,
+          296.69610595703125,
+          205.16171264648438
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5969061255455017,
+        "box": [
+          200.59085083007812,
+          85.64698028564453,
+          296.69610595703125,
+          205.16171264648438
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_3.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7718924880027771,
+        "box": [
+          287.2333984375,
+          168.31951904296875,
+          497.958740234375,
+          413.70416259765625
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7718924880027771,
+        "box": [
+          287.2333984375,
+          168.31951904296875,
+          497.958740234375,
+          413.70416259765625
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7718924880027771,
+        "box": [
+          287.2333984375,
+          168.31951904296875,
+          497.958740234375,
+          413.70416259765625
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_4.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.8002335429191589,
+        "box": [
+          214.38414001464844,
+          127.65504455566406,
+          373.4826965332031,
+          309.28070068359375
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.8002335429191589,
+        "box": [
+          214.38414001464844,
+          127.65504455566406,
+          373.4826965332031,
+          309.28070068359375
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.8002335429191589,
+        "box": [
+          214.38414001464844,
+          127.65504455566406,
+          373.4826965332031,
+          309.28070068359375
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_5.jpg",
+    "direct": [],
+    "frame": [],
+    "image_upload": [],
+    "exact_match": true
+  },
+  {
+    "image": "camera_config_6.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7128956913948059,
+        "box": [
+          287.5748291015625,
+          166.39117431640625,
+          499.2027587890625,
+          414.36236572265625
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7128956913948059,
+        "box": [
+          287.5748291015625,
+          166.39117431640625,
+          499.2027587890625,
+          414.36236572265625
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.7128956913948059,
+        "box": [
+          287.5748291015625,
+          166.39117431640625,
+          499.2027587890625,
+          414.36236572265625
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "empty_scene/camera_config_0.jpg",
+    "direct": [],
+    "frame": [],
+    "image_upload": [],
+    "exact_match": true
+  },
+  {
+    "image": "empty_scene/camera_config_1.jpg",
+    "direct": [],
+    "frame": [],
+    "image_upload": [],
+    "exact_match": true
+  },
+  {
+    "image": "helmet_in_hand/camera_config_0.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5365272760391235,
+        "box": [
+          230.8333740234375,
+          2.8206634521484375,
+          394.54217529296875,
+          209.20260620117188
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.4847842752933502,
+        "box": [
+          230.32289123535156,
+          0.02117919921875,
+          394.2977294921875,
+          205.60777282714844
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5365272760391235,
+        "box": [
+          230.8333740234375,
+          2.8206634521484375,
+          394.54217529296875,
+          209.20260620117188
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.4847842752933502,
+        "box": [
+          230.32289123535156,
+          0.02117919921875,
+          394.2977294921875,
+          205.60777282714844
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.5365272760391235,
+        "box": [
+          230.8333740234375,
+          2.8206634521484375,
+          394.54217529296875,
+          209.20260620117188
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.4847842752933502,
+        "box": [
+          230.32289123535156,
+          0.02117919921875,
+          394.2977294921875,
+          205.60777282714844
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "helmet_in_hand/camera_config_1.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.6113990545272827,
+        "box": [
+          231.7228240966797,
+          4.7370452880859375,
+          392.74847412109375,
+          208.75360107421875
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.45558178424835205,
+        "box": [
+          231.44126892089844,
+          1.085845947265625,
+          394.20556640625,
+          206.51815795898438
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.40317395329475403,
+        "box": [
+          553.3790283203125,
+          400.4593811035156,
+          639.385986328125,
+          479.8704528808594
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.6113990545272827,
+        "box": [
+          231.7228240966797,
+          4.7370452880859375,
+          392.74847412109375,
+          208.75360107421875
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.45558178424835205,
+        "box": [
+          231.44126892089844,
+          1.085845947265625,
+          394.20556640625,
+          206.51815795898438
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.40317395329475403,
+        "box": [
+          553.3790283203125,
+          400.4593811035156,
+          639.385986328125,
+          479.8704528808594
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.6113990545272827,
+        "box": [
+          231.7228240966797,
+          4.7370452880859375,
+          392.74847412109375,
+          208.75360107421875
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.45558178424835205,
+        "box": [
+          231.44126892089844,
+          1.085845947265625,
+          394.20556640625,
+          206.51815795898438
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.40317395329475403,
+        "box": [
+          553.3790283203125,
+          400.4593811035156,
+          639.385986328125,
+          479.8704528808594
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "helmet_worn/camera_config_0.jpg",
+    "direct": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.26699501276016235,
+        "box": [
+          232.95977783203125,
+          146.0198211669922,
+          516.85302734375,
+          435.79693603515625
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.26699501276016235,
+        "box": [
+          232.95977783203125,
+          146.0198211669922,
+          516.85302734375,
+          435.79693603515625
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.26699501276016235,
+        "box": [
+          232.95977783203125,
+          146.0198211669922,
+          516.85302734375,
+          435.79693603515625
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "helmet_worn/camera_config_1.jpg",
+    "direct": [],
+    "frame": [],
+    "image_upload": [],
+    "exact_match": true
+  },
+  {
+    "image": "production_route/camera_config_0.jpg",
+    "direct": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.592227041721344,
+        "box": [
+          199.19381713867188,
+          20.243942260742188,
+          363.4215393066406,
+          187.16885375976562
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.592227041721344,
+        "box": [
+          199.19381713867188,
+          20.243942260742188,
+          363.4215393066406,
+          187.16885375976562
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.592227041721344,
+        "box": [
+          199.19381713867188,
+          20.243942260742188,
+          363.4215393066406,
+          187.16885375976562
+        ]
+      }
+    ],
+    "exact_match": true
+  },
+  {
+    "image": "production_route/camera_config_1.jpg",
+    "direct": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.6647796630859375,
+        "box": [
+          201.75711059570312,
+          22.100372314453125,
+          371.1197814941406,
+          196.10452270507812
+        ]
+      }
+    ],
+    "frame": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.6647796630859375,
+        "box": [
+          201.75711059570312,
+          22.100372314453125,
+          371.1197814941406,
+          196.10452270507812
+        ]
+      }
+    ],
+    "image_upload": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.6647796630859375,
+        "box": [
+          201.75711059570312,
+          22.100372314453125,
+          371.1197814941406,
+          196.10452270507812
+        ]
+      }
+    ],
+    "exact_match": true
+  }
+]

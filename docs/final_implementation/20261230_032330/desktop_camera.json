@@ -1,0 +1,141 @@
+{
+  "physical_camera": true,
+  "frames": [
+    {
+      "at": 47055.8315387,
+      "fps": null,
+      "inference_ms": 137.09609999932582,
+      "detections": []
+    },
+    {
+      "at": 47055.9211323,
+      "fps": 9.244681766165032,
+      "inference_ms": 104.82349999801954,
+      "detections": []
+    },
+    {
+      "at": 47056.1050403,
+      "fps": 6.881043276407113,
+      "inference_ms": 179.59310000151163,
+      "detections": []
+    },
+    {
+      "at": 47056.2256774,
+      "fps": 7.600840348981106,
+      "inference_ms": 100.90420000051381,
+      "detections": []
+    },
+    {
+      "at": 47056.346319,
+      "fps": 7.409565786527991,
+      "inference_ms": 141.9774000023608,
+      "detections": []
+    },
+    {
+      "at": 47056.4650579,
+      "fps": 7.718142095072768,
+      "inference_ms": 105.3193999978248,
+      "detections": []
+    },
+    {
+      "at": 47056.6216496,
+      "fps": 7.5068424869765975,
+      "inference_ms": 129.46509999892442,
+      "detections": []
+    },
+    {
+      "at": 47056.7253219,
+      "fps": 7.634327075557564,
+      "inference_ms": 113.85389999486506,
+      "detections": []
+    },
+    {
+      "at": 47056.8413207,
+      "fps": 7.84754572912601,
+      "inference_ms": 99.99059999972815,
+      "detections": []
+    },
+    {
+      "at": 47057.0109765,
+      "fps": 7.482130801121272,
+      "inference_ms": 180.9399999983725,
+      "detections": []
+    },
+    {
+      "at": 47057.1285997,
+      "fps": 7.66101832554143,
+      "inference_ms": 99.87920000276063,
+      "detections": []
+    },
+    {
+      "at": 47057.2142242,
+      "fps": 7.728331824858988,
+      "inference_ms": 93.87469999637688,
+      "detections": []
+    },
+    {
+      "at": 47057.431397,
+      "fps": 7.642069316467038,
+      "inference_ms": 190.45679999544518,
+      "detections": []
+    },
+    {
+      "at": 47057.5160265,
+      "fps": 7.694499440884769,
+      "inference_ms": 92.58240000053775,
+      "detections": []
+    },
+    {
+      "at": 47057.6389656,
+      "fps": 7.898431853238484,
+      "inference_ms": 102.87189999507973,
+      "detections": []
+    },
+    {
+      "at": 47057.7192091,
+      "fps": 7.955759611930706,
+      "inference_ms": 96.13900000113063,
+      "detections": []
+    },
+    {
+      "at": 47057.8431762,
+      "fps": 8.28443377260785,
+      "inference_ms": 96.54549999686424,
+      "detections": []
+    },
+    {
+      "at": 47057.9317918,
+      "fps": 8.430894947076187,
+      "inference_ms": 93.16190000390634,
+      "detections": []
+    },
+    {
+      "at": 47058.0167612,
+      "fps": 8.415193530975433,
+      "inference_ms": 96.38059999997495,
+      "detections": []
+    },
+    {
+      "at": 47058.172731,
+      "fps": 8.618058175675973,
+      "inference_ms": 151.3000999984797,
+      "detections": []
+    },
+    {
+      "at": 47058.3222804,
+      "fps": 8.253147812476007,
+      "inference_ms": 150.14430000155699,
+      "detections": []
+    }
+  ],
+  "camera_error": null,
+  "releases": [
+    true
+  ],
+  "same_detector": true,
+  "image_before": "Total: 5   |   With Helmet: 4   |   Without Helmet: 1",
+  "last_camera_status": "No objects detected. Total: 0   |   With Helmet: 0   |   Without Helmet: 0   |   Processing: 8.6 FPS   |   Inference: 151.3 ms",
+  "image_after": "Total: 5   |   With Helmet: 4   |   Without Helmet: 1",
+  "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\models\\experiments\\yolov8s_cloud_v2_20261229T213751Z_6846b928\\training\\weights\\best.pt",
+  "staged_accuracy_scenarios": false
+}

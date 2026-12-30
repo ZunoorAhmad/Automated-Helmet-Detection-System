@@ -1,0 +1,45 @@
+{
+  "split": "val",
+  "runs": [
+    {
+      "mode": "epoch",
+      "duration_seconds": 5.744205033000071,
+      "memory": {
+        "allocated_peak_bytes": 2900555776,
+        "reserved_peak_bytes": 4364173312,
+        "free_bytes": 10950082560,
+        "total_bytes": 15636037632
+      },
+      "images": 76,
+      "image_size": 640,
+      "loader_batch": 76,
+      "metrics": {
+        "metrics/precision(B)": 0.0012712528006952827,
+        "metrics/recall(B)": 0.13129578754578755,
+        "metrics/mAP50(B)": 0.00034746443998570983,
+        "metrics/mAP50-95(B)": 9.290441117090615e-05,
+        "fitness": 9.290441117090615e-05
+      }
+    },
+    {
+      "mode": "final_checkpoint",
+      "duration_seconds": 2.088180498999918,
+      "memory": {
+        "allocated_peak_bytes": 3296578560,
+        "reserved_peak_bytes": 4406116352,
+        "free_bytes": 10906042368,
+        "total_bytes": 15636037632
+      },
+      "images": 76,
+      "image_size": 640,
+      "loader_batch": 76,
+      "metrics": {
+        "metrics/precision(B)": 0.001269679901804941,
+        "metrics/recall(B)": 0.13129578754578755,
+        "metrics/mAP50(B)": 0.00034683384086165386,
+        "metrics/mAP50-95(B)": 9.3313762372386e-05,
+        "fitness": 9.3313762372386e-05
+      }
+    }
+  ]
+}

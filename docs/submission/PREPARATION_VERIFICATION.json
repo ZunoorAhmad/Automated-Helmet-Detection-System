@@ -1,0 +1,639 @@
+{
+  "prepared_date": "2026-12-30",
+  "purpose": "Documentation, demonstration and evidence organization only",
+  "protected_files_verified": 2156,
+  "protected_files_changed": [],
+  "verified_artifacts": {
+    "yolov8s": {
+      "path": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt",
+      "sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd"
+    },
+    "yolov8n": {
+      "path": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt",
+      "sha256": "d3f4b718daaa9623b48ca71abc47b355e2bc06bc2ab9a376391fd0cb652e66d6"
+    },
+    "yolo11n": {
+      "path": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/best.pt",
+      "sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242"
+    },
+    "dataset_manifest": {
+      "path": "data/processed/helmet_detection_cloud_v2/manifest.json",
+      "sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99"
+    },
+    "training_archive": {
+      "path": "submission/YOLOv8_COMPLETE_20261229T213751Z_6846b928.zip",
+      "sha256": "d0947e7645e79fbbcc1cc9dbd1d52784b6cb84fd9add96c88a5c3031d997dfdb"
+    }
+  },
+  "new_primary_documents": [
+    "docs/submission/DEMO_TEST_PLAN.md",
+    "docs/submission/DEMONSTRATION_RUNBOOK.md",
+    "docs/submission/FINAL_SUBMISSION_GUIDE.md",
+    "docs/submission/VIVA_PREPARATION.md"
+  ],
+  "existing_files_modified": [
+    "notebooks/Helmet_Detection_Final.ipynb"
+  ],
+  "notebook_changes": "Exactly two Markdown cells added. All pre-existing cells, code, execution counts and outputs unchanged.",
+  "notebook_validation": "JSON v4 structure, unique cell IDs, code AST parse and embedded PNG decoding verified; nbformat/Jupyter kernel validation not run (not installed).",
+  "local_markdown_links_verified": 55,
+  "broken_links": [],
+  "copied_original_files": 115,
+  "copy_provenance": {
+    "documentation/FINAL_SUBMISSION_GUIDE.md": {
+      "source": "docs/submission/FINAL_SUBMISSION_GUIDE.md",
+      "source_sha256": "ec0c490274c18e7b973d76a29c316f10eb3bf0c2182e57a0537acd6555965699",
+      "markdown_links_adjusted": true
+    },
+    "viva/VIVA_PREPARATION.md": {
+      "source": "docs/submission/VIVA_PREPARATION.md",
+      "source_sha256": "ad34ae71ba37da529696ed5513d317610c4a131679fc42ae6aaeb483c839b029",
+      "markdown_links_adjusted": true
+    },
+    "demonstration/DEMO_TEST_PLAN.md": {
+      "source": "docs/submission/DEMO_TEST_PLAN.md",
+      "source_sha256": "3061438582f546af3bd0b79c4d85175eb286559ac58babf9aa7cada19196ed88",
+      "markdown_links_adjusted": false
+    },
+    "demonstration/DEMONSTRATION_RUNBOOK.md": {
+      "source": "docs/submission/DEMONSTRATION_RUNBOOK.md",
+      "source_sha256": "b9f53fe07666e9ee3b64acea486e14d8389c46084e9b1a1bf4b9a96f479acba9",
+      "markdown_links_adjusted": false
+    },
+    "documentation/FINAL_PROJECT_STATUS.md": {
+      "source": "docs/FINAL_PROJECT_STATUS.md",
+      "source_sha256": "9741d9b4bc52615b94fc2a5c5dc521b6be7f32a57cc48892901fd708a8ed265d",
+      "markdown_links_adjusted": true
+    },
+    "documentation/FINAL_YOLOV8_VERIFICATION.md": {
+      "source": "docs/FINAL_YOLOV8_VERIFICATION.md",
+      "source_sha256": "4d86c22a3c93f59abcb9380610a8094bccfacfdc18551c846629df01b6ee0695",
+      "markdown_links_adjusted": true
+    },
+    "documentation/UNIVERSITY_REQUIREMENTS.md": {
+      "source": "docs/UNIVERSITY_REQUIREMENTS.md",
+      "source_sha256": "5ba190a4c83307b873b03cda2dd8acd9fc76a481bfc59c8916f2e36352a20f07",
+      "markdown_links_adjusted": false
+    },
+    "documentation/PROJECT_README.md": {
+      "source": "README.md",
+      "source_sha256": "f56f3902492a19ede1f4ff910a44cd0e3b59baa0fd4f19309c98b64747201617",
+      "markdown_links_adjusted": true
+    },
+    "documentation/RUN_GUIDE.md": {
+      "source": "RUN_GUIDE.md",
+      "source_sha256": "c12c6367c6999fe86ff2a85eb0d9aa96ac4b38102c9f1a777bff4f7c4b331095",
+      "markdown_links_adjusted": true
+    },
+    "notebook/Helmet_Detection_Final.ipynb": {
+      "source": "notebooks/Helmet_Detection_Final.ipynb",
+      "source_sha256": "3c8f270ba15a05b176d119e83460918e359c305e81f1165c4180909117c90131",
+      "markdown_links_adjusted": false
+    },
+    "notebook/Kaggle_YOLOv8_EXECUTED.ipynb": {
+      "source": "docs/validation/yolov8/execution_20261229T213751Z_6846b928/Kaggle_YOLOv8_EXECUTED.ipynb",
+      "source_sha256": "ce48577beb2b3669454badfca1b14407c3e38c037dced079f1013a6be7eca036",
+      "markdown_links_adjusted": false
+    },
+    "results/kaggle_execution/EXECUTION_SUMMARY.json": {
+      "source": "docs/validation/yolov8/execution_20261229T213751Z_6846b928/EXECUTION_SUMMARY.json",
+      "source_sha256": "87b04b547f427c3a3ef19ddda1df2f8911031016bce1c750f7419ac6a42b47a4",
+      "markdown_links_adjusted": false
+    },
+    "results/kaggle_execution/TRAINING_RESULTS.md": {
+      "source": "docs/validation/yolov8/execution_20261229T213751Z_6846b928/TRAINING_RESULTS.md",
+      "source_sha256": "26fd38793e8874e5584a9dbe043797c40bde8982bf79fc2218e60e2d185ca41f",
+      "markdown_links_adjusted": false
+    },
+    "results/kaggle_execution/installation_compatibility.json": {
+      "source": "docs/validation/yolov8/execution_20261229T213751Z_6846b928/installation_compatibility.json",
+      "source_sha256": "ddadc8946727f1043a3334c52ce0dfea3d4f6bb44765913f1b3a71e457cfd170",
+      "markdown_links_adjusted": false
+    },
+    "results/dataset_manifest.json": {
+      "source": "data/processed/helmet_detection_cloud_v2/manifest.json",
+      "source_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/experiment.json": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/experiment.json",
+      "source_sha256": "ea40536777d4b96e14b214c7db1461c0c33f64c0a388bd931aad67c032b12ed1",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/requested_config.json": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/requested_config.json",
+      "source_sha256": "2ccfe094b81e1fad006b2b55b7c0c0f6bb25822b1551e4638ffaef83f9c06ac7",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/console.log": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/console.log",
+      "source_sha256": "8eaabf3e162dc2339ccbb7a7d5de1c96499cdae07827221e49f533d2a1c2c68a",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/progress.json": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/progress.json",
+      "source_sha256": "01a1ad003ee804fab8798cea09ebc1016a96e65138cf49d9e847573d189c2b92",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/args.yaml": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/args.yaml",
+      "source_sha256": "f7dddbeeb7d07e905e0f8589559529b1635c17a0404ef5a393cefb4155453748",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/results.csv": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/results.csv",
+      "source_sha256": "2a4a36063d6d3ed9013f0e209e6e751ab0d18a1d26ce0783677f2f6338544441",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/BoxF1_curve.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/BoxF1_curve.svg",
+      "source_sha256": "0e302f208250e3783a70e87b8b88e67027e5cb86029339dff8b6ad8edcf64cca",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/BoxP_curve.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/BoxP_curve.svg",
+      "source_sha256": "76963d93472aeced97316dfb468b207757a3f9f5d93835c493c8ccf8f521ae29",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/BoxPR_curve.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/BoxPR_curve.svg",
+      "source_sha256": "5df9a588ba3b9b31dd61c7c0e3dad5a31e65f0001fb79146ac32a296ef5c0d9b",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/BoxR_curve.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/BoxR_curve.svg",
+      "source_sha256": "b36e44ab88bc058d0c22dd7f4a0e89fe0ac0234d8bdf6e3775f7fde26ed9a929",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/confusion_matrix.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/confusion_matrix.svg",
+      "source_sha256": "b6cab40e513014bfc0ff6248740b1a1604407c916f8455e261f0d5898c316b3f",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/confusion_matrix_normalized.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/confusion_matrix_normalized.svg",
+      "source_sha256": "5a11ad27aae767564c1812c737e6cf835d2ff5b6dcd29f241d62f060efcfc5aa",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8n/training/results.svg": {
+      "source": "models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/results.svg",
+      "source_sha256": "6a47db0f15ee3a81b6d050b9bbf990412752c4cedd59ac117ef91856597176b0",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/experiment.json": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/experiment.json",
+      "source_sha256": "7d057db8c7bb019897c6c0c3cb14f9f26fc94640c95911b79b46b129d9e7af95",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/requested_config.json": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/requested_config.json",
+      "source_sha256": "913f99407945a804a9161ae397623caa1249647490c7669001e93f384874a549",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/console.log": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/console.log",
+      "source_sha256": "96f15142c26e4ddc5c4d07b61682eb63c116d09dfd9224a6551fd92adbb68de3",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/progress.json": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/progress.json",
+      "source_sha256": "3270a8ad4ad2aab655b1432cf96fdc12588ec860478ca9dfa9c3a7225348ae10",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/args.yaml": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/args.yaml",
+      "source_sha256": "a7ddc48be350a97bfd7ae33b552a3c7b41215d4dd0fcf5c8c1ac97dd27315486",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/results.csv": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/results.csv",
+      "source_sha256": "c2acd5e7500d69cac8745d2704cefc7240fac74b7cb85a372b5020ba80531163",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/BoxF1_curve.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/BoxF1_curve.svg",
+      "source_sha256": "c23fde7ddcaad92d02bf971acfb2241935c9f259f8b926dfe5bffe31481b8acc",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/BoxP_curve.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/BoxP_curve.svg",
+      "source_sha256": "f63480c3d0ab50ea1fe9cd2c82983c339aa71fc81b704c893a3a5b45cb0529c2",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/BoxPR_curve.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/BoxPR_curve.svg",
+      "source_sha256": "56d63390e87b599c25d0fa012f00714d2ab079ef285da2e48232cad39f1844da",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/BoxR_curve.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/BoxR_curve.svg",
+      "source_sha256": "5686593a09beb640da939b2c53c8bf7dd09ed7be8fef2dbc7b0c271d5fb73273",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/confusion_matrix.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/confusion_matrix.svg",
+      "source_sha256": "d403886b8747614d2c4b7235f6de7c9664fd2707679bce30dae576fb59edca46",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/confusion_matrix_normalized.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/confusion_matrix_normalized.svg",
+      "source_sha256": "2a05eed883024ee3cb6189bfd49de819f0c73d84a9bedf2339261aec2975e462",
+      "markdown_links_adjusted": false
+    },
+    "results/training/yolov8s/training/results.svg": {
+      "source": "models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/results.svg",
+      "source_sha256": "9ebe591230153e1b7e01ff21cee00d0a09e8ac8923a8b8eeae43dbcac4fb23ee",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/comparison.json": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/comparison.json",
+      "source_sha256": "c4efab478affec9dedcfdd89cae783519a44a22c6ea12ddb83970d8d08178361",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/COMPARISON.md": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/COMPARISON.md",
+      "source_sha256": "cb852e74dc9d702ce53739a838f023653f7e0f759f02c0612f8452eccb16435f",
+      "markdown_links_adjusted": true
+    },
+    "results/validation_comparison/yolov8n/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/BoxF1_curve.svg",
+      "source_sha256": "a53da2a235d6c845996dc1b56284817efd9454e64fecbbae9472492a4fd3c9ac",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8n/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/BoxP_curve.svg",
+      "source_sha256": "bd9abfa32c847068a56e56fd058c6b6bb3cb7ec1bf2444ea94ca2147a11dd36d",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8n/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/BoxPR_curve.svg",
+      "source_sha256": "1e28ab798da0a39c8bba33d367139e16229b483f2dad298e31d75a786688dcb9",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8n/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/BoxR_curve.svg",
+      "source_sha256": "50d9e54293ef3331f1244fd52a1c290f7f35631fe0ab925a09da7e6242f244b4",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8n/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/confusion_matrix.svg",
+      "source_sha256": "3614e84292345342f32cf74190f4b60e3296098d11cedca83af7d82cb558e4a4",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8n/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8n/confusion_matrix_normalized.svg",
+      "source_sha256": "71e9fee5e628d00c8aa379e0740c3da5186cff32969826cd22e089bd6f4b3013",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/BoxF1_curve.svg",
+      "source_sha256": "f6a1216f73dffee157626e456d5a3f77a2af6423b20fded63b9ca68561f1a4e7",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/BoxP_curve.svg",
+      "source_sha256": "07fd6ed4d7e632b3b6244aaa64c18b43190b0ef6a4276222214bb069586cb199",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/BoxPR_curve.svg",
+      "source_sha256": "310f7004ccdc37c2dfe67df03ca96b11ac5ef2718198e36e1b2fe9b09c05a6ba",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/BoxR_curve.svg",
+      "source_sha256": "def51e2efbe34009106faee7f8b1de1fd7bb9c7ffd80089f140d62db14a10b8e",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/confusion_matrix.svg",
+      "source_sha256": "4b2afa02db5f32ece5485d556f0bb830a978ff912af3c0cf18152267fe717a1b",
+      "markdown_links_adjusted": false
+    },
+    "results/validation_comparison/yolov8s/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/yolov8_comparison_20261229T213751Z_6846b928/yolov8s/confusion_matrix_normalized.svg",
+      "source_sha256": "e40b230a67e01ef2ab86b9c96c1885a3aca2219521640353f388ce5054d56908",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/comparison.json": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/comparison.json",
+      "source_sha256": "448ee21d0460b74790a39622058faf3ba137f71ce3a857ec792fcd1a81db161f",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/COMPARISON.md": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/COMPARISON.md",
+      "source_sha256": "756c5ac1c12dec646fb3e8aff4d872c30bd84d5362207ccc98551db86bc4aeb6",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/BoxF1_curve.svg",
+      "source_sha256": "c05fe393061f0ef3ac75b349fcac2967ddeba16a931fc4e920351cb681a227f7",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/BoxP_curve.svg",
+      "source_sha256": "55ca2bade0285d629b4512e5a4fe1817cc4675aa10bc8a78e91a24fa703af14d",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/BoxPR_curve.svg",
+      "source_sha256": "afada9624ec93e668cc80511cfa86b612a4c647b98389643b4f46c0cf0a866d6",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/BoxR_curve.svg",
+      "source_sha256": "fb9c83100798c9467bf698481e49a1b8596959af153ec9f51802e2133b911ca8",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/confusion_matrix.svg",
+      "source_sha256": "3cee25b380fe7780651aab90bb0c666392307c77f596af4cca8ba64adced28ba",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolo11n/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolo11n/confusion_matrix_normalized.svg",
+      "source_sha256": "1c55959cbd375aeaa3ac6723d864f66f3e0c077a0029df619677332ef0782cd2",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/BoxF1_curve.svg",
+      "source_sha256": "cb8aeb678ae6a31f615a141cd5d2a570cdb97a103f26621241530323214c9443",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/BoxP_curve.svg",
+      "source_sha256": "cd0ae82f2f6ed6e6575b6848c016439a081daf321631f4719a2affa94976e668",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/BoxPR_curve.svg",
+      "source_sha256": "49e326dcb9fa28d0ce21d8528beaa527ec4c886cb5ac1e4d201de5b0c9a3eee0",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/BoxR_curve.svg",
+      "source_sha256": "bb74e89d5910ef38b382cf86bb4c8a9213003f7209c2e6768012935beb2c6550",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/confusion_matrix.svg",
+      "source_sha256": "9af5734e81a21a5c72fe417a48601a9c0c113f113403d114081e4440525f1b4a",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8n/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8n/confusion_matrix_normalized.svg",
+      "source_sha256": "8f502c1b4c30d8b35cd6e4e4efac26ae2a36e37342949628d88c24aeec9120b3",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/BoxF1_curve.svg",
+      "source_sha256": "9caf2befddc5c0bd6fdac5c995bf70a5c6b0a9b752b4cae3da934a89bb1c5c02",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/BoxP_curve.svg",
+      "source_sha256": "fdb29a68e7fbc999275431a31b0b093be6dff97b401fa96ae333c1f5ea51cf2f",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/BoxPR_curve.svg",
+      "source_sha256": "b54bcdedcd1ac15821ad7698787ba7943bfb3902bddb8899e69378710c7ef82e",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/BoxR_curve.svg",
+      "source_sha256": "80155ab84fa76429a8593e7cf99cbbc3fcae0aacb11c08f1a1b17d0df3ba584b",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/confusion_matrix.svg",
+      "source_sha256": "07c91fe5d7aff9eab75078896376d381007462a74de8bda15a622fe204d2c449",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/evaluations/yolov8s/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/evaluations/yolov8s/confusion_matrix_normalized.svg",
+      "source_sha256": "fcc0b1478eb02085416507a456b1436785fb814df30bce02987a8994673a1447",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/BoxF1_curve.svg",
+      "source_sha256": "a53da2a235d6c845996dc1b56284817efd9454e64fecbbae9472492a4fd3c9ac",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/BoxP_curve.svg",
+      "source_sha256": "bd9abfa32c847068a56e56fd058c6b6bb3cb7ec1bf2444ea94ca2147a11dd36d",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/BoxPR_curve.svg",
+      "source_sha256": "1e28ab798da0a39c8bba33d367139e16229b483f2dad298e31d75a786688dcb9",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/BoxR_curve.svg",
+      "source_sha256": "50d9e54293ef3331f1244fd52a1c290f7f35631fe0ab925a09da7e6242f244b4",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/confusion_matrix.svg",
+      "source_sha256": "3614e84292345342f32cf74190f4b60e3296098d11cedca83af7d82cb558e4a4",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8n/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8n/confusion_matrix_normalized.svg",
+      "source_sha256": "71e9fee5e628d00c8aa379e0740c3da5186cff32969826cd22e089bd6f4b3013",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/BoxF1_curve.svg",
+      "source_sha256": "f6a1216f73dffee157626e456d5a3f77a2af6423b20fded63b9ca68561f1a4e7",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/BoxP_curve.svg",
+      "source_sha256": "07fd6ed4d7e632b3b6244aaa64c18b43190b0ef6a4276222214bb069586cb199",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/BoxPR_curve.svg",
+      "source_sha256": "310f7004ccdc37c2dfe67df03ca96b11ac5ef2718198e36e1b2fe9b09c05a6ba",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/BoxR_curve.svg",
+      "source_sha256": "def51e2efbe34009106faee7f8b1de1fd7bb9c7ffd80089f140d62db14a10b8e",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/confusion_matrix.svg",
+      "source_sha256": "4b2afa02db5f32ece5485d556f0bb830a978ff912af3c0cf18152267fe717a1b",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/validation_comparison/yolov8s/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/validation_comparison/yolov8s/confusion_matrix_normalized.svg",
+      "source_sha256": "e40b230a67e01ef2ab86b9c96c1885a3aca2219521640353f388ce5054d56908",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/BoxF1_curve.svg",
+      "source_sha256": "0e302f208250e3783a70e87b8b88e67027e5cb86029339dff8b6ad8edcf64cca",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/BoxP_curve.svg",
+      "source_sha256": "76963d93472aeced97316dfb468b207757a3f9f5d93835c493c8ccf8f521ae29",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/BoxPR_curve.svg",
+      "source_sha256": "5df9a588ba3b9b31dd61c7c0e3dad5a31e65f0001fb79146ac32a296ef5c0d9b",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/BoxR_curve.svg",
+      "source_sha256": "b36e44ab88bc058d0c22dd7f4a0e89fe0ac0234d8bdf6e3775f7fde26ed9a929",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/confusion_matrix.svg",
+      "source_sha256": "b6cab40e513014bfc0ff6248740b1a1604407c916f8455e261f0d5898c316b3f",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/confusion_matrix_normalized.svg",
+      "source_sha256": "5a11ad27aae767564c1812c737e6cf835d2ff5b6dcd29f241d62f060efcfc5aa",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8n/training/results.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8n/training/results.svg",
+      "source_sha256": "6a47db0f15ee3a81b6d050b9bbf990412752c4cedd59ac117ef91856597176b0",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/BoxF1_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/BoxF1_curve.svg",
+      "source_sha256": "c23fde7ddcaad92d02bf971acfb2241935c9f259f8b926dfe5bffe31481b8acc",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/BoxP_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/BoxP_curve.svg",
+      "source_sha256": "f63480c3d0ab50ea1fe9cd2c82983c339aa71fc81b704c893a3a5b45cb0529c2",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/BoxPR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/BoxPR_curve.svg",
+      "source_sha256": "56d63390e87b599c25d0fa012f00714d2ab079ef285da2e48232cad39f1844da",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/BoxR_curve.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/BoxR_curve.svg",
+      "source_sha256": "5686593a09beb640da939b2c53c8bf7dd09ed7be8fef2dbc7b0c271d5fb73273",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/confusion_matrix.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/confusion_matrix.svg",
+      "source_sha256": "d403886b8747614d2c4b7235f6de7c9664fd2707679bce30dae576fb59edca46",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/confusion_matrix_normalized.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/confusion_matrix_normalized.svg",
+      "source_sha256": "2a05eed883024ee3cb6189bfd49de819f0c73d84a9bedf2339261aec2975e462",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/recovered/yolov8s/training/results.svg": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/recovered/yolov8s/training/results.svg",
+      "source_sha256": "9ebe591230153e1b7e01ff21cee00d0a09e8ac8923a8b8eeae43dbcac4fb23ee",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/PROTOCOL.json": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/PROTOCOL.json",
+      "source_sha256": "762f9e4f4b39f3868c2b785e4f46ecf91f2bfa4fbd46861f39fa5df8f51acd7c",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/PROTOCOL.sha256": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/PROTOCOL.sha256",
+      "source_sha256": "9196571be5ade0c66228fea235a2fb7a021d2363306c79b36bb6c10fe21bece9",
+      "markdown_links_adjusted": false
+    },
+    "results/held_out_comparison/VERIFICATION.json": {
+      "source": "docs/validation/yolov8/held_out_comparison_20261230_030252/VERIFICATION.json",
+      "source_sha256": "2a54d8d4bdcb49bf90991efdfeba62724b558c44d6b424dc04b169d3169d8337",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/performance.json": {
+      "source": "docs/final_implementation/20261230_032330/performance.json",
+      "source_sha256": "e239fffe3992e371d31e7348b87d3f1460e2037f74e31db3d2580e4795c248c9",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/cpu_and_preprocessing.json": {
+      "source": "docs/final_implementation/20261230_032330/cpu_and_preprocessing.json",
+      "source_sha256": "9f2e20197fe102aa62258ceaf8d86a113a5471b955b7e850989efae48b4a013f",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/browser_camera.json": {
+      "source": "docs/final_implementation/20261230_032330/browser_camera.json",
+      "source_sha256": "001d2a827e019f88203142e13f7f622ba575e512f6edba06a8092ad9c017b87b",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/desktop_camera.json": {
+      "source": "docs/final_implementation/20261230_032330/desktop_camera.json",
+      "source_sha256": "fdf7ee0a686784010c5381798f4ab66c46684488f1d37525b096d79b50199a2c",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/notebook_verification.json": {
+      "source": "docs/final_implementation/20261230_032330/notebook_verification.json",
+      "source_sha256": "c0ae1808aefcf5eeb2f540df8a7feb8974f8ceb2595809984e06ca32e127c175",
+      "markdown_links_adjusted": false
+    },
+    "results/application_verification/VERIFICATION.json": {
+      "source": "docs/final_implementation/20261230_032330/VERIFICATION.json",
+      "source_sha256": "a84ab3ab6cbe9f1f1324debcfedd8350a0616f43623bd265576768a3b1393fd8",
+      "markdown_links_adjusted": false
+    },
+    "screenshots/browser_image.png": {
+      "source": "docs/final_implementation/20261230_032330/browser_image.png",
+      "source_sha256": "3bd4c029c9cb6886178e5c1252b4e5cba30d4bdab17abfadd534990b65722fc1",
+      "markdown_links_adjusted": false
+    },
+    "screenshots/browser_live.png": {
+      "source": "docs/final_implementation/20261230_032330/browser_live.png",
+      "source_sha256": "cfbd2e3088b591aa0682cb1fde2ac6f9298378450e4b86192370bd40984913ad",
+      "markdown_links_adjusted": false
+    },
+    "screenshots/desktop_image.png": {
+      "source": "docs/final_implementation/20261230_032330/desktop_image.png",
+      "source_sha256": "414307c5e0afe397abe2623c4eac335787aa18ad6737c34ef7ca1aa5bd9b3cbc",
+      "markdown_links_adjusted": false
+    },
+    "screenshots/desktop_live.png": {
+      "source": "docs/final_implementation/20261230_032330/desktop_live.png",
+      "source_sha256": "477db2d3e0e1014f0f91dd0217164b308abd961f1b09397ca5012a2624c55fad",
+      "markdown_links_adjusted": false
+    },
+    "screenshots/model_information.png": {
+      "source": "docs/final_implementation/20261230_032330/model_information.png",
+      "source_sha256": "4fe05e6a04d60b9c185efa8ade3aab1f3cb4dacd9030989efb8df4b7fdfb78c0",
+      "markdown_links_adjusted": false
+    }
+  },
+  "copied_markdown_links_adjusted": 16,
+  "excluded_content_findings": [],
+  "credential_pattern_findings": [],
+  "secret_check_scope": "Allowlisted files plus common private-key/access-token patterns; no guarantee of exhaustive secret detection.",
+  "tests_and_build": {
+    "rerun_this_documentation_phase": false,
+    "previous_integration_evidence": "121 Python tests passed; 10 browser/tracking tests passed; frontend production build passed; docs/FINAL_YOLOV8_VERIFICATION.md",
+    "reason": "No production source, dependency, model or test changes."
+  },
+  "new_training": false,
+  "new_evaluation": false,
+  "physical_scenarios_performed_this_phase": false,
+  "remaining_requirements": [
+    "Staged physical A-G accuracy/reliability checks",
+    "Manual camera permission and physical disconnect/reconnect check",
+    "Confirm formal VU template report, presentation and personal details",
+    "Assemble/confirm a separate current runnable source/checkpoint package for the complete official submission"
+  ],
+  "package_scope": "Evidence only; no full dataset, checkpoints or application sources included.",
+  "git_commit_or_push": false
+}

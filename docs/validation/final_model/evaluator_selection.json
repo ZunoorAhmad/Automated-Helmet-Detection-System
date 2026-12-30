@@ -1,0 +1,16 @@
+{
+  "architecture": "yolo11n",
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "status": "frozen",
+  "checkpoint": "training/weights/best.pt",
+  "experiment_sha256": "ddefd96c479366671554e42680bd33fde16cdceebb85adb8d3254ea8b6a25c8b",
+  "validation_metrics_sha256": "666c6a186ceb6f9e8f31d772db0b0bc69b85986419714d9248c6637796695df2",
+  "evaluation": {
+    "image_size": 640,
+    "device": "0",
+    "batch": 4,
+    "ultralytics": "8.4.250",
+    "torch": "2.11.0+cu130"
+  }
+}

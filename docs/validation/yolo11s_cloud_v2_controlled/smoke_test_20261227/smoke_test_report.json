@@ -1,0 +1,181 @@
+{
+  "outcome": "PASS",
+  "held_out_evaluation": false,
+  "full_training": false,
+  "environment": {
+    "gpu": "Tesla T4",
+    "device": 0,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "python": "3.13.16",
+    "startup_memory": {
+      "allocated_peak_bytes": 0,
+      "reserved_peak_bytes": 0,
+      "free_bytes": 15419113472,
+      "total_bytes": 15636037632
+    },
+    "ultralytics": "8.4.250"
+  },
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "dataset_counts": {
+    "train": 373,
+    "val": 76,
+    "test": 75
+  },
+  "dataset_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2",
+  "tools_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-cloud-tools-v2/helmet-cloud-tools-v2-remediated",
+  "requested_training": {
+    "imgsz": 640,
+    "epochs": 1,
+    "patience": 20,
+    "batch": 54,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 2,
+    "val": true,
+    "save": true,
+    "plots": true,
+    "cache": false,
+    "amp": true,
+    "hsv_h": 0.01,
+    "hsv_s": 0.35,
+    "hsv_v": 0.25,
+    "degrees": 8.0,
+    "translate": 0.08,
+    "scale": 0.25,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "mosaic": 0.5,
+    "close_mosaic": 0,
+    "mixup": 0.0
+  },
+  "notes": [
+    "One epoch. Mosaic remains active.",
+    "Ultralytics caps warmup to zero for one epoch.",
+    "AMP starts at scale 512, the actual YOLO11n scaler value after its first epoch."
+  ],
+  "training": {
+    "batch_sizes": [
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      49
+    ],
+    "adamw_updates": [
+      {
+        "size": 54,
+        "shape": [
+          54,
+          3,
+          640,
+          640
+        ],
+        "step": 1
+      },
+      {
+        "size": 54,
+        "shape": [
+          54,
+          3,
+          640,
+          640
+        ],
+        "step": 2
+      },
+      {
+        "size": 54,
+        "shape": [
+          54,
+          3,
+          640,
+          640
+        ],
+        "step": 3
+      },
+      {
+        "size": 49,
+        "shape": [
+          49,
+          3,
+          640,
+          640
+        ],
+        "step": 4
+      }
+    ],
+    "validation": [
+      {
+        "mode": "epoch",
+        "duration_seconds": 5.744205033000071,
+        "memory": {
+          "allocated_peak_bytes": 2900555776,
+          "reserved_peak_bytes": 4364173312,
+          "free_bytes": 10950082560,
+          "total_bytes": 15636037632
+        },
+        "images": 76,
+        "image_size": 640,
+        "loader_batch": 76,
+        "metrics": {
+          "metrics/precision(B)": 0.0012712528006952827,
+          "metrics/recall(B)": 0.13129578754578755,
+          "metrics/mAP50(B)": 0.00034746443998570983,
+          "metrics/mAP50-95(B)": 9.290441117090615e-05,
+          "fitness": 9.290441117090615e-05
+        }
+      },
+      {
+        "mode": "final_checkpoint",
+        "duration_seconds": 2.088180498999918,
+        "memory": {
+          "allocated_peak_bytes": 3296578560,
+          "reserved_peak_bytes": 4406116352,
+          "free_bytes": 10906042368,
+          "total_bytes": 15636037632
+        },
+        "images": 76,
+        "image_size": 640,
+        "loader_batch": 76,
+        "metrics": {
+          "metrics/precision(B)": 0.001269679901804941,
+          "metrics/recall(B)": 0.13129578754578755,
+          "metrics/mAP50(B)": 0.00034683384086165386,
+          "metrics/mAP50-95(B)": 9.3313762372386e-05,
+          "fitness": 9.3313762372386e-05
+        }
+      }
+    ],
+    "default_amp_scale": 65536.0,
+    "amp_initial_scale": 512.0,
+    "effective_batch": 54,
+    "image_size": 640,
+    "amp": true,
+    "epoch_validation_loader_batch": 76,
+    "amp_skipped_updates": 3,
+    "epoch_batches_completed": true,
+    "duration_seconds": 7.542538465000007,
+    "memory": {
+      "allocated_peak_bytes": 12803766784,
+      "reserved_peak_bytes": 13516144640,
+      "free_bytes": 1798111232,
+      "total_bytes": 15636037632
+    },
+    "amp_end_scale": 64.0,
+    "epochs_completed": 1,
+    "optimizer_updates": 4,
+    "checkpoint_bytes": 19172954
+  },
+  "checkpoints": {
+    "weights/best.pt": "4614a4344d5bc869997e0121389985888e57ffd496b3f47d40330ee4a2a3a303",
+    "weights/last.pt": "c548c48036e116d987be2ca7076b1189619350209da120113d149e80fa32825a"
+  }
+}

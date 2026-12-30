@@ -1,0 +1,78 @@
+{
+  "status": "completed",
+  "architecture": "yolo11s",
+  "pretrained": "yolo11s.pt",
+  "pretrained_path": "/kaggle/working/yolo11s_t4_batch54_smoke_20261227_scale512/yolo11s.pt",
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "requested_training": {
+    "amp": true,
+    "batch": 54,
+    "cache": false,
+    "close_mosaic": 0,
+    "degrees": 8.0,
+    "deterministic": true,
+    "epochs": 1,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "hsv_h": 0.01,
+    "hsv_s": 0.35,
+    "hsv_v": 0.25,
+    "imgsz": 640,
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "mixup": 0.0,
+    "mosaic": 0.5,
+    "optimizer": "AdamW",
+    "patience": 20,
+    "plots": true,
+    "save": true,
+    "scale": 0.25,
+    "seed": 42,
+    "translate": 0.08,
+    "val": true,
+    "weight_decay": 0.0005,
+    "workers": 2
+  },
+  "split_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "dataset_yaml": "/kaggle/working/yolo11s_t4_batch54_smoke_20261227_scale512/smoke_experiment/dataset_train.yaml",
+  "split_counts": {
+    "train": 373,
+    "val": 76,
+    "test": 75
+  },
+  "gpu": [
+    {
+      "name": "Tesla T4",
+      "memory_bytes": 15636037632,
+      "capability": [
+        7,
+        5
+      ]
+    },
+    {
+      "name": "Tesla T4",
+      "memory_bytes": 15636037632,
+      "capability": [
+        7,
+        5
+      ]
+    }
+  ],
+  "device_used": 0,
+  "cuda": "13.0",
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.250",
+  "python": "3.13.16",
+  "run_directory": "training",
+  "effective_batch": 54,
+  "effective_amp": true,
+  "deterministic": true,
+  "epochs_completed": 1,
+  "early_stopped": false,
+  "artifact_sha256": {
+    "weights/best.pt": "4614a4344d5bc869997e0121389985888e57ffd496b3f47d40330ee4a2a3a303",
+    "weights/last.pt": "c548c48036e116d987be2ca7076b1189619350209da120113d149e80fa32825a",
+    "args.yaml": "cd8bfa67d23721be3e73729ee163a652912aa0b9d90c5379e6bcd2e64338fa1a",
+    "results.csv": "1dbe7ab20725627b68bf24a74dfd56f48dee2997a0a654620bda387cb84963f2"
+  }
+}

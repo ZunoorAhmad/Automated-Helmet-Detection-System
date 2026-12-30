@@ -1,0 +1,25 @@
+{
+  "browser": [
+    {
+      "frames": 21,
+      "fps": 5.236085871803492,
+      "http_median_ms": 120.59999999776483,
+      "service_median_ms": 111.55,
+      "capture_to_response_median_ms": 129.54999999701977
+    },
+    {
+      "frames": 20,
+      "fps": 5.329070077274161,
+      "http_median_ms": 125.10000000149012,
+      "service_median_ms": 117.2,
+      "capture_to_response_median_ms": 135.89999999850988
+    }
+  ],
+  "browser_method": "Actual completed responses; split sessions at >500ms gap, exclude first3 each. Includes cloned-response timing instrumentation. Not sensor-to-display latency.",
+  "desktop": {
+    "frames": 21,
+    "fps": 8.108354323615908,
+    "inference_median_ms": 101.88804999779677
+  },
+  "scenarios_staged": false
+}

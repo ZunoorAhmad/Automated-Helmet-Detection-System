@@ -1,0 +1,189 @@
+{
+  "physical_camera": true,
+  "fps": "5.5 FPS",
+  "track_after_stop": "ended",
+  "image_mode": true,
+  "frames": [
+    {
+      "processing_ms": 82.8,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 62.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 60.7,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 55.8,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 53.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 56.8,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 58.1,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 54,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 58.4,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 56.5,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 55.6,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.5,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 72.2,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 60,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 56.8,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 53.2,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.4,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 55.1,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 55.7,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 53.6,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 54,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 51.7,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 55.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.1,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 51,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 57.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.6,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 50.9,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "processing_ms": 52.8,
+      "total": 0,
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "console_errors": []
+}

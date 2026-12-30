@@ -1,0 +1,10 @@
+{
+  "image_status": "Total: 6   |   With Helmet: 5   |   Without Helmet: 1",
+  "image_rendered": true,
+  "camera_status_updates": 298,
+  "last_frame_status": "No objects detected. Total: 0   |   With Helmet: 0   |   Without Helmet: 0   |   Processing: 9.9 FPS",
+  "camera_status": "Camera stopped. Open an image or start the camera again.",
+  "camera_released": true,
+  "same_detector": true,
+  "image_after_camera": "Total: 6   |   With Helmet: 5   |   Without Helmet: 1"
+}

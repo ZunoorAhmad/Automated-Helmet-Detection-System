@@ -1,0 +1,2 @@
+# Use the CUDA-enabled PyTorch already installed in Kaggle's GPU image.
+ultralytics==8.4.250

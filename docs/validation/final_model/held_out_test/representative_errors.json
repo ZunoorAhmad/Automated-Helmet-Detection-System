@@ -1,0 +1,174 @@
+[
+  {
+    "image": "BikesHelmets586.png",
+    "category": "Unmatched prediction",
+    "evidence": "No matched label, With Helmet score 0.901, IoU 0.000",
+    "event": {
+      "kind": "unmatched_prediction",
+      "prediction": 0,
+      "nearest_ground_truth": 1,
+      "iou": 0.0
+    },
+    "ground_truth": null,
+    "prediction": {
+      "class": "With Helmet",
+      "confidence": 0.9012296795845032,
+      "box": [
+        134.07432556152344,
+        17.54132080078125,
+        185.99993896484375,
+        73.56025695800781
+      ]
+    }
+  },
+  {
+    "image": "BikesHelmets756.png",
+    "category": "Missed annotation",
+    "evidence": "With Helmet label",
+    "event": {
+      "kind": "missed_ground_truth",
+      "ground_truth": 0,
+      "lower_confidence_match": null
+    },
+    "ground_truth": {
+      "class": "With Helmet",
+      "box": [
+        173.99992500000002,
+        32.99985,
+        267.999975,
+        127.99994999999998
+      ],
+      "size_640": 134.3982252205358,
+      "small": false
+    },
+    "prediction": null
+  },
+  {
+    "image": "BikesHelmets78.png",
+    "category": "Helmet status confusion",
+    "evidence": "With Helmet label, Without Helmet score 0.886, IoU 0.850",
+    "event": {
+      "kind": "class_confusion",
+      "prediction": 0,
+      "ground_truth": 0,
+      "iou": 0.8497398521811319
+    },
+    "ground_truth": {
+      "class": "With Helmet",
+      "box": [
+        93.00022750000001,
+        30.000242,
+        209.0000545,
+        158.00004600000003
+      ],
+      "size_640": 143.884499526554,
+      "small": false
+    },
+    "prediction": {
+      "class": "Without Helmet",
+      "confidence": 0.8863853216171265,
+      "box": [
+        96.71822357177734,
+        34.02400207519531,
+        206.4180908203125,
+        168.54815673828125
+      ]
+    }
+  },
+  {
+    "image": "BikesHelmets235.png",
+    "category": "Small-object failure",
+    "evidence": "With Helmet label, size 20.0 px",
+    "event": {
+      "kind": "missed_ground_truth",
+      "ground_truth": 1,
+      "lower_confidence_match": null
+    },
+    "ground_truth": {
+      "class": "With Helmet",
+      "box": [
+        291.0,
+        119.000021,
+        304.0,
+        131.000079
+      ],
+      "size_640": 19.984041889467708,
+      "small": true
+    },
+    "prediction": null
+  },
+  {
+    "image": "BikesHelmets557.png",
+    "category": "Crowded-scene failure",
+    "evidence": "Without Helmet label, below-threshold match score 0.434, IoU 0.733, 4/5 labels matched",
+    "event": {
+      "kind": "missed_ground_truth",
+      "ground_truth": 2,
+      "lower_confidence_match": {
+        "confidence": 0.433819055557251,
+        "iou": 0.7325604042936524,
+        "prediction": 4
+      }
+    },
+    "ground_truth": {
+      "class": "Without Helmet",
+      "box": [
+        130.0,
+        54.00011249999999,
+        149.0,
+        79.00008749999999
+      ],
+      "size_640": 34.87117411272526,
+      "small": false
+    },
+    "prediction": null
+  },
+  {
+    "image": "BikesHelmets692.png",
+    "category": "Unmatched prediction",
+    "evidence": "No matched label, With Helmet score 0.900, IoU 0.000",
+    "event": {
+      "kind": "unmatched_prediction",
+      "prediction": 0,
+      "nearest_ground_truth": 1,
+      "iou": 0.0
+    },
+    "ground_truth": null,
+    "prediction": {
+      "class": "With Helmet",
+      "confidence": 0.9002915620803833,
+      "box": [
+        359.32684326171875,
+        60.70260238647461,
+        393.91455078125,
+        98.1195297241211
+      ]
+    }
+  },
+  {
+    "image": "BikesHelmets721.png",
+    "category": "Missed annotation",
+    "evidence": "With Helmet label, below-threshold match score 0.392, IoU 0.833",
+    "event": {
+      "kind": "missed_ground_truth",
+      "ground_truth": 0,
+      "lower_confidence_match": {
+        "confidence": 0.39245596528053284,
+        "iou": 0.8330717916256314,
+        "prediction": 1
+      }
+    },
+    "ground_truth": {
+      "class": "With Helmet",
+      "box": [
+        164.00000199999997,
+        9.999939999999997,
+        225.000154,
+        67.99996
+      ],
+      "size_640": 121.23551346703697,
+      "small": false
+    },
+    "prediction": null
+  }
+]

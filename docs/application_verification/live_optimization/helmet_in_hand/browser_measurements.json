@@ -1,0 +1,1396 @@
+[
+  {
+    "width": 640,
+    "quality": 75,
+    "interval": 180,
+    "rows": [
+      {
+        "started": 1481.1000000089407,
+        "capture_ms": 7.399999991059303,
+        "jpeg_ms": 61.099999994039536,
+        "bytes": 37112,
+        "request_start": 1550.1000000089407,
+        "response_at": 1777,
+        "http_ms": 226.8999999910593,
+        "processing_ms": 216.3,
+        "stages": {
+          "decode_ms": 4.7587000008206815,
+          "predict_ms": 180.25209999177605,
+          "annotation_ms": 29.671099997358397,
+          "encode_and_other_ms": 1.6181000100448841
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.803031325340271,
+            "box": [
+              229.71359252929688,
+              2.2914886474609375,
+              388.3691101074219,
+              209.92494201660156
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 51,
+        "capture_to_raf_ms": 347
+      },
+      {
+        "started": 1777.4000000059605,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 54.29999999701977,
+        "bytes": 33033,
+        "request_start": 1832.1000000089407,
+        "response_at": 1921.6000000089407,
+        "http_ms": 89.5,
+        "processing_ms": 82.5,
+        "stages": {
+          "decode_ms": 4.65000000258442,
+          "predict_ms": 71.99270000273827,
+          "annotation_ms": 4.227700002957135,
+          "encode_and_other_ms": 1.6295999917201698
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7893474102020264,
+            "box": [
+              229.94093322753906,
+              2.651153564453125,
+              390.153564453125,
+              198.21893310546875
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 169.29999999701977,
+        "capture_to_raf_ms": 313.5
+      },
+      {
+        "started": 1957.7000000029802,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 137.29999999701977,
+        "bytes": 35784,
+        "request_start": 2095.4000000059605,
+        "response_at": 2175.4000000059605,
+        "http_ms": 80,
+        "processing_ms": 73.6,
+        "stages": {
+          "decode_ms": 3.685299991047941,
+          "predict_ms": 63.904499998898245,
+          "annotation_ms": 4.3120000045746565,
+          "encode_and_other_ms": 1.6982000054791513
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.8587609529495239,
+            "box": [
+              230.0986328125,
+              0.8431854248046875,
+              389.43304443359375,
+              192.9166259765625
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 37.8999999910593,
+        "capture_to_raf_ms": 255.59999999403954
+      },
+      {
+        "started": 2175.6000000089407,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 40.400000005960464,
+        "bytes": 29354,
+        "request_start": 2216.1000000089407,
+        "response_at": 2294.5,
+        "http_ms": 78.3999999910593,
+        "processing_ms": 71.9,
+        "stages": {
+          "decode_ms": 3.5631999926408753,
+          "predict_ms": 63.02500001038425,
+          "annotation_ms": 3.9265999948838726,
+          "encode_and_other_ms": 1.3852000020910111
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7422906160354614,
+            "box": [
+              228.07395935058594,
+              0.31201171875,
+              390.5113525390625,
+              201.24099731445312
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 8.900000005960464,
+        "capture_to_raf_ms": 127.79999999701977
+      },
+      {
+        "started": 2357.2000000029802,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 36.5,
+        "bytes": 26917,
+        "request_start": 2393.9000000059605,
+        "response_at": 2566.2000000029802,
+        "http_ms": 172.29999999701977,
+        "processing_ms": 166.1,
+        "stages": {
+          "decode_ms": 2.7492999943206087,
+          "predict_ms": 156.27809999568854,
+          "annotation_ms": 5.206199988606386,
+          "encode_and_other_ms": 1.8664000213844645
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.6934838891029358,
+            "box": [
+              228.67572021484375,
+              1.212982177734375,
+              393.00250244140625,
+              208.54159545898438
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 26.400000005960464,
+        "capture_to_raf_ms": 235.40000000596046
+      },
+      {
+        "started": 2566.2999999970198,
+        "capture_ms": 0.30000001192092896,
+        "jpeg_ms": 28.399999991059303,
+        "bytes": 26459,
+        "request_start": 2595.2000000029802,
+        "response_at": 2721.9000000059605,
+        "http_ms": 126.70000000298023,
+        "processing_ms": 120,
+        "stages": {
+          "decode_ms": 2.4597000010544434,
+          "predict_ms": 111.75029999867547,
+          "annotation_ms": 4.481200012378395,
+          "encode_and_other_ms": 1.308799987891689
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.5171648859977722,
+            "box": [
+              229.04241943359375,
+              0,
+              392.10992431640625,
+              211.23812866210938
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.3986106812953949,
+            "box": [
+              228.79730224609375,
+              0.0172576904296875,
+              393.360595703125,
+              208.6377410888672
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 14.899999991059303,
+        "capture_to_raf_ms": 170.5
+      },
+      {
+        "started": 2749.6000000089407,
+        "capture_ms": 0.19999998807907104,
+        "jpeg_ms": 30.600000008940697,
+        "bytes": 26495,
+        "request_start": 2780.5,
+        "response_at": 2849.2000000029802,
+        "http_ms": 68.70000000298023,
+        "processing_ms": 63.2,
+        "stages": {
+          "decode_ms": 2.659799996763468,
+          "predict_ms": 54.574900001171045,
+          "annotation_ms": 4.634800003259443,
+          "encode_and_other_ms": 1.3304999988060473
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5371688604354858,
+            "box": [
+              231.12759399414062,
+              1.7434234619140625,
+              394.2701110839844,
+              204.2315673828125
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.45900648832321167,
+            "box": [
+              230.88009643554688,
+              4.867767333984375,
+              392.9273376464844,
+              206.27349853515625
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 19.5,
+        "capture_to_raf_ms": 119.09999999403954
+      },
+      {
+        "started": 2935.6000000089407,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 23.399999991059303,
+        "bytes": 26311,
+        "request_start": 2959.4000000059605,
+        "response_at": 3028.4000000059605,
+        "http_ms": 69,
+        "processing_ms": 63.6,
+        "stages": {
+          "decode_ms": 2.4800000101095065,
+          "predict_ms": 55.66640000324696,
+          "annotation_ms": 4.087799999979325,
+          "encode_and_other_ms": 1.3657999866642072
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.6665375232696533,
+            "box": [
+              231.45404052734375,
+              3.29144287109375,
+              390.8836669921875,
+              213.21627807617188
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 7.700000002980232,
+        "capture_to_raf_ms": 100.5
+      },
+      {
+        "started": 3119.1000000089407,
+        "capture_ms": 0.3999999910593033,
+        "jpeg_ms": 23.599999994039536,
+        "bytes": 26559,
+        "request_start": 3143.2999999970198,
+        "response_at": 3215.2000000029802,
+        "http_ms": 71.90000000596046,
+        "processing_ms": 66,
+        "stages": {
+          "decode_ms": 2.2756999969715253,
+          "predict_ms": 57.69109999528155,
+          "annotation_ms": 4.731299995910376,
+          "encode_and_other_ms": 1.3019000118365511
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5491379499435425,
+            "box": [
+              230.8963623046875,
+              2.064697265625,
+              393.7484130859375,
+              205.07254028320312
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.4713701009750366,
+            "box": [
+              231.1190185546875,
+              4.370330810546875,
+              390.97210693359375,
+              217.97238159179688
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 4.200000002980232,
+        "capture_to_raf_ms": 100.29999999701977
+      },
+      {
+        "started": 3299.6000000089407,
+        "capture_ms": 0.3999999910593033,
+        "jpeg_ms": 26.5,
+        "bytes": 26723,
+        "request_start": 3326.6000000089407,
+        "response_at": 3420,
+        "http_ms": 93.3999999910593,
+        "processing_ms": 87.1,
+        "stages": {
+          "decode_ms": 2.4967000063043088,
+          "predict_ms": 76.7684000020381,
+          "annotation_ms": 6.484600002295338,
+          "encode_and_other_ms": 1.3502999893622416
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.504061222076416,
+            "box": [
+              231.5570068359375,
+              5.2312164306640625,
+              392.211181640625,
+              211.29080200195312
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.4937313497066498,
+            "box": [
+              231.39907836914062,
+              2.215850830078125,
+              394.2763366699219,
+              208.34628295898438
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 16.5,
+        "capture_to_raf_ms": 136.8999999910593
+      },
+      {
+        "started": 3485.7000000029802,
+        "capture_ms": 0.4000000059604645,
+        "jpeg_ms": 25.5,
+        "bytes": 26598,
+        "request_start": 3511.6000000089407,
+        "response_at": 3608.9000000059605,
+        "http_ms": 97.29999999701977,
+        "processing_ms": 90.5,
+        "stages": {
+          "decode_ms": 5.243299994617701,
+          "predict_ms": 77.05029999488033,
+          "annotation_ms": 6.632999997236766,
+          "encode_and_other_ms": 1.5734000132652
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5468253493309021,
+            "box": [
+              230.8506622314453,
+              2.454833984375,
+              393.31903076171875,
+              204.25399780273438
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.4685116708278656,
+            "box": [
+              231.07269287109375,
+              5.7443695068359375,
+              391.52777099609375,
+              208.901123046875
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 10.599999994039536,
+        "capture_to_raf_ms": 133.79999999701977
+      },
+      {
+        "started": 3669.1000000089407,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 19.599999994039536,
+        "bytes": 26540,
+        "request_start": 3689,
+        "response_at": 3834.5,
+        "http_ms": 145.5,
+        "processing_ms": 138.8,
+        "stages": {
+          "decode_ms": 6.9370999990496784,
+          "predict_ms": 123.19680000655353,
+          "annotation_ms": 7.234099990455434,
+          "encode_and_other_ms": 1.4320000039413685
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.636346161365509,
+            "box": [
+              230.50311279296875,
+              4.332763671875,
+              393.61627197265625,
+              211.95416259765625
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.393039733171463,
+            "box": [
+              230.3950653076172,
+              1.2230377197265625,
+              394.69866943359375,
+              205.4877471923828
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 9.100000008940697,
+        "capture_to_raf_ms": 174.5
+      },
+      {
+        "started": 3850.4000000059605,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 13.900000005960464,
+        "bytes": 26375,
+        "request_start": 3864.7000000029802,
+        "response_at": 3953.5,
+        "http_ms": 88.79999999701977,
+        "processing_ms": 82.1,
+        "stages": {
+          "decode_ms": 4.060200008098036,
+          "predict_ms": 70.39059999806341,
+          "annotation_ms": 5.861800003913231,
+          "encode_and_other_ms": 1.7873999899253192
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.6481095552444458,
+            "box": [
+              231.2450714111328,
+              5.754302978515625,
+              390.77618408203125,
+              209.35382080078125
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.40048980712890625,
+            "box": [
+              230.89454650878906,
+              1.4571380615234375,
+              392.611328125,
+              202.6228485107422
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 15.900000005960464,
+        "capture_to_raf_ms": 119
+      },
+      {
+        "started": 4035.5,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 18.900000005960464,
+        "bytes": 26544,
+        "request_start": 4054.7000000029802,
+        "response_at": 4114,
+        "http_ms": 59.29999999701977,
+        "processing_ms": 53.2,
+        "stages": {
+          "decode_ms": 2.253800004837103,
+          "predict_ms": 46.13650000828784,
+          "annotation_ms": 3.497300000162795,
+          "encode_and_other_ms": 1.3123999867122649
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.6506572961807251,
+            "box": [
+              230.8979034423828,
+              0.98974609375,
+              394.72637939453125,
+              205.30126953125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 5.100000008940697,
+        "capture_to_raf_ms": 83.6000000089407
+      },
+      {
+        "started": 4215.9000000059605,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 4.899999991059303,
+        "bytes": 26618,
+        "request_start": 4221,
+        "response_at": 4286.9000000059605,
+        "http_ms": 65.90000000596046,
+        "processing_ms": 59.6,
+        "stages": {
+          "decode_ms": 2.421700002742,
+          "predict_ms": 51.15040000237059,
+          "annotation_ms": 4.739399999380112,
+          "encode_and_other_ms": 1.2884999955073013
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.5365272760391235,
+            "box": [
+              230.8333740234375,
+              2.8206634521484375,
+              394.54217529296875,
+              209.20260620117188
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.4847842752933502,
+            "box": [
+              230.32289123535156,
+              0.02117919921875,
+              394.2977294921875,
+              205.60777282714844
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 15.599999994039536,
+        "capture_to_raf_ms": 86.59999999403954
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "a8d39ecd9e72c31f988d3f7f5b8f085f94e5b4a30e8b1ed2e1e2ddb641fa9a7b",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "4a48e35fcf8dd373a5773cd993eb3510b778400fa181383da527c7670947594b",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "a8d39ecd9e72c31f988d3f7f5b8f085f94e5b4a30e8b1ed2e1e2ddb641fa9a7b",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "4a48e35fcf8dd373a5773cd993eb3510b778400fa181383da527c7670947594b",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  },
+  {
+    "width": 640,
+    "quality": 70,
+    "interval": 80,
+    "rows": [
+      {
+        "started": 5391.600000008941,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 18.200000002980232,
+        "bytes": 32896,
+        "request_start": 5410.100000008941,
+        "response_at": 5484.600000008941,
+        "http_ms": 74.5,
+        "processing_ms": 67.3,
+        "stages": {
+          "decode_ms": 2.252499994938262,
+          "predict_ms": 59.921100008068606,
+          "annotation_ms": 3.657299996120855,
+          "encode_and_other_ms": 1.4691000008722739
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7796815037727356,
+            "box": [
+              229.95330810546875,
+              3.804351806640625,
+              392.68756103515625,
+              211.04464721679688
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 27.799999997019768,
+        "capture_to_raf_ms": 120.79999999701977
+      },
+      {
+        "started": 5484.79999999702,
+        "capture_ms": 0.30000001192092896,
+        "jpeg_ms": 29.399999991059303,
+        "bytes": 30680,
+        "request_start": 5514.600000008941,
+        "response_at": 5586.4000000059605,
+        "http_ms": 71.79999999701977,
+        "processing_ms": 65.5,
+        "stages": {
+          "decode_ms": 3.6506000033114105,
+          "predict_ms": 57.03679998987354,
+          "annotation_ms": 3.473599994322285,
+          "encode_and_other_ms": 1.339000012492761
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7555712461471558,
+            "box": [
+              229.7006072998047,
+              1.0529327392578125,
+              391.34832763671875,
+              213.60520935058594
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 32.29999999701977,
+        "capture_to_raf_ms": 133.90000000596046
+      },
+      {
+        "started": 5586.70000000298,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 25.200000002980232,
+        "bytes": 27143,
+        "request_start": 5612.29999999702,
+        "response_at": 5682.29999999702,
+        "http_ms": 70,
+        "processing_ms": 64.1,
+        "stages": {
+          "decode_ms": 2.970299989101477,
+          "predict_ms": 56.38439999893308,
+          "annotation_ms": 3.4217999927932397,
+          "encode_and_other_ms": 1.3235000191722008
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7502678036689758,
+            "box": [
+              231.31298828125,
+              4.8551025390625,
+              391.66021728515625,
+              205.29327392578125
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 27.80000001192093,
+        "capture_to_raf_ms": 123.40000000596046
+      },
+      {
+        "started": 5682.4000000059605,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 30,
+        "bytes": 25776,
+        "request_start": 5712.79999999702,
+        "response_at": 5866,
+        "http_ms": 153.20000000298023,
+        "processing_ms": 147.2,
+        "stages": {
+          "decode_ms": 2.267699994263239,
+          "predict_ms": 138.47740000346676,
+          "annotation_ms": 5.038400006014854,
+          "encode_and_other_ms": 1.4164999962551406
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.7260726690292358,
+            "box": [
+              230.8065185546875,
+              2.0841827392578125,
+              392.4293212890625,
+              202.5853271484375
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.26836898922920227,
+            "box": [
+              231.18655395507812,
+              4.5814208984375,
+              388.8017883300781,
+              202.60708618164062
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 26.700000002980232,
+        "capture_to_raf_ms": 210.29999999701977
+      },
+      {
+        "started": 5866.20000000298,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 28.099999994039536,
+        "bytes": 23757,
+        "request_start": 5894.600000008941,
+        "response_at": 5971.20000000298,
+        "http_ms": 76.59999999403954,
+        "processing_ms": 69.8,
+        "stages": {
+          "decode_ms": 2.6944999990519136,
+          "predict_ms": 59.85879999934696,
+          "annotation_ms": 5.63749999855645,
+          "encode_and_other_ms": 1.609200003044677
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5371032953262329,
+            "box": [
+              230.3355712890625,
+              2.24420166015625,
+              394.722412109375,
+              206.77685546875
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.49459072947502136,
+            "box": [
+              231.06182861328125,
+              5.640594482421875,
+              393.41827392578125,
+              209.08705139160156
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 39.5,
+        "capture_to_raf_ms": 144.5
+      },
+      {
+        "started": 5971.4000000059605,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 40.79999999701977,
+        "bytes": 23267,
+        "request_start": 6012.5,
+        "response_at": 6138.5,
+        "http_ms": 126,
+        "processing_ms": 119.2,
+        "stages": {
+          "decode_ms": 2.514899999368936,
+          "predict_ms": 110.93799999798648,
+          "annotation_ms": 4.477099995710887,
+          "encode_and_other_ms": 1.2700000069336994
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.5914092659950256,
+            "box": [
+              230.873779296875,
+              3.8851470947265625,
+              394.96636962890625,
+              210.47377014160156
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.4356074631214142,
+            "box": [
+              230.74771118164062,
+              1.5449676513671875,
+              395.8691101074219,
+              205.49427795410156
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 30.200000002980232,
+        "capture_to_raf_ms": 197.29999999701977
+      },
+      {
+        "started": 6138.600000008941,
+        "capture_ms": 0.09999999403953552,
+        "jpeg_ms": 24.099999994039536,
+        "bytes": 23181,
+        "request_start": 6162.79999999702,
+        "response_at": 6236.20000000298,
+        "http_ms": 73.40000000596046,
+        "processing_ms": 66,
+        "stages": {
+          "decode_ms": 2.8358999988995492,
+          "predict_ms": 57.32360000547487,
+          "annotation_ms": 4.578599997330457,
+          "encode_and_other_ms": 1.261899998295121
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.583110511302948,
+            "box": [
+              231.46475219726562,
+              4.1743621826171875,
+              390.5354919433594,
+              210.7064208984375
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5173095464706421,
+            "box": [
+              231.23916625976562,
+              1.335845947265625,
+              391.7292175292969,
+              208.60943603515625
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 16.400000005960464,
+        "capture_to_raf_ms": 114
+      },
+      {
+        "started": 6236.5,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 19.099999994039536,
+        "bytes": 23409,
+        "request_start": 6255.9000000059605,
+        "response_at": 6323.79999999702,
+        "http_ms": 67.8999999910593,
+        "processing_ms": 62.3,
+        "stages": {
+          "decode_ms": 2.545799987274222,
+          "predict_ms": 53.462399999261834,
+          "annotation_ms": 4.807200006325729,
+          "encode_and_other_ms": 1.4846000071382122
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.5511992573738098,
+            "box": [
+              231.7528839111328,
+              3.5133514404296875,
+              391.83258056640625,
+              211.5675811767578
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5433558225631714,
+            "box": [
+              231.46678161621094,
+              0.7921905517578125,
+              394.008056640625,
+              208.42718505859375
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 28.200000002980232,
+        "capture_to_raf_ms": 115.5
+      },
+      {
+        "started": 6324,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 22.599999994039536,
+        "bytes": 23212,
+        "request_start": 6346.79999999702,
+        "response_at": 6415.70000000298,
+        "http_ms": 68.90000000596046,
+        "processing_ms": 63.3,
+        "stages": {
+          "decode_ms": 2.8036000003339723,
+          "predict_ms": 54.872699998668395,
+          "annotation_ms": 4.3554000003496185,
+          "encode_and_other_ms": 1.2683000006480114
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.6077361702919006,
+            "box": [
+              231.88925170898438,
+              0.488128662109375,
+              395.2107849121094,
+              211.32354736328125
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.46982789039611816,
+            "box": [
+              232.45362854003906,
+              1.9884490966796875,
+              392.5255126953125,
+              214.28118896484375
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 19.599999994039536,
+        "capture_to_raf_ms": 111.29999999701977
+      },
+      {
+        "started": 6415.9000000059605,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 14.5,
+        "bytes": 23336,
+        "request_start": 6430.600000008941,
+        "response_at": 6497.100000008941,
+        "http_ms": 66.5,
+        "processing_ms": 60.4,
+        "stages": {
+          "decode_ms": 2.9890999867348,
+          "predict_ms": 51.098199997795746,
+          "annotation_ms": 4.922300009639002,
+          "encode_and_other_ms": 1.3904000058304504
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.583899736404419,
+            "box": [
+              232.005126953125,
+              5.5371246337890625,
+              392.08343505859375,
+              208.6371612548828
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.3965795040130615,
+            "box": [
+              232.08348083496094,
+              2.513824462890625,
+              394.1207275390625,
+              205.30413818359375
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 21.599999994039536,
+        "capture_to_raf_ms": 102.79999999701977
+      },
+      {
+        "started": 6497.20000000298,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 15.799999997019768,
+        "bytes": 23627,
+        "request_start": 6513.29999999702,
+        "response_at": 6579.29999999702,
+        "http_ms": 66,
+        "processing_ms": 60.2,
+        "stages": {
+          "decode_ms": 2.852499994332902,
+          "predict_ms": 50.15700000512879,
+          "annotation_ms": 5.877899995539337,
+          "encode_and_other_ms": 1.31260000499897
+        },
+        "detections": [
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.513022243976593,
+            "box": [
+              232.93605041503906,
+              0.651458740234375,
+              392.4541015625,
+              205.84716796875
+            ]
+          },
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.46815502643585205,
+            "box": [
+              233.46438598632812,
+              3.6553955078125,
+              389.3532409667969,
+              209.82223510742188
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 22.700000002980232,
+        "capture_to_raf_ms": 104.79999999701977
+      },
+      {
+        "started": 6579.4000000059605,
+        "capture_ms": 0.20000000298023224,
+        "jpeg_ms": 16.19999998807907,
+        "bytes": 23348,
+        "request_start": 6595.79999999702,
+        "response_at": 6740.9000000059605,
+        "http_ms": 145.1000000089407,
+        "processing_ms": 136.1,
+        "stages": {
+          "decode_ms": 2.5587999989511445,
+          "predict_ms": 118.38379999971949,
+          "annotation_ms": 11.822200001915917,
+          "encode_and_other_ms": 3.3351999994134474
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.622768223285675,
+            "box": [
+              231.16485595703125,
+              4.993133544921875,
+              393.0045166015625,
+              211.63973999023438
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.3332001268863678,
+            "box": [
+              231.27069091796875,
+              1.58349609375,
+              394.88739013671875,
+              208.66281127929688
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 27.599999994039536,
+        "capture_to_raf_ms": 189.09999999403954
+      },
+      {
+        "started": 6741.100000008941,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 22,
+        "bytes": 23304,
+        "request_start": 6763.4000000059605,
+        "response_at": 6830.79999999702,
+        "http_ms": 67.3999999910593,
+        "processing_ms": 61.1,
+        "stages": {
+          "decode_ms": 3.7656000058632344,
+          "predict_ms": 51.18989999755286,
+          "annotation_ms": 4.719999997178093,
+          "encode_and_other_ms": 1.4244999994058176
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.6146988868713379,
+            "box": [
+              233.156982421875,
+              4.5518341064453125,
+              393.57415771484375,
+              210.27330017089844
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.4683079719543457,
+            "box": [
+              232.2408905029297,
+              0.887451171875,
+              394.19122314453125,
+              205.52703857421875
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 21.100000008940697,
+        "capture_to_raf_ms": 110.79999999701977
+      },
+      {
+        "started": 6831,
+        "capture_ms": 0.10000000894069672,
+        "jpeg_ms": 14.699999988079071,
+        "bytes": 24381,
+        "request_start": 6845.79999999702,
+        "response_at": 6918.20000000298,
+        "http_ms": 72.40000000596046,
+        "processing_ms": 66.3,
+        "stages": {
+          "decode_ms": 2.4898999981814995,
+          "predict_ms": 56.81100000219885,
+          "annotation_ms": 5.715500010410324,
+          "encode_and_other_ms": 1.2835999892093213
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.5978695154190063,
+            "box": [
+              231.20379638671875,
+              4.122314453125,
+              389.4727783203125,
+              213.90365600585938
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.5669951438903809,
+            "box": [
+              559.057373046875,
+              401.5666809082031,
+              639.55029296875,
+              479.5710144042969
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.417819082736969,
+            "box": [
+              230.8546905517578,
+              0.9184417724609375,
+              392.89361572265625,
+              210.31776428222656
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 17.099999994039536,
+        "capture_to_raf_ms": 104.29999999701977
+      },
+      {
+        "started": 6918.4000000059605,
+        "capture_ms": 0.29999999701976776,
+        "jpeg_ms": 10.5,
+        "bytes": 24738,
+        "request_start": 6929.20000000298,
+        "response_at": 7002,
+        "http_ms": 72.79999999701977,
+        "processing_ms": 66.3,
+        "stages": {
+          "decode_ms": 2.998600000864826,
+          "predict_ms": 56.297100003575906,
+          "annotation_ms": 5.756499987910502,
+          "encode_and_other_ms": 1.2478000076487632
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.6113990545272827,
+            "box": [
+              231.7228240966797,
+              4.7370452880859375,
+              392.74847412109375,
+              208.75360107421875
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.45558178424835205,
+            "box": [
+              231.44126892089844,
+              1.085845947265625,
+              394.20556640625,
+              206.51815795898438
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "Without Helmet",
+            "confidence": 0.40317395329475403,
+            "box": [
+              553.3790283203125,
+              400.4593811035156,
+              639.385986328125,
+              479.8704528808594
+            ]
+          }
+        ],
+        "status": 200
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "a8d39ecd9e72c31f988d3f7f5b8f085f94e5b4a30e8b1ed2e1e2ddb641fa9a7b",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "4a48e35fcf8dd373a5773cd993eb3510b778400fa181383da527c7670947594b",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "a8d39ecd9e72c31f988d3f7f5b8f085f94e5b4a30e8b1ed2e1e2ddb641fa9a7b",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "4a48e35fcf8dd373a5773cd993eb3510b778400fa181383da527c7670947594b",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  }
+]

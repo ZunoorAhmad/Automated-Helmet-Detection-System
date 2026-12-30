@@ -1,0 +1,316 @@
+{
+  "protocol_sha256": "762f9e4f4b39f3868c2b785e4f46ecf91f2bfa4fbd46861f39fa5df8f51acd7c",
+  "status": "completed",
+  "models": {
+    "yolov8n": {
+      "precision": 0.7500683764125218,
+      "recall": 0.8424412473457485,
+      "mAP50": 0.7665086616102449,
+      "mAP50-95": 0.43129559109028304,
+      "macro_F1": 0.7879912547448636,
+      "per_class": {
+        "With Helmet": {
+          "precision": 0.877076753067341,
+          "recall": 0.8439734037824062,
+          "AP50": 0.8459570391831662,
+          "AP50-95": 0.4683518419233728,
+          "F1": 0.8602067170658165
+        },
+        "Without Helmet": {
+          "precision": 0.6230599997577027,
+          "recall": 0.8409090909090909,
+          "AP50": 0.6870602840373236,
+          "AP50-95": 0.3942393402571933,
+          "F1": 0.7157757924239108
+        }
+      },
+      "checkpoint_sha256": "d3f4b718daaa9623b48ca71abc47b355e2bc06bc2ab9a376391fd0cb652e66d6",
+      "confusion_matrix": [
+        [
+          86.0,
+          3.0,
+          345.0
+        ],
+        [
+          6.0,
+          40.0,
+          915.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "validator_speed_ms": {
+        "preprocess": 0.6141146664352466,
+        "inference": 60.776287999760825,
+        "loss": 0.0027453337679617107,
+        "postprocess": 1.288487999602997
+      },
+      "fixed_point": {
+        "confidence": 0.25,
+        "matching_iou": 0.5,
+        "class_independent_matching": true,
+        "matrix": [
+          [
+            82,
+            3,
+            18
+          ],
+          [
+            2,
+            39,
+            41
+          ],
+          [
+            9,
+            2,
+            0
+          ]
+        ],
+        "per_class": {
+          "With Helmet": {
+            "TP": 82,
+            "FP": 21,
+            "FN": 11,
+            "precision": 0.7961165048543689,
+            "recall": 0.8817204301075269,
+            "F1": 0.836734693877551
+          },
+          "Without Helmet": {
+            "TP": 39,
+            "FP": 43,
+            "FN": 5,
+            "precision": 0.47560975609756095,
+            "recall": 0.8863636363636364,
+            "F1": 0.6190476190476191
+          }
+        },
+        "macro_precision": 0.635863130475965,
+        "macro_recall": 0.8840420332355816
+      },
+      "timing": {
+        "samples": 30,
+        "warmup": 5,
+        "mean_ms": 56.10028666633298,
+        "median_ms": 50.933999998960644,
+        "p95_ms": 73.67960000556195,
+        "pipeline_FPS": 17.82522085756332,
+        "scope": "CPU batch1 preprocessing+predict+postprocess, decode excluded; not browser FPS"
+      }
+    },
+    "yolov8s": {
+      "precision": 0.7171001075476344,
+      "recall": 0.8218475073313782,
+      "mAP50": 0.7828803198276932,
+      "mAP50-95": 0.447006888611456,
+      "macro_F1": 0.7638044449972884,
+      "per_class": {
+        "With Helmet": {
+          "precision": 0.8348704664662319,
+          "recall": 0.8709677419354839,
+          "AP50": 0.8682225086437577,
+          "AP50-95": 0.508048636544303,
+          "F1": 0.8525371766271039
+        },
+        "Without Helmet": {
+          "precision": 0.599329748629037,
+          "recall": 0.7727272727272727,
+          "AP50": 0.6975381310116289,
+          "AP50-95": 0.38596514067860893,
+          "F1": 0.6750717133674728
+        }
+      },
+      "checkpoint_sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd",
+      "confusion_matrix": [
+        [
+          85.0,
+          7.0,
+          324.0
+        ],
+        [
+          3.0,
+          37.0,
+          258.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "validator_speed_ms": {
+        "preprocess": 1.4191386670184631,
+        "inference": 130.60244933343105,
+        "loss": 0.002616000031897177,
+        "postprocess": 1.0761080000277918
+      },
+      "fixed_point": {
+        "confidence": 0.25,
+        "matching_iou": 0.5,
+        "class_independent_matching": true,
+        "matrix": [
+          [
+            82,
+            6,
+            12
+          ],
+          [
+            2,
+            35,
+            31
+          ],
+          [
+            9,
+            3,
+            0
+          ]
+        ],
+        "per_class": {
+          "With Helmet": {
+            "TP": 82,
+            "FP": 18,
+            "FN": 11,
+            "precision": 0.82,
+            "recall": 0.8817204301075269,
+            "F1": 0.849740932642487
+          },
+          "Without Helmet": {
+            "TP": 35,
+            "FP": 33,
+            "FN": 9,
+            "precision": 0.5147058823529411,
+            "recall": 0.7954545454545454,
+            "F1": 0.625
+          }
+        },
+        "macro_precision": 0.6673529411764705,
+        "macro_recall": 0.8385874877810362
+      },
+      "timing": {
+        "samples": 30,
+        "warmup": 5,
+        "mean_ms": 137.60840333343367,
+        "median_ms": 118.188000000373,
+        "p95_ms": 235.94389999925625,
+        "pipeline_FPS": 7.266998059536656,
+        "scope": "CPU batch1 preprocessing+predict+postprocess, decode excluded; not browser FPS"
+      }
+    },
+    "yolo11n": {
+      "precision": 0.7830420493713579,
+      "recall": 0.7537806989633525,
+      "mAP50": 0.7414480413522826,
+      "mAP50-95": 0.43232624543164927,
+      "macro_F1": 0.7676143165921805,
+      "per_class": {
+        "With Helmet": {
+          "precision": 0.8782640848162192,
+          "recall": 0.8064516129032258,
+          "AP50": 0.8299172321262989,
+          "AP50-95": 0.5002633639803815,
+          "F1": 0.8408273143222822
+        },
+        "Without Helmet": {
+          "precision": 0.6878200139264966,
+          "recall": 0.7011097850234793,
+          "AP50": 0.6529788505782662,
+          "AP50-95": 0.36438912688291725,
+          "F1": 0.6944013188620787
+        }
+      },
+      "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+      "confusion_matrix": [
+        [
+          84.0,
+          4.0,
+          419.0
+        ],
+        [
+          5.0,
+          40.0,
+          265.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "validator_speed_ms": {
+        "preprocess": 0.48879199952352786,
+        "inference": 62.87958933312135,
+        "loss": 0.002266667531027148,
+        "postprocess": 1.0551893336620801
+      },
+      "fixed_point": {
+        "confidence": 0.25,
+        "matching_iou": 0.5,
+        "class_independent_matching": true,
+        "matrix": [
+          [
+            78,
+            5,
+            24
+          ],
+          [
+            2,
+            34,
+            28
+          ],
+          [
+            13,
+            5,
+            0
+          ]
+        ],
+        "per_class": {
+          "With Helmet": {
+            "TP": 78,
+            "FP": 29,
+            "FN": 15,
+            "precision": 0.7289719626168224,
+            "recall": 0.8387096774193549,
+            "F1": 0.78
+          },
+          "Without Helmet": {
+            "TP": 34,
+            "FP": 30,
+            "FN": 10,
+            "precision": 0.53125,
+            "recall": 0.7727272727272727,
+            "F1": 0.6296296296296297
+          }
+        },
+        "macro_precision": 0.6301109813084111,
+        "macro_recall": 0.8057184750733137
+      },
+      "timing": {
+        "samples": 30,
+        "warmup": 5,
+        "mean_ms": 64.25505666581255,
+        "median_ms": 52.74585000006482,
+        "p95_ms": 118.5477000035462,
+        "pipeline_FPS": 15.562977482082879,
+        "scope": "CPU batch1 preprocessing+predict+postprocess, decode excluded; not browser FPS"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.10.11",
+    "torch": "2.7.1+cpu",
+    "cuda_build": null,
+    "ultralytics": "8.4.250",
+    "cuda_available": false,
+    "gpus": []
+  },
+  "test_images": 75,
+  "test_objects": 137,
+  "original_official_reports_unchanged": true,
+  "completed_at_utc": "2026-12-29T22:03:39.433575+00:00",
+  "protection_checks": {
+    "files": 1126,
+    "changed": []
+  }
+}

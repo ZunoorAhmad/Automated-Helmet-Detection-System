@@ -1,0 +1,53 @@
+# Declarative proposal, NOT an executable Ultralytics CLI config.
+# A future separately authorized adapter must validate all readiness gates first.
+experiment: webcam_adaptation_v1
+run_training: false
+ready: false
+initialization:
+  architecture: yolo11n
+  checkpoint: models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/best.pt
+  sha256: 3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242
+  resume: false
+classes:
+  0: With Helmet
+  1: Without Helmet
+data:
+  reviewed_manifest: data/webcam_adaptation/manifests/dataset_manifest.json
+  approved_yolo_yaml: null  # Generate an absolute-path train/val-only YAML after review.
+  original_replay_train: data/processed/helmet_detection_cloud_v2/images/train
+  original_validation: data/processed/helmet_detection_cloud_v2/images/val
+  original_manifest_sha256: b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99
+  include_original_test: false
+output:
+  project: models/experiments
+  name: webcam_adaptation_v1_UNASSIGNED  # Must become a fresh unique run name at authorization.
+  exist_ok: false
+train:
+  imgsz: 640
+  epochs: 30
+  patience: 8
+  batch: 8
+  optimizer: AdamW
+  lr0: 0.0001
+  lrf: 0.1
+  weight_decay: 0.0005
+  warmup_epochs: 2
+  seed: 42
+  deterministic: true
+  workers: 2
+  device: 0  # Require verified NVIDIA CUDA before any future launch; no silent CPU fallback.
+  amp: true
+  val: true
+  save: true
+  plots: true
+  cache: false
+  hsv_h: 0.01
+  hsv_s: 0.2
+  hsv_v: 0.15
+  degrees: 5.0
+  translate: 0.05
+  scale: 0.15
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 0.0
+  mixup: 0.0

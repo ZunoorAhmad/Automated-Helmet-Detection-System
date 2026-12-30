@@ -1,0 +1,6349 @@
+{
+  "checkpoint_sha256": "da1a5410cf832548c1dcad3db8dfb3e98c228a4eb4494403da0f5c99b959dcdc",
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "split": "val",
+  "confidence": 0.584,
+  "candidate_min_confidence": 0.05,
+  "nms_iou": 0.7,
+  "match_iou": 0.5,
+  "localization_min_iou": 0.2,
+  "image_size": 640,
+  "device": "cpu",
+  "torch": "2.7.1+cpu",
+  "ultralytics": "8.4.250",
+  "summary": {
+    "categories": {
+      "missed_ground_truth": 43,
+      "correct": 93,
+      "unmatched_prediction": 23,
+      "poor_localization": 1,
+      "class_confusion": 2
+    },
+    "classes": {
+      "With Helmet": {
+        "gt": 91,
+        "fn": 28,
+        "tp": 63,
+        "fp": 18
+      },
+      "Without Helmet": {
+        "gt": 48,
+        "fn": 18,
+        "tp": 30,
+        "fp": 8
+      }
+    },
+    "strata": {
+      "all": {
+        "gt": 139,
+        "correct": 93,
+        "failure": 46
+      },
+      "small": {
+        "gt": 18,
+        "correct": 8,
+        "failure": 10
+      },
+      "other": {
+        "gt": 121,
+        "correct": 85,
+        "failure": 36
+      },
+      "crowded": {
+        "gt": 37,
+        "correct": 28,
+        "failure": 9
+      }
+    }
+  },
+  "images": [
+    {
+      "image": "BikesHelmets10.png",
+      "size": [
+        400,
+        241
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            185.0,
+            3.9999975,
+            226.00000000000003,
+            41.0000045
+          ],
+          "size_640": 62.317900596217136,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.2551606297492981,
+          "box": [
+            182.60711669921875,
+            2.5008199214935303,
+            225.46401977539062,
+            45.839500427246094
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.2551606297492981,
+            "iou": 0.797557359920254,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets109.png",
+      "size": [
+        320,
+        480
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            46.99984,
+            109.99992,
+            117.99983999999998,
+            181.00007999999997
+          ],
+          "size_640": 94.66677333327323,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.3155158758163452,
+          "box": [
+            47.838478088378906,
+            108.80484008789062,
+            120.62504577636719,
+            175.12596130371094
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.15473520755767822,
+          "box": [
+            48.122276306152344,
+            109.33289337158203,
+            118.64353942871094,
+            174.96287536621094
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.3155158758163452,
+            "iou": 0.8623062352200599,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets113.png",
+      "size": [
+        400,
+        282
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            152.0,
+            6.000114000000001,
+            196.0,
+            50.999981999999996
+          ],
+          "size_640": 71.1954010559671,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8250462412834167,
+          "box": [
+            145.67442321777344,
+            5.527820110321045,
+            199.6036376953125,
+            56.9177131652832
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7144339892222088
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets116.png",
+      "size": [
+        400,
+        277
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            367.0,
+            101.99984849999998,
+            388.0,
+            127.9998995
+          ],
+          "size_640": 37.38666529339037,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            254.99999999999997,
+            100.00004700000001,
+            272.0,
+            120.000001
+          ],
+          "size_640": 29.50250833539413,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.807483434677124,
+          "box": [
+            282.1315612792969,
+            105.68024444580078,
+            301.96990966796875,
+            123.9782943725586
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7741034626960754,
+          "box": [
+            251.73190307617188,
+            98.16239166259766,
+            273.181640625,
+            119.72833251953125
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7473852038383484,
+          "box": [
+            363.6729431152344,
+            103.714599609375,
+            389.5225524902344,
+            127.03509521484375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6692839860916138,
+          "box": [
+            26.69290542602539,
+            93.9726791381836,
+            48.17129135131836,
+            114.19474792480469
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5932910442352295,
+          "box": [
+            205.79635620117188,
+            98.71398162841797,
+            225.6177520751953,
+            119.3932876586914
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5295513272285461,
+          "box": [
+            167.46356201171875,
+            109.39505004882812,
+            186.95037841796875,
+            128.3912353515625
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.39378130435943604,
+          "box": [
+            91.9261703491211,
+            101.30941009521484,
+            115.78042602539062,
+            124.49340057373047
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.3864316940307617,
+          "box": [
+            189.8209991455078,
+            98.77643585205078,
+            208.73960876464844,
+            118.4129409790039
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.1138133555650711,
+          "box": [
+            190.7168731689453,
+            99.74285125732422,
+            208.7112579345703,
+            118.1028060913086
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.11309365928173065,
+          "box": [
+            24.075092315673828,
+            128.12899780273438,
+            44.39952850341797,
+            145.81802368164062
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.08182880282402039,
+          "box": [
+            299.0382080078125,
+            107.22325897216797,
+            313.7823791503906,
+            125.06868743896484
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.08093511313199997,
+          "box": [
+            369.5692138671875,
+            17.281272888183594,
+            400.0,
+            55.101837158203125
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05910250172019005,
+          "box": [
+            297.47271728515625,
+            108.62581634521484,
+            314.5073547363281,
+            124.86261749267578
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.05547994747757912,
+          "box": [
+            369.7200012207031,
+            25.1474666595459,
+            399.951171875,
+            65.14119720458984
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.7178495737020193
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 0,
+          "iou": 0.7430330883818781
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 1,
+          "iou": 0.0
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 3,
+          "nearest_ground_truth": 1,
+          "iou": 0.0
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 4,
+          "nearest_ground_truth": 1,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets150.png",
+      "size": [
+        400,
+        283
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            145.0,
+            47.000074,
+            178.0,
+            82.999938
+          ],
+          "size_640": 55.147697238597374,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            326.0,
+            63.000045,
+            352.0,
+            94.999987
+          ],
+          "size_640": 46.15101450152532,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            231.99999999999997,
+            67.99994749999999,
+            260.0,
+            96.99980649999999
+          ],
+          "size_640": 45.59287107783409,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7456361651420593,
+          "box": [
+            232.02685546875,
+            69.97504425048828,
+            258.5614318847656,
+            96.45024108886719
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6304880976676941,
+          "box": [
+            144.1731414794922,
+            48.716217041015625,
+            174.1816864013672,
+            81.68189239501953
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.44304922223091125,
+          "box": [
+            324.1309814453125,
+            64.00965118408203,
+            351.6141052246094,
+            94.40689849853516
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.3785858452320099,
+          "box": [
+            117.50789642333984,
+            63.99515151977539,
+            145.0754852294922,
+            93.12153625488281
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.8651620065229327
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.7915994733824879
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets154.png",
+      "size": [
+        303,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            217.00011599999996,
+            59.00000000000001,
+            235.000134,
+            78.0
+          ],
+          "size_640": 29.589202008840996,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            87.999987,
+            41.0,
+            118.999917,
+            88.0
+          ],
+          "size_640": 61.07300203526924,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            121.99992,
+            48.0,
+            151.00005,
+            95.0
+          ],
+          "size_640": 59.0702602127331,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.6590259075164795,
+          "box": [
+            213.8958282470703,
+            57.65339660644531,
+            239.2969512939453,
+            81.157958984375
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.4178422689437866,
+          "box": [
+            84.30098724365234,
+            41.49974822998047,
+            121.19910430908203,
+            91.06746673583984
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.5728243255330623
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.4178422689437866,
+            "iou": 0.7815372572264896,
+            "prediction": 1
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 2,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets18.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            140.0,
+            5.0000624999999985,
+            191.0,
+            48.000037500000005
+          ],
+          "size_640": 74.92714285224014,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            84.0,
+            7.0000875,
+            125.0,
+            50.0000625
+          ],
+          "size_640": 67.18093015134578,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.3727554678916931,
+          "box": [
+            81.41342163085938,
+            5.961952209472656,
+            124.95929718017578,
+            44.392127990722656
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.13004803657531738,
+          "box": [
+            140.7964324951172,
+            5.674018859863281,
+            183.92967224121094,
+            48.77031326293945
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.13004803657531738,
+            "iou": 0.8200697476766101,
+            "prediction": 1
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.3727554678916931,
+            "iou": 0.8039966740380268,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets180.png",
+      "size": [
+        400,
+        234
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            149.0,
+            28.999971,
+            178.99999999999997,
+            60.000057
+          ],
+          "size_640": 48.79350986350542,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            294.0,
+            25.999974,
+            319.0,
+            57.999942
+          ],
+          "size_640": 45.25481136851639,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            34.0,
+            64.99993500000001,
+            59.00000000000001,
+            90.99990899999999
+          ],
+          "size_640": 40.79213571265913,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.9095008969306946,
+          "box": [
+            131.5496368408203,
+            34.47367858886719,
+            157.98385620117188,
+            64.61469268798828
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8822665214538574,
+          "box": [
+            294.24542236328125,
+            26.80078887939453,
+            321.5093078613281,
+            58.484153747558594
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8550001978874207,
+          "box": [
+            152.41554260253906,
+            28.760986328125,
+            178.57814025878906,
+            62.90793991088867
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8511885404586792,
+          "box": [
+            35.83843994140625,
+            65.60043334960938,
+            59.195899963378906,
+            89.27823638916016
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8193244934082031,
+          "box": [
+            274.487060546875,
+            24.021636962890625,
+            299.0883483886719,
+            57.31843185424805
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.05906340479850769,
+          "box": [
+            173.44688415527344,
+            105.0703353881836,
+            198.98780822753906,
+            130.6092071533203
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.8663279982049761
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 0,
+          "iou": 0.8011621958300039
+        },
+        {
+          "kind": "correct",
+          "prediction": 3,
+          "ground_truth": 2,
+          "iou": 0.8377378015706732
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 0,
+          "iou": 0.1531457841879912
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 4,
+          "nearest_ground_truth": 1,
+          "iou": 0.10916630363278415
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets181.png",
+      "size": [
+        400,
+        250
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            172.0,
+            26.000000000000004,
+            220.00000000000003,
+            71.00000000000001
+          ],
+          "size_640": 74.3612802471824,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8293521404266357,
+          "box": [
+            170.80062866210938,
+            25.604114532470703,
+            219.30938720703125,
+            73.74436950683594
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.899683473077479
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets215.png",
+      "size": [
+        400,
+        280
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            174.0,
+            67.00008,
+            204.99999999999997,
+            99.00016
+          ],
+          "size_640": 50.393713385699215,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            62.0,
+            67.00008,
+            91.0,
+            98.0
+          ],
+          "size_640": 47.9732640207022,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            285.0,
+            71.00002,
+            310.0,
+            105.00014
+          ],
+          "size_640": 46.647697478010635,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            323.0,
+            68.99998,
+            355.0,
+            97.99985999999998
+          ],
+          "size_640": 48.740847034084254,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            136.0,
+            64.00001999999999,
+            162.0,
+            96.99998
+          ],
+          "size_640": 46.86659084678552,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            223.99999999999997,
+            38.99994,
+            252.99999999999997,
+            75.99998000000001
+          ],
+          "size_640": 52.4107142634023,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.76938796043396,
+          "box": [
+            136.6961212158203,
+            66.24032592773438,
+            164.39736938476562,
+            96.53546905517578
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7483317852020264,
+          "box": [
+            282.21710205078125,
+            73.23426818847656,
+            311.346435546875,
+            105.49880981445312
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.710464358329773,
+          "box": [
+            62.190006256103516,
+            68.09758758544922,
+            91.22512817382812,
+            100.2043685913086
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6758866310119629,
+          "box": [
+            222.70578002929688,
+            44.575958251953125,
+            250.3262176513672,
+            76.1224365234375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6720335483551025,
+          "box": [
+            173.26220703125,
+            66.53630828857422,
+            205.3153533935547,
+            98.31327056884766
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6157708168029785,
+          "box": [
+            322.4810791015625,
+            67.88623046875,
+            352.9823303222656,
+            99.05339050292969
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.18175065517425537,
+          "box": [
+            270.45654296875,
+            84.12494659423828,
+            287.8614501953125,
+            105.24541473388672
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.14354762434959412,
+          "box": [
+            269.9638977050781,
+            61.0024528503418,
+            294.7970886230469,
+            86.77108001708984
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.10041268914937973,
+          "box": [
+            130.88385009765625,
+            44.01996612548828,
+            154.92979431152344,
+            69.95811462402344
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.08787747472524643,
+          "box": [
+            150.67315673828125,
+            45.32630920410156,
+            169.65623474121094,
+            66.08840942382812
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.07834868133068085,
+          "box": [
+            130.60691833496094,
+            44.88485336303711,
+            154.43380737304688,
+            70.69375610351562
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 4,
+          "iou": 0.8237286561546854
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 2,
+          "iou": 0.7975757346142202
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.8883762052703015
+        },
+        {
+          "kind": "correct",
+          "prediction": 3,
+          "ground_truth": 5,
+          "iou": 0.7405875926419053
+        },
+        {
+          "kind": "correct",
+          "prediction": 4,
+          "ground_truth": 0,
+          "iou": 0.9335129036860601
+        },
+        {
+          "kind": "correct",
+          "prediction": 5,
+          "ground_truth": 3,
+          "iou": 0.8616007169634655
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets219.png",
+      "size": [
+        494,
+        345
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            205.00012,
+            24.999907499999996,
+            266.000228,
+            81.99977249999999
+          ],
+          "size_640": 76.39329466859331,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            60.000252,
+            45.99988499999999,
+            109.000112,
+            92.999925
+          ],
+          "size_640": 62.17267571469166,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            418.999932,
+            9.9999975,
+            481.99975199999994,
+            84.00008249999999
+          ],
+          "size_640": 88.45834070711955,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8084319829940796,
+          "box": [
+            416.04864501953125,
+            6.458944797515869,
+            480.5633239746094,
+            81.52304077148438
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7549906969070435,
+          "box": [
+            106.5965347290039,
+            51.70450973510742,
+            147.83956909179688,
+            95.61175537109375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6661540269851685,
+          "box": [
+            63.051788330078125,
+            43.895751953125,
+            105.97270965576172,
+            93.9001693725586
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5689005255699158,
+          "box": [
+            204.9650421142578,
+            23.8080997467041,
+            262.0291442871094,
+            83.40877532958984
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.17223219573497772,
+          "box": [
+            376.092041015625,
+            31.4805965423584,
+            405.5593566894531,
+            63.230506896972656
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.06947173923254013,
+          "box": [
+            475.3327941894531,
+            25.279579162597656,
+            494.0,
+            60.166812896728516
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.8631143577639466
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.8294941568911932
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 1,
+          "iou": 0.024723896752219518
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets220.png",
+      "size": [
+        400,
+        300
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            44.0,
+            98.99999999999999,
+            56.00000000000001,
+            111.0
+          ],
+          "size_640": 19.200000000000003,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            78.0,
+            105.0,
+            96.0,
+            123.00000000000001
+          ],
+          "size_640": 28.8,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            248.99999999999997,
+            106.00005,
+            268.0,
+            124.99995
+          ],
+          "size_640": 30.399919999894735,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            139.0,
+            107.00009999999999,
+            155.0,
+            128.0001
+          ],
+          "size_640": 29.328484447717383,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            213.00000000000003,
+            87.00015000000002,
+            223.0,
+            100.00005
+          ],
+          "size_640": 18.242736636809735,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7813438177108765,
+          "box": [
+            78.38426208496094,
+            104.13854217529297,
+            93.5277328491211,
+            119.78776550292969
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7578856945037842,
+          "box": [
+            137.2100372314453,
+            107.79328155517578,
+            155.6438751220703,
+            129.4220733642578
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6618078947067261,
+          "box": [
+            40.96304702758789,
+            96.4302978515625,
+            58.45390319824219,
+            113.50994110107422
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.537590503692627,
+          "box": [
+            104.05465698242188,
+            88.0400390625,
+            122.56242370605469,
+            104.5613021850586
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5341644883155823,
+          "box": [
+            248.95135498046875,
+            105.622802734375,
+            266.55364990234375,
+            124.9242935180664
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.39682576060295105,
+          "box": [
+            167.3925323486328,
+            65.90514373779297,
+            194.75711059570312,
+            100.74603271484375
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.3461642265319824,
+          "box": [
+            139.00323486328125,
+            186.41860961914062,
+            164.2418975830078,
+            208.3757781982422
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.2110731154680252,
+          "box": [
+            210.54705810546875,
+            85.47394561767578,
+            223.52371215820312,
+            99.8145751953125
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.13203664124011993,
+          "box": [
+            207.3435516357422,
+            81.76557159423828,
+            222.89263916015625,
+            100.1626205444336
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.0916355773806572,
+          "box": [
+            178.02798461914062,
+            92.31690979003906,
+            201.6923065185547,
+            109.37921142578125
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.0852910727262497,
+          "box": [
+            178.162841796875,
+            96.06828308105469,
+            197.42919921875,
+            109.84109497070312
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05028807744383812,
+          "box": [
+            71.54902648925781,
+            103.5580062866211,
+            93.89611053466797,
+            120.25558471679688
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 1,
+          "iou": 0.6644151018737363
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 3,
+          "iou": 0.7858895295592859
+        },
+        {
+          "kind": "poor_localization",
+          "prediction": 2,
+          "ground_truth": 0,
+          "iou": 0.4820284019897044
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 2,
+          "lower_confidence_match": {
+            "confidence": 0.5341644883155823,
+            "iou": 0.9013196427864824,
+            "prediction": 4
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 4,
+          "lower_confidence_match": {
+            "confidence": 0.2110731154680252,
+            "iou": 0.6818064494603772,
+            "prediction": 7
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets236.png",
+      "size": [
+        400,
+        251
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            42.99999999999999,
+            5.000170999999998,
+            123.0,
+            106.000061
+          ],
+          "size_640": 143.8220340281697,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8454031348228455,
+          "box": [
+            43.26210021972656,
+            1.9854035377502441,
+            126.2923583984375,
+            105.67496490478516
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.8134362101554871,
+          "box": [
+            180.9820556640625,
+            20.65239906311035,
+            256.5647888183594,
+            113.22212982177734
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5264583230018616,
+          "box": [
+            296.6941833496094,
+            20.259382247924805,
+            366.9374694824219,
+            108.6443099975586
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.9267852508697663
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets242.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            196.0,
+            36.000010499999995,
+            229.99999999999997,
+            77.99991150000001
+          ],
+          "size_640": 60.462148349525265,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7777475714683533,
+          "box": [
+            195.1973876953125,
+            33.9271125793457,
+            231.10543823242188,
+            72.26361846923828
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.054969582706689835,
+          "box": [
+            341.52423095703125,
+            101.22647857666016,
+            399.84210205078125,
+            206.7290496826172
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7845154659692314
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets251.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            150.0,
+            4.999950000000001,
+            177.0,
+            40.00005
+          ],
+          "size_640": 49.18543394136114,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6812253594398499,
+          "box": [
+            147.0895233154297,
+            4.083271026611328,
+            181.98219299316406,
+            42.77853012084961
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.6999082155811097
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets255.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            225.0,
+            40.999986,
+            274.0,
+            84.999984
+          ],
+          "size_640": 74.2923936154974,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            184.0,
+            37.000059,
+            217.0,
+            70.000191
+          ],
+          "size_640": 52.80010559989441,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.6870560646057129,
+          "box": [
+            185.4373321533203,
+            36.49140930175781,
+            218.6805877685547,
+            72.6243896484375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6868878602981567,
+          "box": [
+            222.91712951660156,
+            37.3322639465332,
+            274.467041015625,
+            85.76762390136719
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.17335481941699982,
+          "box": [
+            80.70579528808594,
+            8.159991264343262,
+            117.12837219238281,
+            49.26451110839844
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 1,
+          "iou": 0.8341853431742793
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8634919260943754
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets264.png",
+      "size": [
+        400,
+        290
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            329.0,
+            32.99997,
+            363.99999999999994,
+            76.00001
+          ],
+          "size_640": 62.07095604225861,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            248.99999999999997,
+            23.000044999999997,
+            282.0,
+            70.00005499999999
+          ],
+          "size_640": 63.01238643949299,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7520292401313782,
+          "box": [
+            326.3664855957031,
+            34.93840026855469,
+            361.16851806640625,
+            76.18824768066406
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7399415373802185,
+          "box": [
+            246.93435668945312,
+            25.646963119506836,
+            280.8857727050781,
+            70.36099243164062
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.4973936676979065,
+          "box": [
+            110.7484130859375,
+            34.63094711303711,
+            129.52308654785156,
+            53.04719924926758
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.37344324588775635,
+          "box": [
+            144.93019104003906,
+            40.853641510009766,
+            163.79324340820312,
+            63.81972122192383
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.35346719622612,
+          "box": [
+            185.5320281982422,
+            44.02839660644531,
+            207.34690856933594,
+            65.88609313964844
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.2163269817829132,
+          "box": [
+            380.97503662109375,
+            32.573001861572266,
+            400.0,
+            69.02832794189453
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.19658434391021729,
+          "box": [
+            382.9745178222656,
+            42.52115249633789,
+            400.0,
+            69.99337768554688
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.12901318073272705,
+          "box": [
+            0.3495657444000244,
+            9.397125244140625,
+            16.30170440673828,
+            33.39498519897461
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.12797240912914276,
+          "box": [
+            378.2809143066406,
+            22.47598648071289,
+            400.0,
+            71.85012817382812
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.09649091213941574,
+          "box": [
+            111.0979232788086,
+            33.50830841064453,
+            129.234375,
+            52.99826431274414
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.07115291804075241,
+          "box": [
+            377.6271667480469,
+            0.0,
+            400.0,
+            72.72946166992188
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.815521561248815
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.8545871346296299
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets307.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            161.0,
+            14.0000115,
+            238.0,
+            86.00003249999999
+          ],
+          "size_640": 119.13288437505406,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8221375346183777,
+          "box": [
+            165.45701599121094,
+            8.208165168762207,
+            231.72280883789062,
+            87.64366912841797
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7903528144598455
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets351.png",
+      "size": [
+        400,
+        264
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            183.0,
+            102.999996,
+            221.0,
+            147.000084
+          ],
+          "size_640": 65.42421998495665,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            322.0,
+            81.000084,
+            355.0,
+            118.99998000000001
+          ],
+          "size_640": 56.658902337408556,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            249.00000000000003,
+            59.99994,
+            283.0,
+            99.99990000000001
+          ],
+          "size_640": 59.00505502412484,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            65.0,
+            47.999952,
+            95.0,
+            76.99982399999999
+          ],
+          "size_640": 47.19311570133932,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            10.000000000000004,
+            73.99999199999999,
+            45.0,
+            111.00012000000001
+          ],
+          "size_640": 57.5778730833295,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            123.0,
+            58.000007999999994,
+            154.99999999999997,
+            91.000008
+          ],
+          "size_640": 51.993845789670154,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            197.0,
+            28.999872,
+            229.0,
+            62.999904
+          ],
+          "size_640": 52.775776843548215,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            367.0,
+            39.999959999999994,
+            396.0,
+            73.99999199999999
+          ],
+          "size_640": 50.24104274077122,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            280.0,
+            21.000012000000005,
+            303.0,
+            47.000052000000004
+          ],
+          "size_640": 39.12649173130655,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8127576112747192,
+          "box": [
+            247.0513916015625,
+            63.5536994934082,
+            282.7220153808594,
+            99.2317123413086
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7889400720596313,
+          "box": [
+            9.997878074645996,
+            76.25409698486328,
+            43.639434814453125,
+            112.59432220458984
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7658663988113403,
+          "box": [
+            122.53738403320312,
+            57.98887252807617,
+            155.82130432128906,
+            93.56527709960938
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7481469511985779,
+          "box": [
+            63.30172348022461,
+            46.09022521972656,
+            93.72342681884766,
+            76.47250366210938
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7436679005622864,
+          "box": [
+            367.1986389160156,
+            42.89983367919922,
+            393.7513732910156,
+            71.10445404052734
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6981517672538757,
+          "box": [
+            279.63787841796875,
+            44.34534454345703,
+            311.0137634277344,
+            81.21892547607422
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6981470584869385,
+          "box": [
+            319.8946533203125,
+            80.76890563964844,
+            355.7216491699219,
+            117.24384307861328
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6245724558830261,
+          "box": [
+            250.26268005371094,
+            13.069283485412598,
+            280.1585998535156,
+            41.616825103759766
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6116114854812622,
+          "box": [
+            196.28997802734375,
+            30.195945739746094,
+            229.330322265625,
+            62.17218017578125
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5537852644920349,
+          "box": [
+            277.23492431640625,
+            20.424213409423828,
+            304.56524658203125,
+            46.77351379394531
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5324035286903381,
+          "box": [
+            159.9296112060547,
+            43.60746383666992,
+            190.1226043701172,
+            77.93608093261719
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.32753774523735046,
+          "box": [
+            132.8566131591797,
+            0.0,
+            168.07374572753906,
+            31.821094512939453
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.2847713530063629,
+          "box": [
+            182.87315368652344,
+            102.18737030029297,
+            219.4000244140625,
+            147.6378173828125
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.2685777246952057,
+          "box": [
+            33.12877655029297,
+            34.55174255371094,
+            57.704933166503906,
+            64.3951416015625
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.12618747353553772,
+          "box": [
+            361.21685791015625,
+            9.058050155639648,
+            382.4914855957031,
+            34.001502990722656
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07593175768852234,
+          "box": [
+            183.38836669921875,
+            102.18880462646484,
+            220.19195556640625,
+            147.50595092773438
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07321227341890335,
+          "box": [
+            0.14271974563598633,
+            112.18865966796875,
+            14.341154098510742,
+            152.1151580810547
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.05414922907948494,
+          "box": [
+            63.809242248535156,
+            11.637177467346191,
+            89.23466491699219,
+            40.64033889770508
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.8416346460301394
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 4,
+          "iou": 0.866633210646923
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 5,
+          "iou": 0.8917998392462355
+        },
+        {
+          "kind": "correct",
+          "prediction": 3,
+          "ground_truth": 3,
+          "iou": 0.8375557287682428
+        },
+        {
+          "kind": "correct",
+          "prediction": 4,
+          "ground_truth": 7,
+          "iou": 0.7595426853412275
+        },
+        {
+          "kind": "correct",
+          "prediction": 6,
+          "ground_truth": 1,
+          "iou": 0.8763897100160455
+        },
+        {
+          "kind": "correct",
+          "prediction": 8,
+          "ground_truth": 6,
+          "iou": 0.9125740918597756
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 5,
+          "nearest_ground_truth": 8,
+          "iou": 0.03604631467753844
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 7,
+          "nearest_ground_truth": 8,
+          "iou": 0.002257875222669973
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.2847713530063629,
+            "iou": 0.9254823469390031,
+            "prediction": 12
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 8,
+          "lower_confidence_match": {
+            "confidence": 0.5537852644920349,
+            "iou": 0.8172529447017806,
+            "prediction": 9
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets404.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            184.0,
+            10.000125000000002,
+            215.0,
+            42.000075
+          ],
+          "size_640": 50.39361102362084,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            130.0,
+            11.000025,
+            162.0,
+            47.999925
+          ],
+          "size_640": 55.054807310533754,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6992167234420776,
+          "box": [
+            183.1998291015625,
+            7.98797607421875,
+            211.8216094970703,
+            46.42841339111328
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6283581852912903,
+          "box": [
+            131.4361114501953,
+            10.54452896118164,
+            159.9582977294922,
+            48.56721878051758
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7407096552160054
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.8698854311242752
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets406.png",
+      "size": [
+        400,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            159.0,
+            3.0000000000000027,
+            211.00000000000003,
+            60.0
+          ],
+          "size_640": 87.10820856842368,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8221982717514038,
+          "box": [
+            155.3660125732422,
+            0.6415462493896484,
+            216.8017120361328,
+            66.97122192382812
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7273601746506391
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets411.png",
+      "size": [
+        400,
+        226
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            135.0,
+            39.000029,
+            180.0,
+            86.999943
+          ],
+          "size_640": 74.36121363183901,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            237.0,
+            89.99986700000001,
+            246.99999999999997,
+            100.99996499999999
+          ],
+          "size_640": 16.781016322022932,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.09261851012706757,
+          "box": [
+            122.44649505615234,
+            30.66674041748047,
+            185.1067352294922,
+            91.33649444580078
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.09261851012706757,
+            "iou": 0.5681835863048703,
+            "prediction": 0
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets424.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            124.00000000000003,
+            27.000107999999997,
+            194.0,
+            103.000056
+          ],
+          "size_640": 116.7012882602416,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.06045347824692726,
+          "box": [
+            311.190673828125,
+            59.278602600097656,
+            348.1556396484375,
+            100.94499206542969
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets438.png",
+      "size": [
+        400,
+        287
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            176.0,
+            46.999981,
+            215.0,
+            96.99997300000001
+          ],
+          "size_640": 70.6540812782956,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5431510806083679,
+          "box": [
+            177.40557861328125,
+            54.08798599243164,
+            208.6187286376953,
+            87.73674774169922
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.07619743794202805,
+          "box": [
+            85.9703598022461,
+            84.90139770507812,
+            138.02627563476562,
+            132.3343963623047
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.06538629531860352,
+          "box": [
+            212.8212127685547,
+            117.40066528320312,
+            260.4205017089844,
+            154.82652282714844
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.5431510806083679,
+            "iou": 0.5386071880313316,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets444.png",
+      "size": [
+        200,
+        159
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            52.0,
+            1.272,
+            67.6,
+            13.991999999999999
+          ],
+          "size_640": 45.07708597502727,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            27.0,
+            1.0000304999999983,
+            55.99999999999999,
+            29.0000895
+          ],
+          "size_640": 91.18605990303561,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            86.0,
+            4.9999935,
+            114.00000000000001,
+            33.0000525
+          ],
+          "size_640": 89.6000943999503,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7187617421150208,
+          "box": [
+            86.6269302368164,
+            3.725752115249634,
+            116.50505065917969,
+            31.590341567993164
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.06973062455654144,
+          "box": [
+            30.62940788269043,
+            0.5809360146522522,
+            65.38089752197266,
+            32.82477951049805
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05730849876999855,
+          "box": [
+            0.050939321517944336,
+            0.19417282938957214,
+            19.315649032592773,
+            37.68734359741211
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.8190308934238983
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.06973062455654144,
+            "iou": 0.5812550422476922,
+            "prediction": 1
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets445.png",
+      "size": [
+        400,
+        229
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            162.0,
+            16.999929500000004,
+            200.99999999999997,
+            67.00001850000001
+          ],
+          "size_640": 70.65414981273217,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8090193271636963,
+          "box": [
+            156.5042724609375,
+            17.936508178710938,
+            200.55616760253906,
+            63.57986831665039
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7996162793556125
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets452.png",
+      "size": [
+        500,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            276.99999999999994,
+            30.0,
+            325.0,
+            92.0
+          ],
+          "size_640": 69.82749028856757,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7689616680145264,
+          "box": [
+            279.3265380859375,
+            30.982507705688477,
+            327.8983154296875,
+            83.4690933227539
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7663523185272221
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets480.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            177.0,
+            18.999986999999997,
+            206.0,
+            53.999949
+          ],
+          "size_640": 50.97447575875597,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6368181705474854,
+          "box": [
+            174.05963134765625,
+            17.619190216064453,
+            207.47279357910156,
+            54.21465301513672
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.25850600004196167,
+          "box": [
+            222.04559326171875,
+            51.36771011352539,
+            249.7962188720703,
+            84.39756774902344
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.25798994302749634,
+          "box": [
+            69.35405731201172,
+            98.32514953613281,
+            82.67864990234375,
+            113.90617370605469
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.10781837999820709,
+          "box": [
+            350.13433837890625,
+            69.97203063964844,
+            375.187744140625,
+            91.5822982788086
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.830081524386085
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets511.png",
+      "size": [
+        400,
+        263
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            271.0,
+            18.000114500000002,
+            312.0,
+            58.00004750000001
+          ],
+          "size_640": 64.79500727432632,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            86.0,
+            7.999933999999996,
+            129.0,
+            64.999924
+          ],
+          "size_640": 79.2121133362821,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8140737414360046,
+          "box": [
+            85.38542938232422,
+            7.314586162567139,
+            133.20834350585938,
+            68.65242767333984
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7849792838096619,
+          "box": [
+            274.6180725097656,
+            17.192184448242188,
+            312.89251708984375,
+            60.41361999511719
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.3652218282222748,
+          "box": [
+            124.9797592163086,
+            27.96158218383789,
+            164.45558166503906,
+            72.8057632446289
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 1,
+          "iou": 0.8355620551402105
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.831170286358913
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets513.png",
+      "size": [
+        494,
+        520
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            234.999999,
+            22.000160000000008,
+            347.00017299999996,
+            161.00032
+          ],
+          "size_640": 153.56548974265073,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5190045833587646,
+          "box": [
+            233.51803588867188,
+            10.429905891418457,
+            363.5403137207031,
+            164.0264434814453
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.1251928061246872,
+          "box": [
+            231.12127685546875,
+            11.63778305053711,
+            361.1914978027344,
+            164.66845703125
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.05540675297379494,
+          "box": [
+            282.2493591308594,
+            0.0,
+            378.06842041015625,
+            46.492454528808594
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.5190045833587646,
+            "iou": 0.779533532565028,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets520.png",
+      "size": [
+        497,
+        271
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            276.99996799999997,
+            47.000071999999996,
+            334.999868,
+            112.999954
+          ],
+          "size_640": 79.67256279736885,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            132.9999335,
+            78.00003300000002,
+            174.9999125,
+            128.000075
+          ],
+          "size_640": 59.01104513793389,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            454.00005699999997,
+            74.99992749999998,
+            478.000187,
+            104.9998985
+          ],
+          "size_640": 34.55340095984007,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8102474808692932,
+          "box": [
+            273.53143310546875,
+            50.90669631958008,
+            333.0113525390625,
+            110.19322967529297
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7078081965446472,
+          "box": [
+            379.3260192871094,
+            49.853458404541016,
+            430.34747314453125,
+            109.48080444335938
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.2627260088920593,
+          "box": [
+            231.30580139160156,
+            91.30290985107422,
+            258.2783508300781,
+            117.6694564819336
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.0858631283044815,
+          "box": [
+            315.5443420410156,
+            2.904142379760742,
+            362.3779296875,
+            55.403968811035156
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.07261551171541214,
+          "box": [
+            452.0662841796875,
+            77.72257995605469,
+            479.49224853515625,
+            105.02827453613281
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.059174906462430954,
+          "box": [
+            165.6615753173828,
+            67.20549011230469,
+            205.66529846191406,
+            110.49238586425781
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05745543912053108,
+          "box": [
+            134.2588348388672,
+            78.89580535888672,
+            177.14939880371094,
+            127.92961120605469
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8232598888707424
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 2,
+          "iou": 0.0
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": null
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 2,
+          "lower_confidence_match": {
+            "confidence": 0.07261551171541214,
+            "iou": 0.8040234082958663,
+            "prediction": 4
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets522.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            263.0,
+            6.999939000000001,
+            303.0,
+            50.999936999999996
+          ],
+          "size_640": 67.12376475734953,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7551152110099792,
+          "box": [
+            261.506591796875,
+            6.849648952484131,
+            303.00927734375,
+            51.243186950683594
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.9552492165538831
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets526.png",
+      "size": [
+        200,
+        227
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            122.0,
+            8.000047499999999,
+            145.0,
+            36.999978500000005
+          ],
+          "size_640": 72.81427289044284,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            51.0,
+            15.999981499999999,
+            76.0,
+            43.00004249999999
+          ],
+          "size_640": 73.24980852766242,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8047257661819458,
+          "box": [
+            21.599206924438477,
+            22.010412216186523,
+            37.01063919067383,
+            39.74405288696289
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8018627762794495,
+          "box": [
+            51.67563247680664,
+            17.107681274414062,
+            76.67660522460938,
+            44.756935119628906
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7505427598953247,
+          "box": [
+            120.89573669433594,
+            6.716488838195801,
+            146.9014129638672,
+            36.56804275512695
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.8552108784747023
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 0,
+          "iou": 0.8356993275988414
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 1,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets550.png",
+      "size": [
+        400,
+        243
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            208.0,
+            13.000014,
+            240.00000000000003,
+            52.000056
+          ],
+          "size_640": 56.52329998009671,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            136.0,
+            3.999901500000001,
+            167.0,
+            38.9999205
+          ],
+          "size_640": 52.70295539948401,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7922124266624451,
+          "box": [
+            163.4797821044922,
+            8.922907829284668,
+            191.21453857421875,
+            42.53841018676758
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7626954913139343,
+          "box": [
+            206.54676818847656,
+            14.696600914001465,
+            239.73387145996094,
+            52.682411193847656
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7553091049194336,
+          "box": [
+            136.16400146484375,
+            4.568429946899414,
+            164.27667236328125,
+            39.71375274658203
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05970396846532822,
+          "box": [
+            253.4087371826172,
+            0.3373461067676544,
+            305.48858642578125,
+            33.99850845336914
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8935173963487808
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.875928795461449
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 1,
+          "iou": 0.05539153634986334
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets560.png",
+      "size": [
+        340,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            291.99998999999997,
+            130.0,
+            325.00005,
+            160.0
+          ],
+          "size_640": 50.34287047835076,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.10293712466955185,
+          "box": [
+            110.4760513305664,
+            65.86114501953125,
+            174.91563415527344,
+            130.99273681640625
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets565.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            250.0,
+            15.999975000000001,
+            301.0,
+            69.000009
+          ],
+          "size_640": 83.18464064381118,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            108.99999999999999,
+            0.9999149999999996,
+            177.0,
+            56.999961
+          ],
+          "size_640": 98.73443172308231,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7772802114486694,
+          "box": [
+            250.4362030029297,
+            14.519947052001953,
+            299.6725769042969,
+            64.57088470458984
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7740083336830139,
+          "box": [
+            123.81664276123047,
+            0.2043488621711731,
+            170.5630645751953,
+            50.34539794921875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8615147449752943
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 1,
+          "iou": 0.599898304610952
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets577.png",
+      "size": [
+        400,
+        271
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            231.0,
+            17.9999555,
+            290.0,
+            95.9999885
+          ],
+          "size_640": 108.54089083990421,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.5911048054695129,
+          "box": [
+            226.49024963378906,
+            8.310757637023926,
+            288.8751220703125,
+            99.50878143310547
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "class_confusion",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7814037633587336
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets584.png",
+      "size": [
+        267,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            61.999936500000004,
+            121.0,
+            121.9999095,
+            184.0
+          ],
+          "size_640": 98.37070521979601,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7956953048706055,
+          "box": [
+            65.33732604980469,
+            120.78109741210938,
+            120.18001556396484,
+            185.01467895507812
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.17411750555038452,
+          "box": [
+            125.9855728149414,
+            89.52670288085938,
+            178.08322143554688,
+            148.9708709716797
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8979736556561194
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets585.png",
+      "size": [
+        400,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            209.99999999999997,
+            25.000000000000007,
+            279.0,
+            82.0
+          ],
+          "size_640": 100.34181580976099,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6098636984825134,
+          "box": [
+            204.30873107910156,
+            3.643784523010254,
+            276.7435302734375,
+            69.81715393066406
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.5215789450966751
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets595.png",
+      "size": [
+        468,
+        351
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            114.00011999999998,
+            63.99993600000001,
+            180.999936,
+            127.999872
+          ],
+          "size_640": 89.54899079224958,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.793832004070282,
+          "box": [
+            113.47661590576172,
+            60.23100280761719,
+            185.0810089111328,
+            137.505859375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5731084942817688,
+          "box": [
+            176.70420837402344,
+            53.86717987060547,
+            239.0498809814453,
+            110.72945404052734
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7749528406033864
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets606.png",
+      "size": [
+        400,
+        350
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            156.0,
+            32.00015,
+            217.0,
+            90.00005
+          ],
+          "size_640": 95.1696610480462,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            257.0,
+            26.000100000000003,
+            318.0,
+            80.00019999999999
+          ],
+          "size_640": 91.82949208179255,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7181558012962341,
+          "box": [
+            158.50997924804688,
+            32.35497283935547,
+            216.25694274902344,
+            86.26553344726562
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.48465654253959656,
+          "box": [
+            259.1258239746094,
+            25.319747924804688,
+            315.7326354980469,
+            77.88186645507812
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.09786323457956314,
+          "box": [
+            258.4179992675781,
+            24.872617721557617,
+            314.2589111328125,
+            77.59135437011719
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8799255351294337
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.48465654253959656,
+            "iou": 0.8812737971994179,
+            "prediction": 1
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets609.png",
+      "size": [
+        400,
+        266
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            240.99999999999997,
+            59.00013,
+            269.0,
+            95.000038
+          ],
+          "size_640": 50.79836026329985,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            192.0,
+            65.000026,
+            221.0,
+            99.000146
+          ],
+          "size_640": 50.24110775848797,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            155.99999999999997,
+            63.000105000000005,
+            178.0,
+            91.000063
+          ],
+          "size_640": 39.71092588394283,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            108.99999999999999,
+            58.999864,
+            129.0,
+            78.99987200000001
+          ],
+          "size_640": 32.000006399999364,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            324.0,
+            56.999943,
+            348.0,
+            91.99995700000001
+          ],
+          "size_640": 46.3724148622864,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8525522947311401,
+          "box": [
+            154.5738067626953,
+            63.01256561279297,
+            176.32196044921875,
+            88.92942810058594
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7994454503059387,
+          "box": [
+            239.72369384765625,
+            57.465065002441406,
+            269.4693298339844,
+            95.5050277709961
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7934176325798035,
+          "box": [
+            141.96902465820312,
+            68.00918579101562,
+            160.00808715820312,
+            89.37647247314453
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7887621521949768,
+          "box": [
+            107.5234375,
+            58.48175811767578,
+            128.12432861328125,
+            78.61576843261719
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7288738489151001,
+          "box": [
+            178.992919921875,
+            57.513084411621094,
+            193.9086151123047,
+            74.6834945678711
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6557186841964722,
+          "box": [
+            191.96311950683594,
+            65.98208618164062,
+            218.02825927734375,
+            95.83177185058594
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.3793512284755707,
+          "box": [
+            216.54197692871094,
+            61.06885528564453,
+            235.50689697265625,
+            81.07141876220703
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.36001846194267273,
+          "box": [
+            154.8306884765625,
+            66.28816223144531,
+            171.4591827392578,
+            89.7439956665039
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.29241588711738586,
+          "box": [
+            323.5321044921875,
+            60.77898406982422,
+            348.80035400390625,
+            92.39093017578125
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.21539610624313354,
+          "box": [
+            368.67095947265625,
+            54.28842544555664,
+            388.67828369140625,
+            77.78173828125
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.19463129341602325,
+          "box": [
+            0.8443033695220947,
+            71.98223114013672,
+            12.66309642791748,
+            84.07691955566406
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.15068787336349487,
+          "box": [
+            77.86821746826172,
+            67.96749877929688,
+            92.19026184082031,
+            84.51406860351562
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.15067480504512787,
+          "box": [
+            32.06748580932617,
+            70.46517181396484,
+            44.15205764770508,
+            84.71527862548828
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.06911838799715042,
+          "box": [
+            315.291015625,
+            40.49284362792969,
+            351.3513488769531,
+            75.52751159667969
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.06699104607105255,
+          "box": [
+            369.38812255859375,
+            54.75772476196289,
+            400.0,
+            79.37955474853516
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.806604111018444
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8908325558098509
+        },
+        {
+          "kind": "correct",
+          "prediction": 3,
+          "ground_truth": 3,
+          "iou": 0.8532957760105739
+        },
+        {
+          "kind": "correct",
+          "prediction": 5,
+          "ground_truth": 1,
+          "iou": 0.7870853340383734
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 2,
+          "nearest_ground_truth": 2,
+          "iou": 0.0935156929677182
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 4,
+          "nearest_ground_truth": 1,
+          "iou": 0.015104249973308389
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 4,
+          "lower_confidence_match": {
+            "confidence": 0.29241588711738586,
+            "iou": 0.8424103049663846,
+            "prediction": 8
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets629.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            181.0,
+            21.000084,
+            230.00000000000003,
+            74.000118
+          ],
+          "size_640": 81.537256913389,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.771510124206543,
+          "box": [
+            178.71185302734375,
+            17.563669204711914,
+            230.94546508789062,
+            68.9574203491211
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8015864263985989
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets633.png",
+      "size": [
+        400,
+        300
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            320.0,
+            90.99990000000001,
+            347.0,
+            114.9999
+          ],
+          "size_640": 40.72935059634514,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7637218832969666,
+          "box": [
+            318.7825622558594,
+            89.10523986816406,
+            345.654052734375,
+            116.3371810913086
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.0930733010172844,
+          "box": [
+            53.7762451171875,
+            11.061840057373047,
+            87.61884307861328,
+            31.59041404724121
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8058172999656699
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets638.png",
+      "size": [
+        317,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            105.0000685,
+            3.9999999999999982,
+            169.0001495,
+            71.0
+          ],
+          "size_640": 104.77258178130383,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7218435406684875,
+          "box": [
+            101.44882202148438,
+            0.4262208938598633,
+            164.51651000976562,
+            70.1519775390625
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6975454092025757,
+          "box": [
+            0.0,
+            0.22235393524169922,
+            55.133216857910156,
+            38.70692825317383
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5912692546844482,
+          "box": [
+            204.74636840820312,
+            19.22173500061035,
+            251.91122436523438,
+            79.0075454711914
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.829163254828718
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 2,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets641.png",
+      "size": [
+        500,
+        375
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            144.0,
+            0.9999375000000008,
+            203.0,
+            77.9998125
+          ],
+          "size_640": 86.2742088737996,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.695847749710083,
+          "box": [
+            143.81314086914062,
+            3.044414520263672,
+            203.2928009033203,
+            68.46317291259766
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07250631600618362,
+          "box": [
+            269.1670837402344,
+            125.5066146850586,
+            311.53179931640625,
+            182.9696044921875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8437676823803489
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets662.png",
+      "size": [
+        400,
+        250
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            55.00000000000001,
+            7.000000000000003,
+            105.0,
+            57.99999999999999
+          ],
+          "size_640": 80.79603950689663,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7533771991729736,
+          "box": [
+            56.61712646484375,
+            3.601412773132324,
+            103.9175796508789,
+            54.88140106201172
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5492029190063477,
+          "box": [
+            222.8617401123047,
+            29.49392318725586,
+            281.35693359375,
+            92.46625518798828
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "class_confusion",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8354912954788163
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets664.png",
+      "size": [
+        500,
+        375
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            106.00000000000001,
+            40.000125000000004,
+            160.0,
+            109.000125
+          ],
+          "size_640": 78.13244140560309,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07694295793771744,
+          "box": [
+            101.68299865722656,
+            38.62996292114258,
+            167.17930603027344,
+            112.57408142089844
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.07694295793771744,
+            "iou": 0.7693472380771454,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets675.png",
+      "size": [
+        480,
+        480
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            256.00008,
+            12.000239999999998,
+            343.99992,
+            121.00008000000001
+          ],
+          "size_640": 130.58479394222897,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8391035795211792,
+          "box": [
+            256.9209899902344,
+            8.107635498046875,
+            340.85479736328125,
+            114.16557312011719
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8645421662713595
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets686.png",
+      "size": [
+        400,
+        205
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            199.0,
+            42.99998000000001,
+            268.0,
+            127.99995
+          ],
+          "size_640": 122.53323916717457,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            312.0,
+            23.9998625,
+            366.0,
+            76.9999475
+          ],
+          "size_640": 85.59633023909379,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            131.0,
+            30.999997500000003,
+            179.0,
+            90.0000225
+          ],
+          "size_640": 85.14648009166321,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7942953705787659,
+          "box": [
+            129.27488708496094,
+            30.70718765258789,
+            180.54466247558594,
+            85.86528778076172
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7940214276313782,
+          "box": [
+            200.16119384765625,
+            43.67227554321289,
+            269.6056823730469,
+            120.15225982666016
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.780605673789978,
+          "box": [
+            315.04302978515625,
+            22.402687072753906,
+            360.51458740234375,
+            75.79975128173828
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.311418354511261,
+          "box": [
+            169.4524383544922,
+            20.266876220703125,
+            208.16017150878906,
+            71.3229751586914
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.8701839306384546
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8664802434054906
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.8026296705329684
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets723.png",
+      "size": [
+        400,
+        266
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            182.0,
+            25.00001,
+            250.0,
+            79.000138
+          ],
+          "size_640": 96.95536231813071,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.744060754776001,
+          "box": [
+            178.7657928466797,
+            15.248368263244629,
+            244.36370849609375,
+            79.71717834472656
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7428559309493336
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets724.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            131.99999999999997,
+            18.000000000000004,
+            185.0,
+            72.9999
+          ],
+          "size_640": 86.38510538281469,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            202.0,
+            17.999999999999996,
+            232.99999999999997,
+            62.0001
+          ],
+          "size_640": 59.091860150108666,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8139098286628723,
+          "box": [
+            135.7005615234375,
+            20.970277786254883,
+            183.2635498046875,
+            67.63175201416016
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7379759550094604,
+          "box": [
+            284.6795349121094,
+            0.028667449951171875,
+            318.8977355957031,
+            41.80854797363281
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6320852637290955,
+          "box": [
+            199.4286651611328,
+            22.09299087524414,
+            232.2837371826172,
+            61.11410140991211
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7613595839085767
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.8069884774965186
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 1,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets84.png",
+      "size": [
+        400,
+        387
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            120.0,
+            85.99991400000002,
+            193.0,
+            162.999756
+          ],
+          "size_640": 119.95720267228643,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.5709088444709778,
+          "box": [
+            116.4825210571289,
+            83.05664825439453,
+            199.8883056640625,
+            163.99658203125
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07107137143611908,
+          "box": [
+            22.90822982788086,
+            369.3826904296875,
+            54.97350311279297,
+            386.4779052734375
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.5709088444709778,
+            "iou": 0.8326331108680017,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets117.png",
+      "size": [
+        246,
+        347
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            89.999838,
+            51.0001515,
+            129.99993,
+            94.0000445
+          ],
+          "size_640": 76.49176493439948,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7430765628814697,
+          "box": [
+            87.53129577636719,
+            47.764366149902344,
+            128.83143615722656,
+            96.72130584716797
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.29739511013031006,
+          "box": [
+            171.9659423828125,
+            0.13212387263774872,
+            214.49085998535156,
+            23.57155418395996
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8057985933053301
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets159.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            171.0,
+            54.00008249999999,
+            216.0,
+            102.0000075
+          ],
+          "size_640": 74.36122215240952,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7876482009887695,
+          "box": [
+            119.4168472290039,
+            52.21753692626953,
+            163.73019409179688,
+            101.48189544677734
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7783768773078918,
+          "box": [
+            171.5953826904297,
+            55.754730224609375,
+            216.25778198242188,
+            104.0531005859375
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.9071793785952319
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets177.png",
+      "size": [
+        425,
+        282
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            194.99998750000003,
+            28.000062000000007,
+            242.9999125,
+            90.99999
+          ],
+          "size_640": 82.80972642551798,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8192075490951538,
+          "box": [
+            192.01426696777344,
+            28.747438430786133,
+            245.4577178955078,
+            87.54617309570312
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8439834399784534
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets283.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            250.0,
+            78.000075,
+            280.0,
+            118.00012500000001
+          ],
+          "size_640": 55.425660483209406,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6012536287307739,
+          "box": [
+            249.156982421875,
+            80.4894027709961,
+            277.88409423828125,
+            117.85497283935547
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.3816452920436859,
+          "box": [
+            179.74742126464844,
+            91.20084381103516,
+            206.7510528564453,
+            126.74321746826172
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.227864071726799,
+          "box": [
+            225.32412719726562,
+            82.55321502685547,
+            252.51597595214844,
+            118.76728057861328
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.20359793305397034,
+          "box": [
+            148.01193237304688,
+            96.40911102294922,
+            176.1077117919922,
+            131.6265869140625
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.15169775485992432,
+          "box": [
+            0.07564783096313477,
+            75.04951477050781,
+            27.290462493896484,
+            145.00404357910156
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.060708168894052505,
+          "box": [
+            200.8874053955078,
+            91.20834350585938,
+            228.9649200439453,
+            127.86331176757812
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.055155981332063675,
+          "box": [
+            393.7538757324219,
+            75.6896743774414,
+            400.0,
+            111.64643859863281
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8460446202165445
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets291.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            219.0,
+            14.000144999999998,
+            251.00000000000003,
+            52.000119000000005
+          ],
+          "size_640": 55.7938873899283,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.5831881761550903,
+          "box": [
+            216.1754608154297,
+            12.575372695922852,
+            251.7864990234375,
+            53.811279296875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets293.png",
+      "size": [
+        570,
+        427
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            145.00002,
+            249.99996,
+            171.00000000000003,
+            279.00009200000005
+          ],
+          "size_640": 30.83128406147569,
+          "small": true
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            208.00012500000003,
+            233.00023600000003,
+            225.00037500000002,
+            254.000096
+          ],
+          "size_640": 21.214899171779535,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            277.00005,
+            244.99978999999996,
+            303.00003000000004,
+            270.99982
+          ],
+          "size_640": 29.192988070161938,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.3792878985404968,
+          "box": [
+            368.9791259765625,
+            235.29147338867188,
+            385.092041015625,
+            253.4749298095703
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.1389942616224289,
+          "box": [
+            528.1336669921875,
+            240.55194091796875,
+            570.0,
+            290.9609375
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.08404219150543213,
+          "box": [
+            108.59303283691406,
+            229.71392822265625,
+            132.26022338867188,
+            256.87860107421875
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.05206337571144104,
+          "box": [
+            4.876591682434082,
+            221.48023986816406,
+            33.991519927978516,
+            256.4305419921875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": null
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": null
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 2,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets382.png",
+      "size": [
+        400,
+        266
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            225.0,
+            18.999981,
+            280.99999999999994,
+            74.00000299999999
+          ],
+          "size_640": 88.79641408255179,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            285.0,
+            18.000087,
+            336.0,
+            66.00005300000001
+          ],
+          "size_640": 79.16359997473586,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7875869274139404,
+          "box": [
+            289.56585693359375,
+            16.345531463623047,
+            341.6692199707031,
+            64.56784057617188
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.6956239342689514,
+          "box": [
+            220.37307739257812,
+            17.52787208557129,
+            286.0289001464844,
+            72.85894012451172
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.3712841868400574,
+          "box": [
+            282.1101379394531,
+            73.44524383544922,
+            309.7403869628906,
+            107.34153747558594
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 1,
+          "iou": 0.7727563317464745
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8158889163366434
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets450.png",
+      "size": [
+        400,
+        254
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            49.0,
+            32.000063,
+            69.0,
+            55.000017
+          ],
+          "size_640": 34.31614262704945,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            328.0,
+            34.99993,
+            350.0,
+            62.999874
+          ],
+          "size_640": 39.71091595619522,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            368.0,
+            38.000051,
+            395.0,
+            63.000001
+          ],
+          "size_640": 41.56917781241289,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.4372590184211731,
+          "box": [
+            48.857765197753906,
+            32.7001953125,
+            69.06970977783203,
+            55.914974212646484
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.34211042523384094,
+          "box": [
+            370.0139465332031,
+            38.96968078613281,
+            393.81903076171875,
+            63.287113189697266
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.18315348029136658,
+          "box": [
+            325.817626953125,
+            35.18440628051758,
+            349.6756591796875,
+            62.55177307128906
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.12743805348873138,
+          "box": [
+            88.66290283203125,
+            20.41714859008789,
+            120.85816192626953,
+            53.07598114013672
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.057598818093538284,
+          "box": [
+            369.8088684082031,
+            39.530067443847656,
+            393.4627380371094,
+            63.349822998046875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.4372590184211731,
+            "iou": 0.9229705830460556,
+            "prediction": 0
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.18315348029136658,
+            "iou": 0.8778809297335544,
+            "prediction": 2
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 2,
+          "lower_confidence_match": {
+            "confidence": 0.057598818093538284,
+            "iou": 0.8124929709151351,
+            "prediction": 4
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets490.png",
+      "size": [
+        400,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            152.0,
+            78.0,
+            248.0,
+            167.00000000000003
+          ],
+          "size_640": 147.89401610612921,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8222305178642273,
+          "box": [
+            149.59429931640625,
+            79.75885009765625,
+            232.86692810058594,
+            173.48001098632812
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7591258635959882
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets57.png",
+      "size": [
+        400,
+        226
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            122.0,
+            1.999873999999999,
+            167.00000000000003,
+            47.999914
+          ],
+          "size_640": 72.79563591315073,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.7465175986289978,
+          "box": [
+            123.09730529785156,
+            0.6437809467315674,
+            168.0577392578125,
+            47.51545333862305
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07497389614582062,
+          "box": [
+            141.50946044921875,
+            0.0,
+            192.43292236328125,
+            16.367992401123047
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.06380981206893921,
+          "box": [
+            143.9582977294922,
+            0.0028388092759996653,
+            207.13339233398438,
+            14.999791145324707
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.9170033317387821
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets591.png",
+      "size": [
+        300,
+        400
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            118.99995,
+            64.99999999999999,
+            215.99984999999998,
+            196.0
+          ],
+          "size_640": 180.36043486308188,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.4674074947834015,
+          "box": [
+            116.95575714111328,
+            58.142112731933594,
+            223.1650848388672,
+            193.7741241455078
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.4674074947834015,
+            "iou": 0.8543072010639241,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets618.png",
+      "size": [
+        400,
+        252
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            112.00000000000001,
+            70.00005599999999,
+            138.0,
+            94.999968
+          ],
+          "size_640": 40.792084314484356,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            189.99999999999997,
+            77.999922,
+            211.99999999999997,
+            105.999894
+          ],
+          "size_640": 39.710935811687946,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            286.00000000000006,
+            92.00016000000001,
+            304.0,
+            117.000072
+          ],
+          "size_640": 33.941065760520836,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            327.0,
+            100.000026,
+            342.00000000000006,
+            119.00007000000001
+          ],
+          "size_640": 27.01114010181725,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8054781556129456,
+          "box": [
+            281.58148193359375,
+            94.33628845214844,
+            306.3236999511719,
+            117.24541473388672
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.801241934299469,
+          "box": [
+            110.8776626586914,
+            68.06385040283203,
+            138.03392028808594,
+            97.46955871582031
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.8007799386978149,
+          "box": [
+            187.93829345703125,
+            80.22925567626953,
+            211.62904357910156,
+            103.44072723388672
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7709822654724121,
+          "box": [
+            360.1289978027344,
+            99.33424377441406,
+            385.4549255371094,
+            121.3429946899414
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.763451099395752,
+          "box": [
+            321.1259460449219,
+            99.07510375976562,
+            342.37274169921875,
+            120.48289489746094
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5905518531799316,
+          "box": [
+            337.3329772949219,
+            100.74358367919922,
+            353.8548889160156,
+            119.64314270019531
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.2783043086528778,
+          "box": [
+            217.81297302246094,
+            86.28866577148438,
+            239.14537048339844,
+            110.06488037109375
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.11555171757936478,
+          "box": [
+            100.17040252685547,
+            107.63468170166016,
+            124.2584228515625,
+            131.08763122558594
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.05106685683131218,
+          "box": [
+            210.95751953125,
+            85.07586669921875,
+            239.80250549316406,
+            109.52861022949219
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 2,
+          "iou": 0.6700053454530813
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 0,
+          "iou": 0.8139734938642095
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 1,
+          "iou": 0.7562528143973257
+        },
+        {
+          "kind": "correct",
+          "prediction": 4,
+          "ground_truth": 3,
+          "iou": 0.6265858249856476
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 3,
+          "nearest_ground_truth": 3,
+          "iou": 0.0
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 5,
+          "nearest_ground_truth": 3,
+          "iou": 0.16639538977869872
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets627.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            204.99999999999997,
+            42.000074999999995,
+            242.0,
+            78.999975
+          ],
+          "size_640": 59.199919999945955,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.802629292011261,
+          "box": [
+            156.4910430908203,
+            20.095958709716797,
+            198.7774200439453,
+            62.00429916381836
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.22562766075134277,
+          "box": [
+            204.62135314941406,
+            41.71396255493164,
+            236.51290893554688,
+            78.99906158447266
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.22562766075134277,
+            "iou": 0.8375261955108101,
+            "prediction": 1
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets715.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            196.99999999999997,
+            40.99998600000001,
+            288.0,
+            157.99992
+          ],
+          "size_640": 165.0948352452008,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8329192399978638,
+          "box": [
+            195.47450256347656,
+            36.8077278137207,
+            295.4397888183594,
+            160.85980224609375
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.858566154298307
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets737.png",
+      "size": [
+        400,
+        255
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            92.0,
+            53.0000925,
+            125.0,
+            102.0001275
+          ],
+          "size_640": 64.3391246194724,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            187.0,
+            31.99995,
+            220.00000000000003,
+            73.99998000000001
+          ],
+          "size_640": 59.566454774478565,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7641507983207703,
+          "box": [
+            89.12297821044922,
+            53.013057708740234,
+            125.7226333618164,
+            103.3007583618164
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.5155253410339355,
+          "box": [
+            189.5519256591797,
+            36.291446685791016,
+            218.12232971191406,
+            76.85411071777344
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.298287034034729,
+          "box": [
+            296.5879821777344,
+            25.726757049560547,
+            323.6097412109375,
+            64.62150573730469
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8781236716717615
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 1,
+          "lower_confidence_match": {
+            "confidence": 0.5155253410339355,
+            "iou": 0.734116012945619,
+            "prediction": 1
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets741.png",
+      "size": [
+        600,
+        450
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            293.00010000000003,
+            30.000149999999994,
+            354.99989999999997,
+            102.00015
+          ],
+          "size_640": 71.26726889673827,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.7011875510215759,
+          "box": [
+            288.5289611816406,
+            28.69762420654297,
+            362.4394836425781,
+            101.8143310546875
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.050819650292396545,
+          "box": [
+            32.59855270385742,
+            179.050048828125,
+            86.99759674072266,
+            226.52796936035156
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8221531765672399
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets755.png",
+      "size": [
+        225,
+        149
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            139.00005,
+            2.000027000000003,
+            180.0,
+            53.000045
+          ],
+          "size_640": 130.06914459772474,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.8265371322631836,
+          "box": [
+            136.90184020996094,
+            2.6726202964782715,
+            182.53114318847656,
+            51.88523483276367
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.8132931590080261,
+          "box": [
+            46.42789077758789,
+            6.493264675140381,
+            91.36173248291016,
+            55.93600082397461
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.8701469201068469
+        },
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 1,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets241.png",
+      "size": [
+        400,
+        267
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            196.00000000000003,
+            61.000021499999995,
+            232.00000000000003,
+            98.00008050000001
+          ],
+          "size_640": 58.39456684863756,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.43402668833732605,
+          "box": [
+            197.99090576171875,
+            64.67353057861328,
+            231.42288208007812,
+            92.4822998046875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.43402668833732605,
+            "iou": 0.6979734472321562,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets303.png",
+      "size": [
+        400,
+        218
+      ],
+      "crowded": true,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            199.0,
+            103.99995199999998,
+            218.00000000000003,
+            124.99989199999999
+          ],
+          "size_640": 31.95992931156138,
+          "small": true
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            286.00000000000006,
+            109.0,
+            304.0,
+            126.00007599999999
+          ],
+          "size_640": 27.98863165787138,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            113.99999999999999,
+            102.99998599999999,
+            132.0,
+            127.00004200000001
+          ],
+          "size_640": 33.2554143032379,
+          "small": false
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            232.99999999999997,
+            112.000116,
+            248.0,
+            126.00007599999999
+          ],
+          "size_640": 23.186169670732596,
+          "small": true
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            336.0,
+            113.999939,
+            351.0,
+            128.999865
+          ],
+          "size_640": 23.999940799926986,
+          "small": true
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            68.0,
+            102.00012899999999,
+            88.0,
+            124.00003499999998
+          ],
+          "size_640": 33.56181144098155,
+          "small": false
+        },
+        {
+          "class": "With Helmet",
+          "box": [
+            259.99999999999994,
+            106.99995899999999,
+            279.0,
+            126.99993299999998
+          ],
+          "size_640": 31.18972163004986,
+          "small": true
+        },
+        {
+          "class": "Without Helmet",
+          "box": [
+            320.0,
+            113.999939,
+            332.0,
+            126.99993300000001
+          ],
+          "size_640": 19.983988983183515,
+          "small": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8389083743095398,
+          "box": [
+            231.22543334960938,
+            110.30479431152344,
+            248.9166259765625,
+            126.5746078491211
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.8066844940185547,
+          "box": [
+            66.80122375488281,
+            101.39407348632812,
+            87.2477798461914,
+            122.68618774414062
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.7782279253005981,
+          "box": [
+            196.3957977294922,
+            102.79605102539062,
+            219.83444213867188,
+            125.37713623046875
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.764641284942627,
+          "box": [
+            283.0965881347656,
+            105.69229888916016,
+            303.61981201171875,
+            126.00456237792969
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6935147047042847,
+          "box": [
+            109.75318145751953,
+            103.17059326171875,
+            132.69573974609375,
+            123.84767150878906
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.16614221036434174,
+          "box": [
+            36.261661529541016,
+            103.22370147705078,
+            52.3271369934082,
+            118.98218536376953
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.11755220592021942,
+          "box": [
+            335.2864685058594,
+            110.77188110351562,
+            348.7898254394531,
+            129.8585662841797
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.08233136683702469,
+          "box": [
+            343.4089660644531,
+            109.40484619140625,
+            354.4586181640625,
+            121.1177978515625
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.06228253245353699,
+          "box": [
+            339.47119140625,
+            109.65514373779297,
+            354.625,
+            126.65482330322266
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 3,
+          "iou": 0.7295891502640239
+        },
+        {
+          "kind": "correct",
+          "prediction": 1,
+          "ground_truth": 5,
+          "iou": 0.8343899082613611
+        },
+        {
+          "kind": "correct",
+          "prediction": 2,
+          "ground_truth": 0,
+          "iou": 0.7538663442593577
+        },
+        {
+          "kind": "correct",
+          "prediction": 3,
+          "ground_truth": 1,
+          "iou": 0.7075653655910092
+        },
+        {
+          "kind": "correct",
+          "prediction": 4,
+          "ground_truth": 2,
+          "iou": 0.6967209535057209
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 4,
+          "lower_confidence_match": {
+            "confidence": 0.11755220592021942,
+            "iou": 0.659522707681811,
+            "prediction": 6
+          }
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 6,
+          "lower_confidence_match": null
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 7,
+          "lower_confidence_match": null
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets366.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "Without Helmet",
+          "box": [
+            312.0,
+            20.999925,
+            333.0,
+            51.999975
+          ],
+          "size_640": 40.82355555313623,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.8211976885795593,
+          "box": [
+            310.3642272949219,
+            20.366859436035156,
+            334.88372802734375,
+            49.35840606689453
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.2138286828994751,
+          "box": [
+            0.056099891662597656,
+            0.9432220458984375,
+            60.26035690307617,
+            17.366065979003906
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.10983718186616898,
+          "box": [
+            0.0,
+            3.6087989807128906,
+            31.432170867919922,
+            47.82026290893555
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.08490504324436188,
+          "box": [
+            28.09992790222168,
+            10.991592407226562,
+            68.27411651611328,
+            50.45026779174805
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "correct",
+          "prediction": 0,
+          "ground_truth": 0,
+          "iou": 0.7771158282055224
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets43.png",
+      "size": [
+        220,
+        165
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            121.00000000000001,
+            18.9999975,
+            140.00008,
+            43.999972500000005
+          ],
+          "size_640": 63.402268228447475,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "With Helmet",
+          "confidence": 0.5254575610160828,
+          "box": [
+            119.77889251708984,
+            18.279205322265625,
+            140.8630828857422,
+            42.71476364135742
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.14548860490322113,
+          "box": [
+            96.87548828125,
+            15.632087707519531,
+            109.34744262695312,
+            27.334733963012695
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.06072497367858887,
+          "box": [
+            108.90179443359375,
+            14.654284477233887,
+            121.61500549316406,
+            32.0308837890625
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.5254575610160828,
+            "iou": 0.8349948483737196,
+            "prediction": 0
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets646.png",
+      "size": [
+        400,
+        242
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            208.0,
+            1.0000649999999993,
+            250.99999999999997,
+            31.000078999999996
+          ],
+          "size_640": 57.46652539626874,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.6114032864570618,
+          "box": [
+            271.7276306152344,
+            5.478942394256592,
+            298.39923095703125,
+            31.640642166137695
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.39961349964141846,
+          "box": [
+            203.47689819335938,
+            1.1087946891784668,
+            246.22512817382812,
+            40.466705322265625
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.21507330238819122,
+          "box": [
+            294.4915466308594,
+            1.949115514755249,
+            329.2566223144531,
+            39.092132568359375
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.21463079750537872,
+          "box": [
+            0.18496990203857422,
+            0.348843514919281,
+            35.57596206665039,
+            46.88712692260742
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.1665758192539215,
+          "box": [
+            0.11920928955078125,
+            0.15755686163902283,
+            26.967037200927734,
+            39.28145980834961
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.12298009544610977,
+          "box": [
+            201.19459533691406,
+            0.762412965297699,
+            248.2591094970703,
+            41.2860107421875
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.10901065170764923,
+          "box": [
+            0.0,
+            1.0766774415969849,
+            37.2535400390625,
+            34.513675689697266
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "unmatched_prediction",
+          "prediction": 0,
+          "nearest_ground_truth": 0,
+          "iou": 0.0
+        },
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.12298009544610977,
+            "iou": 0.6070892609754116,
+            "prediction": 5
+          }
+        }
+      ]
+    },
+    {
+      "image": "BikesHelmets659.png",
+      "size": [
+        400,
+        225
+      ],
+      "crowded": false,
+      "ground_truth": [
+        {
+          "class": "With Helmet",
+          "box": [
+            278.0,
+            8.999999999999998,
+            331.0,
+            58.00005
+          ],
+          "size_640": 81.53727236055914,
+          "small": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "Without Helmet",
+          "confidence": 0.14761978387832642,
+          "box": [
+            277.2300720214844,
+            8.425559997558594,
+            326.3216247558594,
+            57.0106315612793
+          ]
+        },
+        {
+          "class": "With Helmet",
+          "confidence": 0.11102834343910217,
+          "box": [
+            274.3731384277344,
+            9.951858520507812,
+            325.3648986816406,
+            58.98307800292969
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.07627595216035843,
+          "box": [
+            284.8548583984375,
+            0.0,
+            351.74993896484375,
+            24.917831420898438
+          ]
+        },
+        {
+          "class": "Without Helmet",
+          "confidence": 0.059202179312705994,
+          "box": [
+            287.0610046386719,
+            0.5846405029296875,
+            351.49871826171875,
+            36.15692138671875
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "missed_ground_truth",
+          "ground_truth": 0,
+          "lower_confidence_match": {
+            "confidence": 0.11102834343910217,
+            "iou": 0.8066219865329556,
+            "prediction": 1
+          }
+        }
+      ]
+    }
+  ]
+}

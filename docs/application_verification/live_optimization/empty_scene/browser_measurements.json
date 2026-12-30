@@ -1,0 +1,860 @@
+[
+  {
+    "width": 640,
+    "quality": 75,
+    "interval": 180,
+    "rows": [
+      {
+        "started": 1460.7999999970198,
+        "capture_ms": 1.2999999970197678,
+        "video_time": 0.002956,
+        "jpeg_ms": 57.599999994039536,
+        "bytes": 34581,
+        "request_start": 1519.8999999910593,
+        "response_at": 1619.699999988079,
+        "http_ms": 99.79999999701977,
+        "processing_ms": 87.7,
+        "stages": {
+          "decode_ms": 2.926600005594082,
+          "predict_ms": 68.98920000821818,
+          "annotation_ms": 13.891499998862855,
+          "encode_and_other_ms": 1.8926999873248889
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.30000001192093,
+        "capture_to_raf_ms": 180.20000000298023
+      },
+      {
+        "started": 1641.3999999910593,
+        "capture_ms": 0.4000000059604645,
+        "video_time": 0.18259,
+        "jpeg_ms": 169.29999999701977,
+        "bytes": 28564,
+        "request_start": 1811.199999988079,
+        "response_at": 1885.3999999910593,
+        "http_ms": 74.20000000298023,
+        "processing_ms": 68.5,
+        "stages": {
+          "decode_ms": 2.278100000694394,
+          "predict_ms": 62.91659999988042,
+          "annotation_ms": 2.007999995839782,
+          "encode_and_other_ms": 1.2973000035854056
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 24.799999997019768,
+        "capture_to_raf_ms": 268.79999999701977
+      },
+      {
+        "started": 1885.7999999970198,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.426965,
+        "jpeg_ms": 19.700000002980232,
+        "bytes": 27519,
+        "request_start": 1905.8999999910593,
+        "response_at": 1979.7999999970198,
+        "http_ms": 73.90000000596046,
+        "processing_ms": 67.3,
+        "stages": {
+          "decode_ms": 3.671700003906153,
+          "predict_ms": 59.33770000410732,
+          "annotation_ms": 2.7648999966913834,
+          "encode_and_other_ms": 1.5256999952951418
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 12.700000002980232,
+        "capture_to_raf_ms": 106.70000000298023
+      },
+      {
+        "started": 2073.0999999940395,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 0.614146,
+        "jpeg_ms": 7.100000008940697,
+        "bytes": 25394,
+        "request_start": 2080.5,
+        "response_at": 2152.699999988079,
+        "http_ms": 72.19999998807907,
+        "processing_ms": 66.5,
+        "stages": {
+          "decode_ms": 2.3505999997723848,
+          "predict_ms": 60.38080000143964,
+          "annotation_ms": 2.32759999926202,
+          "encode_and_other_ms": 1.4409999995259568
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 5.100000008940697,
+        "capture_to_raf_ms": 84.70000000298023
+      },
+      {
+        "started": 2256.0999999940395,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 0.797134,
+        "jpeg_ms": 13.299999997019768,
+        "bytes": 24419,
+        "request_start": 2269.5999999940395,
+        "response_at": 2338.5,
+        "http_ms": 68.90000000596046,
+        "processing_ms": 63.7,
+        "stages": {
+          "decode_ms": 4.454900001292117,
+          "predict_ms": 55.695799994282424,
+          "annotation_ms": 2.2046999947633594,
+          "encode_and_other_ms": 1.344600009662102
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 19.099999994039536,
+        "capture_to_raf_ms": 101.5
+      },
+      {
+        "started": 2439.8999999910593,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.980998,
+        "jpeg_ms": 6,
+        "bytes": 24364,
+        "request_start": 2446.199999988079,
+        "response_at": 2515.8999999910593,
+        "http_ms": 69.70000000298023,
+        "processing_ms": 64.3,
+        "stages": {
+          "decode_ms": 2.9196999967098236,
+          "predict_ms": 57.574399994337,
+          "annotation_ms": 2.466300007654354,
+          "encode_and_other_ms": 1.3396000012988196
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 8.600000008940697,
+        "capture_to_raf_ms": 84.6000000089407
+      },
+      {
+        "started": 2620.2999999970198,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 1.161415,
+        "jpeg_ms": 8.099999994039536,
+        "bytes": 24322,
+        "request_start": 2628.699999988079,
+        "response_at": 2697.5999999940395,
+        "http_ms": 68.90000000596046,
+        "processing_ms": 63.3,
+        "stages": {
+          "decode_ms": 2.3701999889453873,
+          "predict_ms": 56.18800000229385,
+          "annotation_ms": 3.2661000004736707,
+          "encode_and_other_ms": 1.4757000082870917
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 10,
+        "capture_to_raf_ms": 87.29999999701977
+      },
+      {
+        "started": 2806.699999988079,
+        "capture_ms": 0.30000001192092896,
+        "video_time": 1.347849,
+        "jpeg_ms": 6.0999999940395355,
+        "bytes": 24284,
+        "request_start": 2813.199999988079,
+        "response_at": 2878.5,
+        "http_ms": 65.30000001192093,
+        "processing_ms": 58.4,
+        "stages": {
+          "decode_ms": 2.778900001430884,
+          "predict_ms": 52.23669999395497,
+          "annotation_ms": 2.0118999964324757,
+          "encode_and_other_ms": 1.3725000081816674
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 12.299999997019768,
+        "capture_to_raf_ms": 84.1000000089407
+      },
+      {
+        "started": 2989.0999999940395,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 1.530263,
+        "jpeg_ms": 8.400000005960464,
+        "bytes": 24286,
+        "request_start": 2997.8999999910593,
+        "response_at": 3064.3999999910593,
+        "http_ms": 66.5,
+        "processing_ms": 60.8,
+        "stages": {
+          "decode_ms": 2.4283999955514446,
+          "predict_ms": 52.58220000541769,
+          "annotation_ms": 4.190099993138574,
+          "encode_and_other_ms": 1.5993000058922888
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.4084111154079437,
+            "box": [
+              525.5305786132812,
+              52.83015441894531,
+              639.7710571289062,
+              207.10960388183594
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 10.900000005960464,
+        "capture_to_raf_ms": 86.20000000298023
+      },
+      {
+        "started": 3172.7999999970198,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 1.713956,
+        "jpeg_ms": 6.700000002980232,
+        "bytes": 24411,
+        "request_start": 3179.8999999910593,
+        "response_at": 3247.199999988079,
+        "http_ms": 67.29999999701977,
+        "processing_ms": 61.6,
+        "stages": {
+          "decode_ms": 2.541099995141849,
+          "predict_ms": 53.68169999564998,
+          "annotation_ms": 3.9207999943755567,
+          "encode_and_other_ms": 1.4564000148326173
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.3502620458602905,
+            "box": [
+              527.3262939453125,
+              59.34124755859375,
+              639.1142578125,
+              209.25491333007812
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 10.400000005960464,
+        "capture_to_raf_ms": 84.79999999701977
+      },
+      {
+        "started": 3358.7999999970198,
+        "capture_ms": 0.5,
+        "video_time": 1.900187,
+        "jpeg_ms": 19.799999997019768,
+        "bytes": 24358,
+        "request_start": 3379.2999999970198,
+        "response_at": 3447.199999988079,
+        "http_ms": 67.8999999910593,
+        "processing_ms": 62.1,
+        "stages": {
+          "decode_ms": 3.0273000011220574,
+          "predict_ms": 54.72119999467395,
+          "annotation_ms": 2.6996999949915335,
+          "encode_and_other_ms": 1.651800009212458
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 11.100000008940697,
+        "capture_to_raf_ms": 99.5
+      },
+      {
+        "started": 3540.199999988079,
+        "capture_ms": 0.30000001192092896,
+        "video_time": 2.08129,
+        "jpeg_ms": 5.5,
+        "bytes": 24318,
+        "request_start": 3546,
+        "response_at": 3668.8999999910593,
+        "http_ms": 122.8999999910593,
+        "processing_ms": 116.9,
+        "stages": {
+          "decode_ms": 6.201500000315718,
+          "predict_ms": 106.00209998665377,
+          "annotation_ms": 3.489299997454509,
+          "encode_and_other_ms": 1.2071000155760032
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "With Helmet",
+            "confidence": 0.38404807448387146,
+            "box": [
+              525.2713623046875,
+              46.51222229003906,
+              639.7818603515625,
+              207.7346954345703
+            ]
+          }
+        ],
+        "status": 200,
+        "render_to_raf_ms": 5.700000002980232,
+        "capture_to_raf_ms": 134.40000000596046
+      },
+      {
+        "started": 3724.2999999970198,
+        "capture_ms": 0.3999999910593033,
+        "video_time": 2.265501,
+        "jpeg_ms": 18.600000008940697,
+        "bytes": 24377,
+        "request_start": 3743.2999999970198,
+        "response_at": 3861,
+        "http_ms": 117.70000000298023,
+        "processing_ms": 111.9,
+        "stages": {
+          "decode_ms": 2.2736999962944537,
+          "predict_ms": 105.67059999448247,
+          "annotation_ms": 2.59800000640098,
+          "encode_and_other_ms": 1.3577000028220993
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 13.799999997019768,
+        "capture_to_raf_ms": 150.5
+      },
+      {
+        "started": 3907.5999999940395,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 2.448718,
+        "jpeg_ms": 20.099999994039536,
+        "bytes": 24366,
+        "request_start": 3928,
+        "response_at": 3988.0999999940395,
+        "http_ms": 60.099999994039536,
+        "processing_ms": 54.3,
+        "stages": {
+          "decode_ms": 2.467300000716932,
+          "predict_ms": 48.729100002674386,
+          "annotation_ms": 1.91350000386592,
+          "encode_and_other_ms": 1.1900999927427591
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 3.9000000059604645,
+        "capture_to_raf_ms": 84.40000000596046
+      },
+      {
+        "started": 4087.699999988079,
+        "capture_ms": 0.30000001192092896,
+        "video_time": 2.628796,
+        "jpeg_ms": 6.200000002980232,
+        "bytes": 24339,
+        "request_start": 4094.3999999910593,
+        "response_at": 4155.699999988079,
+        "http_ms": 61.29999999701977,
+        "processing_ms": 55.5,
+        "stages": {
+          "decode_ms": 2.414900009171106,
+          "predict_ms": 49.475099993287586,
+          "annotation_ms": 2.2189000010257587,
+          "encode_and_other_ms": 1.3910999965155497
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 4.600000008940697,
+        "capture_to_raf_ms": 72.6000000089407
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "f0d2542bc43e9f3201f34aa9f768597012b29985e2279b29158b927879fcc65e",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "83e8ef8ffa552124a5ce54607454c266bf7dc8074ac7857809d11401d21c0970",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "f0d2542bc43e9f3201f34aa9f768597012b29985e2279b29158b927879fcc65e",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "83e8ef8ffa552124a5ce54607454c266bf7dc8074ac7857809d11401d21c0970",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  },
+  {
+    "width": 640,
+    "quality": 70,
+    "interval": 80,
+    "rows": [
+      {
+        "started": 5185.0999999940395,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.00088,
+        "jpeg_ms": 12.299999997019768,
+        "bytes": 30602,
+        "request_start": 5197.79999999702,
+        "response_at": 5268.0999999940395,
+        "http_ms": 70.29999999701977,
+        "processing_ms": 63.9,
+        "stages": {
+          "decode_ms": 2.0499999955063686,
+          "predict_ms": 58.17380000371486,
+          "annotation_ms": 2.2815999982412905,
+          "encode_and_other_ms": 1.39460000253748
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 22.900000005960464,
+        "capture_to_raf_ms": 105.90000000596046
+      },
+      {
+        "started": 5268.199999988079,
+        "capture_ms": 0.30000001192092896,
+        "video_time": 0.083925,
+        "jpeg_ms": 17.899999991059303,
+        "bytes": 28767,
+        "request_start": 5286.399999991059,
+        "response_at": 5356.0999999940395,
+        "http_ms": 69.70000000298023,
+        "processing_ms": 63.9,
+        "stages": {
+          "decode_ms": 3.857700008666143,
+          "predict_ms": 56.771899995510466,
+          "annotation_ms": 1.9630000024335459,
+          "encode_and_other_ms": 1.3073999933898435
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 26.400000005960464,
+        "capture_to_raf_ms": 114.30000001192093
+      },
+      {
+        "started": 5356.29999999702,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 0.172052,
+        "jpeg_ms": 28.200000002980232,
+        "bytes": 25799,
+        "request_start": 5384.79999999702,
+        "response_at": 5500.699999988079,
+        "http_ms": 115.8999999910593,
+        "processing_ms": 107.3,
+        "stages": {
+          "decode_ms": 25.51550000498537,
+          "predict_ms": 78.0291999981273,
+          "annotation_ms": 2.3305000067921355,
+          "encode_and_other_ms": 1.4247999900951953
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 7.4000000059604645,
+        "capture_to_raf_ms": 151.79999999701977
+      },
+      {
+        "started": 5500.79999999702,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.316586,
+        "jpeg_ms": 11.5,
+        "bytes": 23761,
+        "request_start": 5512.699999988079,
+        "response_at": 5579.5999999940395,
+        "http_ms": 66.90000000596046,
+        "processing_ms": 61.1,
+        "stages": {
+          "decode_ms": 2.8615999908652157,
+          "predict_ms": 54.06970001058653,
+          "annotation_ms": 2.667900000233203,
+          "encode_and_other_ms": 1.5007999983150526
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 15.799999997019768,
+        "capture_to_raf_ms": 94.59999999403954
+      },
+      {
+        "started": 5582.199999988079,
+        "capture_ms": 0.30000001192092896,
+        "video_time": 0.397951,
+        "jpeg_ms": 15.799999997019768,
+        "bytes": 23062,
+        "request_start": 5598.399999991059,
+        "response_at": 5782.29999999702,
+        "http_ms": 183.90000000596046,
+        "processing_ms": 178.3,
+        "stages": {
+          "decode_ms": 2.4951999948825687,
+          "predict_ms": 171.6047000081744,
+          "annotation_ms": 2.8673000051639974,
+          "encode_and_other_ms": 1.3327999917790407
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 25.200000002980232,
+        "capture_to_raf_ms": 225.30000001192093
+      },
+      {
+        "started": 5782.5,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.598247,
+        "jpeg_ms": 18.700000002980232,
+        "bytes": 21776,
+        "request_start": 5801.5,
+        "response_at": 5866.5999999940395,
+        "http_ms": 65.09999999403954,
+        "processing_ms": 59.8,
+        "stages": {
+          "decode_ms": 2.699200005736202,
+          "predict_ms": 53.63219999708235,
+          "annotation_ms": 2.2628000006079674,
+          "encode_and_other_ms": 1.2057999965734751
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 24.200000002980232,
+        "capture_to_raf_ms": 108.29999999701977
+      },
+      {
+        "started": 5866.5999999940395,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.682363,
+        "jpeg_ms": 18,
+        "bytes": 21636,
+        "request_start": 5884.899999991059,
+        "response_at": 5950.79999999702,
+        "http_ms": 65.90000000596046,
+        "processing_ms": 60.1,
+        "stages": {
+          "decode_ms": 2.4286000116262585,
+          "predict_ms": 54.09969999163877,
+          "annotation_ms": 2.3443999962182716,
+          "encode_and_other_ms": 1.2273000005166992
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 23.299999997019768,
+        "capture_to_raf_ms": 107.59999999403954
+      },
+      {
+        "started": 5951,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.766713,
+        "jpeg_ms": 17.099999994039536,
+        "bytes": 21674,
+        "request_start": 5968.399999991059,
+        "response_at": 6035.899999991059,
+        "http_ms": 67.5,
+        "processing_ms": 62.1,
+        "stages": {
+          "decode_ms": 2.5194000045303255,
+          "predict_ms": 56.12769999424927,
+          "annotation_ms": 2.1972000104142353,
+          "encode_and_other_ms": 1.2556999908061712
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.700000002980232,
+        "capture_to_raf_ms": 106.59999999403954
+      },
+      {
+        "started": 6036.0999999940395,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.851878,
+        "jpeg_ms": 14.5,
+        "bytes": 21552,
+        "request_start": 6050.899999991059,
+        "response_at": 6118.0999999940395,
+        "http_ms": 67.20000000298023,
+        "processing_ms": 61.7,
+        "stages": {
+          "decode_ms": 2.681099998881109,
+          "predict_ms": 55.632899995543994,
+          "annotation_ms": 2.157199996872805,
+          "encode_and_other_ms": 1.2288000087020947
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 22.900000005960464,
+        "capture_to_raf_ms": 104.90000000596046
+      },
+      {
+        "started": 6118.29999999702,
+        "capture_ms": 0.29999999701976776,
+        "video_time": 0.934053,
+        "jpeg_ms": 17.099999994039536,
+        "bytes": 21707,
+        "request_start": 6135.79999999702,
+        "response_at": 6204,
+        "http_ms": 68.20000000298023,
+        "processing_ms": 62.3,
+        "stages": {
+          "decode_ms": 4.203200005576946,
+          "predict_ms": 54.845400009071454,
+          "annotation_ms": 2.0446999988052994,
+          "encode_and_other_ms": 1.2066999865462975
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 20.5,
+        "capture_to_raf_ms": 106.20000000298023
+      },
+      {
+        "started": 6204.199999988079,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 1.019905,
+        "jpeg_ms": 13.900000005960464,
+        "bytes": 21667,
+        "request_start": 6218.399999991059,
+        "response_at": 6291.0999999940395,
+        "http_ms": 72.70000000298023,
+        "processing_ms": 65.3,
+        "stages": {
+          "decode_ms": 4.262000002199784,
+          "predict_ms": 57.29310000606347,
+          "annotation_ms": 2.497700013918802,
+          "encode_and_other_ms": 1.2471999778179423
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 16.400000005960464,
+        "capture_to_raf_ms": 103.30000001192093
+      },
+      {
+        "started": 6291.399999991059,
+        "capture_ms": 0.4000000059604645,
+        "video_time": 1.107288,
+        "jpeg_ms": 10.099999994039536,
+        "bytes": 21674,
+        "request_start": 6301.899999991059,
+        "response_at": 6367.199999988079,
+        "http_ms": 65.29999999701977,
+        "processing_ms": 59,
+        "stages": {
+          "decode_ms": 2.3536999942734838,
+          "predict_ms": 53.088700005901046,
+          "annotation_ms": 2.313700009835884,
+          "encode_and_other_ms": 1.2438999899895862
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 15,
+        "capture_to_raf_ms": 90.79999999701977
+      },
+      {
+        "started": 6373.29999999702,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 1.18898,
+        "jpeg_ms": 11,
+        "bytes": 21729,
+        "request_start": 6384.699999988079,
+        "response_at": 6452.5,
+        "http_ms": 67.80000001192093,
+        "processing_ms": 62.4,
+        "stages": {
+          "decode_ms": 2.891100011765957,
+          "predict_ms": 56.23990000458434,
+          "annotation_ms": 2.0588000043062493,
+          "encode_and_other_ms": 1.2101999793434501
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 21.69999998807907,
+        "capture_to_raf_ms": 100.8999999910593
+      },
+      {
+        "started": 6452.5999999940395,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 1.268331,
+        "jpeg_ms": 14.600000008940697,
+        "bytes": 21706,
+        "request_start": 6467.5,
+        "response_at": 6533.399999991059,
+        "http_ms": 65.8999999910593,
+        "processing_ms": 60,
+        "stages": {
+          "decode_ms": 2.795299995341338,
+          "predict_ms": 53.27600000600796,
+          "annotation_ms": 2.5814999971771613,
+          "encode_and_other_ms": 1.3472000014735386
+        },
+        "detections": [],
+        "status": 200,
+        "render_to_raf_ms": 24.5,
+        "capture_to_raf_ms": 105.29999999701977
+      },
+      {
+        "started": 6533.5999999940395,
+        "capture_ms": 0.20000000298023224,
+        "video_time": 1.349257,
+        "jpeg_ms": 16.799999997019768,
+        "bytes": 21717,
+        "request_start": 6550.699999988079,
+        "response_at": 6615.699999988079,
+        "http_ms": 65,
+        "processing_ms": 59.5,
+        "stages": {
+          "decode_ms": 2.9489000007743016,
+          "predict_ms": 53.49279999791179,
+          "annotation_ms": 2.0136000093771145,
+          "encode_and_other_ms": 1.0446999919367954
+        },
+        "detections": [],
+        "status": 200
+      }
+    ],
+    "maxPending": 1,
+    "settings": {
+      "aspectRatio": 1.3333333333333333,
+      "brightness": 0,
+      "colorTemperature": 4000,
+      "contrast": 32,
+      "deviceId": "f0d2542bc43e9f3201f34aa9f768597012b29985e2279b29158b927879fcc65e",
+      "exposureCompensation": 0,
+      "exposureMode": "continuous",
+      "exposureTime": 312.5,
+      "facingMode": "user",
+      "frameRate": 30,
+      "groupId": "83e8ef8ffa552124a5ce54607454c266bf7dc8074ac7857809d11401d21c0970",
+      "height": 480,
+      "resizeMode": "none",
+      "saturation": 64,
+      "sharpness": 0,
+      "whiteBalanceMode": "continuous",
+      "width": 640
+    },
+    "capabilities": {
+      "aspectRatio": {
+        "max": 1280,
+        "min": 0.001388888888888889
+      },
+      "brightness": {
+        "max": 64,
+        "min": -64,
+        "step": 1
+      },
+      "colorTemperature": {
+        "max": 6500,
+        "min": 2800,
+        "step": 1
+      },
+      "contrast": {
+        "max": 64,
+        "min": 0,
+        "step": 1
+      },
+      "deviceId": "f0d2542bc43e9f3201f34aa9f768597012b29985e2279b29158b927879fcc65e",
+      "exposureCompensation": {
+        "max": 4,
+        "min": 0,
+        "step": 1
+      },
+      "exposureMode": [
+        "continuous",
+        "manual"
+      ],
+      "exposureTime": {
+        "max": 10000,
+        "min": 39.0625,
+        "step": 39.0625
+      },
+      "facingMode": [
+        "user"
+      ],
+      "frameRate": {
+        "max": 30,
+        "min": 0
+      },
+      "groupId": "83e8ef8ffa552124a5ce54607454c266bf7dc8074ac7857809d11401d21c0970",
+      "height": {
+        "max": 720,
+        "min": 1
+      },
+      "resizeMode": [
+        "none",
+        "crop-and-scale"
+      ],
+      "saturation": {
+        "max": 128,
+        "min": 0,
+        "step": 1
+      },
+      "sharpness": {
+        "max": 5,
+        "min": 0,
+        "step": 1
+      },
+      "whiteBalanceMode": [
+        "continuous",
+        "manual"
+      ],
+      "width": {
+        "max": 1280,
+        "min": 1
+      }
+    }
+  }
+]

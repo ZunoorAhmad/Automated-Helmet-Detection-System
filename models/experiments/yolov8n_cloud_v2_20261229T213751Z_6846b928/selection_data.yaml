@@ -1,0 +1,6 @@
+path: /kaggle/working/yolov8n_cloud_v2_20261229T213751Z_6846b928/selection_dataset
+train: images/train
+val: images/val
+names:
+  0: With Helmet
+  1: Without Helmet

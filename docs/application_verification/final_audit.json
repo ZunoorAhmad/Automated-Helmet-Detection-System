@@ -1,0 +1,8 @@
+{
+  "protected_files_checked": 1173,
+  "protected_files_changed": [],
+  "tracked_secret_pattern_findings": [],
+  "tracked_files_over_10_mib": [],
+  "staged_files": [],
+  "scope": "Current tracked files; heuristic secret patterns do not certify all Git history."
+}

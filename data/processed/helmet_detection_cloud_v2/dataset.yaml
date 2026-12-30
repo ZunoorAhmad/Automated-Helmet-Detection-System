@@ -1,0 +1,6 @@
+names:
+  0: With Helmet
+  1: Without Helmet
+test: images/test
+train: images/train
+val: images/val

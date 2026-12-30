@@ -1,0 +1,12 @@
+{
+  "ultralytics": "8.4.250",
+  "gpu_stack": {
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "torchaudio": "2.11.0+cu130"
+  },
+  "torch_cuda": "13.0",
+  "cuda_available": true,
+  "cuda_nms_smoke_test": "PASS",
+  "training_started": false
+}

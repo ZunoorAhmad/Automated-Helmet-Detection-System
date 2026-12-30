@@ -1,0 +1,6 @@
+{
+  "bare_head": "User-staged no-helmet sequence; final saved frame arm-occludes head",
+  "current_scene": "User-confirmed worn helmet, visually verified",
+  "helmet_in_hand": "Visually verified uncovered head and held helmet",
+  "empty_scene": "Requested empty but visually shows seated person; reclassify as additional bare-head sequence"
+}

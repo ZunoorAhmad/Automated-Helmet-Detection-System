@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "frozen_at_utc": "2026-12-27T17:40:55.317851+00:00",
+  "selection_split": "val",
+  "selected_architecture": "yolo11n",
+  "selected_checkpoint": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/best.pt",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "dataset_manifest": "data/processed/helmet_detection_cloud_v2/manifest.json",
+  "dataset_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "baseline_export_sha256": "d4604d7ec24baea958b329358982ce55d443291e8e94f102af129c06ba162843",
+  "validation_images": 76,
+  "validation_comparison": {
+    "yolo11n": {
+      "experiment": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01",
+      "best_epoch": 67,
+      "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+      "report": "docs/validation/yolo11n_cloud_v2_baseline/VALIDATION_ANALYSIS.md",
+      "report_sha256": "8ed6df9f48985174dd92e86b220012e99f7b4ddfcf4bb6cb077127fb35923c8b",
+      "metrics": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/validation-metrics.json",
+      "metrics_sha256": "666c6a186ceb6f9e8f31d772db0b0bc69b85986419714d9248c6637796695df2",
+      "overall": {
+        "precision": 0.7508976003775525,
+        "recall": 0.7145683416338312,
+        "mAP50": 0.7879247924997421,
+        "mAP50-95": 0.45777174668789555
+      },
+      "per_class": {
+        "With Helmet": {
+          "precision": 0.7663286042244157,
+          "recall": 0.720803349934329,
+          "mAP50": 0.8072273788269202,
+          "mAP50-95": 0.4903535776123375
+        },
+        "Without Helmet": {
+          "precision": 0.7354665965306891,
+          "recall": 0.7083333333333334,
+          "mAP50": 0.7686222061725642,
+          "mAP50-95": 0.4251899157634534
+        }
+      },
+      "inference_ms_per_image_t4_batch_4": 8.448842157891153,
+      "latency_source": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/validation-metrics.json",
+      "prediction_audit": "docs/validation/yolo11n_cloud_v2_baseline/validation_prediction_audit.json",
+      "prediction_audit_sha256": "fcdb2fbac95d236802a8a7056aac5aff642291e2772a7a336d97f7da1ed71929",
+      "crowded_scene_audit": {
+        "gt": 37,
+        "correct": 22,
+        "failure": 15
+      },
+      "small_object_audit": {
+        "gt": 18,
+        "correct": 7,
+        "failure": 11
+      }
+    },
+    "yolo11s": {
+      "experiment": "models/experiments/yolo11s_cloud_v2_controlled_20261227_r01",
+      "best_epoch": 39,
+      "checkpoint_sha256": "da1a5410cf832548c1dcad3db8dfb3e98c228a4eb4494403da0f5c99b959dcdc",
+      "report": "docs/validation/yolo11s_cloud_v2_controlled/VALIDATION_ANALYSIS.md",
+      "report_sha256": "58979dd14c640fd81de26a93801617f99d981d069ab231c4802fb7c93c80559b",
+      "metrics": "models/experiments/yolo11s_cloud_v2_controlled_20261227_r01/validation-metrics.json",
+      "metrics_sha256": "02df006f6b31db2feda3678e234f6828972a6ca2ae4f2756e684f9ed2b938716",
+      "overall": {
+        "precision": 0.7723434190134641,
+        "recall": 0.6904761904761905,
+        "mAP50": 0.7286060781579979,
+        "mAP50-95": 0.42974181369502523
+      },
+      "per_class": {
+        "With Helmet": {
+          "precision": 0.823500491855751,
+          "recall": 0.7142857142857143,
+          "mAP50": 0.7778535582300782,
+          "mAP50-95": 0.48565043792751633
+        },
+        "Without Helmet": {
+          "precision": 0.7211863461711774,
+          "recall": 0.6666666666666666,
+          "mAP50": 0.6793585980859177,
+          "mAP50-95": 0.3738331894625341
+        }
+      },
+      "inference_ms_per_image_t4_batch_4": 11.460895684209797,
+      "latency_source": "models/experiments/yolo11s_cloud_v2_controlled_20261227_r01/original-completion-summary.json",
+      "prediction_audit": "docs/validation/yolo11s_cloud_v2_controlled/validation_prediction_audit.json",
+      "prediction_audit_sha256": "e7fead4063263feb6a005b34171ac2147cdac0d71c00fb7fdf68c945376560aa",
+      "crowded_scene_audit": {
+        "gt": 37,
+        "correct": 28,
+        "failure": 9
+      },
+      "small_object_audit": {
+        "gt": 18,
+        "correct": 8,
+        "failure": 10
+      }
+    }
+  },
+  "selection_rationale": [
+    "YOLO11n had higher overall validation mAP50 and mAP50-95 and higher Without Helmet recall and AP50-95.",
+    "YOLO11n had lower measured Tesla T4 latency at the same resolution and batch.",
+    "YOLO11s had higher overall precision and matched more objects in crowded images and in the small-object subset at confidence 0.584. The crowded finding covers six validation images.",
+    "The separate Kaggle sessions and different early AMP update histories limit attribution to architecture alone."
+  ],
+  "evaluator_selection": "evaluator_selection.json",
+  "evaluator_selection_sha256": "e7eb4a45bc840289c10d5d189fd71778ca250477c35f838656f9e7324164da5e",
+  "evaluation_protocol": {
+    "image_size": 640,
+    "device": "0",
+    "batch": 4,
+    "ultralytics": "8.4.250",
+    "torch": "2.11.0+cu130",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "official_metrics": "Preserve the existing Ultralytics evaluator defaults.",
+    "diagnostics_confidence": 0.584,
+    "diagnostics_match_iou": 0.5,
+    "diagnostics_localization_min_iou": 0.2,
+    "test_images": 75,
+    "test_objects": 137
+  },
+  "split_isolation_evidence": [
+    {
+      "artifact": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/yolo11n_cloud_v2_baseline_20261221_r01_export.zip!yolo11n_cloud_v2_baseline_20261221_r01/dataset_train.yaml",
+      "allowed_splits": [
+        "train",
+        "val"
+      ]
+    },
+    {
+      "artifact": "models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/yolo11n_cloud_v2_baseline_20261221_r01_export.zip!yolo11n_cloud_v2_baseline_20261221_r01_val/dataset.yaml",
+      "allowed_splits": [
+        "train",
+        "val"
+      ]
+    },
+    {
+      "artifact": "models/experiments/yolo11s_cloud_v2_controlled_20261227_r01/validation-dataset.yaml",
+      "allowed_splits": [
+        "train",
+        "val"
+      ]
+    }
+  ]
+}

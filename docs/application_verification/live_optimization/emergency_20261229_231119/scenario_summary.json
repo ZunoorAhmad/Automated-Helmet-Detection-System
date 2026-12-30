@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "bare_head",
+    "frames": 30,
+    "fps": 5.47,
+    "median_http_ms": 64.1,
+    "raw_wh": 30,
+    "raw_nh": 0,
+    "stable_wh": 26,
+    "stable_nh": 0,
+    "uncertain": 4,
+    "first_stable_ms": 385.4,
+    "max_requests": 1,
+    "camera_released": true
+  },
+  {
+    "scene": "current_scene",
+    "frames": 30,
+    "fps": 5.42,
+    "median_http_ms": 65.75,
+    "raw_wh": 19,
+    "raw_nh": 16,
+    "stable_wh": 9,
+    "stable_nh": 0,
+    "uncertain": 26,
+    "first_stable_ms": 411.2,
+    "max_requests": 1,
+    "camera_released": true
+  },
+  {
+    "scene": "helmet_in_hand",
+    "frames": 30,
+    "fps": 5.44,
+    "median_http_ms": 68.4,
+    "raw_wh": 29,
+    "raw_nh": 30,
+    "stable_wh": 0,
+    "stable_nh": 0,
+    "uncertain": 59,
+    "first_stable_ms": null,
+    "max_requests": 1,
+    "camera_released": true
+  },
+  {
+    "scene": "empty_scene",
+    "frames": 30,
+    "fps": 5.43,
+    "median_http_ms": 63.0,
+    "raw_wh": 3,
+    "raw_nh": 30,
+    "stable_wh": 0,
+    "stable_nh": 14,
+    "uncertain": 19,
+    "first_stable_ms": 388.6,
+    "max_requests": 1,
+    "camera_released": true
+  },
+  {
+    "scene": "entry_exit",
+    "frames": 120,
+    "fps": 5.45,
+    "median_http_ms": 63.35,
+    "raw_wh": 56,
+    "raw_nh": 36,
+    "stable_wh": 3,
+    "stable_nh": 0,
+    "uncertain": 89,
+    "first_stable_ms": 906.7,
+    "max_requests": 1,
+    "camera_released": true
+  }
+]

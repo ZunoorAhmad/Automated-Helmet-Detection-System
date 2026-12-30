@@ -1,0 +1,25 @@
+{
+  "status": "candidate_for_review_not_deployed",
+  "architecture": "yolov8s",
+  "checkpoint": "models\\experiments\\yolov8s_cloud_v2_20261229T213751Z_6846b928\\training\\weights\\best.pt",
+  "checkpoint_sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd",
+  "criterion": "Primary mAP50-95 frozen in PROTOCOL.json before held-out inference",
+  "ranking_all_models": [
+    "yolov8s",
+    "yolo11n",
+    "yolov8n"
+  ],
+  "ranking_yolov8_only": [
+    "yolov8s",
+    "yolov8n"
+  ],
+  "protocol_sha256": "762f9e4f4b39f3868c2b785e4f46ecf91f2bfa4fbd46861f39fa5df8f51acd7c",
+  "comparison": "comparison.json",
+  "production_changed": false,
+  "existing_selection_record_changed": false,
+  "remaining_checks": [
+    "Independent indoor webcam validation of bare head, worn helmet and held helmet",
+    "Application CPU latency and metadata compatibility before separately authorized integration"
+  ],
+  "statistical_limit": "Choosing among these models using this comparison makes this a model-selection dataset; future unbiased accuracy claims require independent data."
+}

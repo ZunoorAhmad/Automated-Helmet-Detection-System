@@ -1,0 +1,62 @@
+{
+  "frozen_before_inference_utc": "2026-12-29T22:02:57.915996+00:00",
+  "authorized_models": {
+    "yolov8n": {
+      "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\docs\\validation\\yolov8\\held_out_comparison_20261230_030252\\recovered\\yolov8n\\training\\weights\\best.pt",
+      "sha256": "d3f4b718daaa9623b48ca71abc47b355e2bc06bc2ab9a376391fd0cb652e66d6"
+    },
+    "yolov8s": {
+      "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\docs\\validation\\yolov8\\held_out_comparison_20261230_030252\\recovered\\yolov8s\\training\\weights\\best.pt",
+      "sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd"
+    },
+    "yolo11n": {
+      "checkpoint": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\models\\experiments\\yolo11n_cloud_v2_baseline_20261221_r01\\best.pt",
+      "sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242"
+    }
+  },
+  "evaluation_split": "test",
+  "expected_images": 75,
+  "expected_objects": 137,
+  "classes": {
+    "0": "With Helmet",
+    "1": "Without Helmet"
+  },
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "archive_sha256": "d0947e7645e79fbbcc1cc9dbd1d52784b6cb84fd9add96c88a5c3031d997dfdb",
+  "validation_options": {
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "batch": 1,
+    "device": "cpu",
+    "half": false,
+    "augment": false
+  },
+  "fixed_operating_point": {
+    "confidence": 0.25,
+    "matching_iou": 0.5,
+    "class_independent_matching": true
+  },
+  "ranking_primary": "mAP50-95; report class safety tradeoffs and speed separately",
+  "benchmark": {
+    "warmup": 5,
+    "samples": 30,
+    "image_selection": "first30 test filenames sorted",
+    "order": "rotating three-model interleave",
+    "confidence": 0.25,
+    "nms_iou": 0.7
+  },
+  "environment": {
+    "python": "3.10.11",
+    "torch": "2.7.1+cpu",
+    "cuda_build": null,
+    "ultralytics": "8.4.250",
+    "cuda_available": false,
+    "gpus": []
+  },
+  "training": false,
+  "threshold_tuning": false,
+  "source_sha256": "c98621ba9874caaaa59b0fb3ccd361e9ef92b326b50fc5efdb06a46a73888ad4",
+  "statistical_limit": "Authorized three-model test comparison may guide selection. It is not an independent final estimate after such selection; historical YOLO11 test use already occurred."
+}

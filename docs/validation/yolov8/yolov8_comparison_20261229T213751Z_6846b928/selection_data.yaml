@@ -1,0 +1,6 @@
+path: /kaggle/working/yolov8_comparison_20261229T213751Z_6846b928/selection_dataset
+train: images/val
+val: images/val
+names:
+  0: With Helmet
+  1: Without Helmet

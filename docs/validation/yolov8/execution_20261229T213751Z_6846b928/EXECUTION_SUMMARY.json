@@ -1,0 +1,73 @@
+{
+  "notebook": "https://www.kaggle.com/code/zunoorahmad19/helmet-yolov8n-and-yolov8s-cloud-v2-training",
+  "kaggle_status": "COMPLETE",
+  "installation": {
+    "ultralytics": "8.4.250",
+    "gpu_stack": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "torchaudio": "2.11.0+cu130"
+    },
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "cuda_nms_smoke_test": "PASS",
+    "training_started": false
+  },
+  "errors": [],
+  "warnings": [
+    "/usr/local/lib/python3.13/dist-packages/ray/train/_internal/session.py:683: UserWarning: `get_trial_id` is meant to only be called inside a function that is executed by a Tuner or Trainer. Returning `None`.",
+    "  warnings.warn(",
+    "WARNING \u26a0\ufe0f \u001b[31m\u001b[1mrequirements:\u001b[0m Ultralytics requirement ['faster-coco-eval>=1.6.7'] not found, AutoUpdate disabled by YOLO_AUTOINSTALL=False",
+    "WARNING \u26a0\ufe0f faster-coco-eval unable to run: No module named 'faster_coco_eval'"
+  ],
+  "completed_models": {
+    "yolov8n": {
+      "epochs": 35,
+      "best_epoch": 25,
+      "started": "2026-12-29T21:39:06.692845+00:00",
+      "finished": "2026-12-29T21:42:33.654859+00:00",
+      "best_sha256": "d3f4b718daaa9623b48ca71abc47b355e2bc06bc2ab9a376391fd0cb652e66d6",
+      "last_sha256": "6411a19ceb8e70cbce0df7c87dc87b0037759c7ad782ceca1f5b9a87e0299295",
+      "final_epoch_losses": {
+        "train/box_loss": "0.97735",
+        "train/cls_loss": "0.58897",
+        "train/dfl_loss": "1.02751",
+        "val/box_loss": "1.48212",
+        "val/cls_loss": "1.13841",
+        "val/dfl_loss": "1.28223"
+      }
+    },
+    "yolov8s": {
+      "epochs": 40,
+      "best_epoch": 30,
+      "started": "2026-12-29T21:42:48.439776+00:00",
+      "finished": "2026-12-29T21:48:26.936725+00:00",
+      "best_sha256": "735946354b3b1d5baca79d80a2ddf91e71e6470e4a64f0fbf555e1fd07fdc1cd",
+      "last_sha256": "1eeada0efc43904a3fcefc033eec0630b74912dc1082be55e1c34a6524ea45a6",
+      "final_epoch_losses": {
+        "train/box_loss": "0.79176",
+        "train/cls_loss": "0.4419",
+        "train/dfl_loss": "0.95036",
+        "val/box_loss": "1.44806",
+        "val/cls_loss": "1.04353",
+        "val/dfl_loss": "1.29825"
+      }
+    }
+  },
+  "bundle": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\submission\\YOLOv8_COMPLETE_20261229T213751Z_6846b928.zip",
+  "bundle_sha256": "d0947e7645e79fbbcc1cc9dbd1d52784b6cb84fd9add96c88a5c3031d997dfdb",
+  "bundle_bytes": 62564693,
+  "test_evaluation": false,
+  "installation_report_phase": "Pre-training snapshot; training_started=false in installation_compatibility.json is not the final training status.",
+  "verification": {
+    "outer_zip_sha256": "PASS",
+    "nested_zip_sha256": "PASS",
+    "all_exported_payload_hashes": "PASS",
+    "production_checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+    "frozen_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+    "configuration_checks": {
+      "yolov8n": "unchanged; source hash and requested training parameters match",
+      "yolov8s": "unchanged; source hash and requested training parameters match"
+    }
+  }
+}

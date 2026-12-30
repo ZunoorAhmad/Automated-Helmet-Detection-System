@@ -1,0 +1,61 @@
+{
+  "training_started": false,
+  "production_integration": false,
+  "production_checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "frozen_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "protected_files_checked": 6462,
+  "changed_protected_files": [],
+  "existing_source_or_environment_files_modified": [],
+  "python_tests": "105 passed; 2 existing dependency deprecation warnings; 9.13 seconds",
+  "new_yolov8_tests": 18,
+  "browser_tests": "10 passed; 11.6 seconds",
+  "initializations_loaded": [
+    "yolov8n",
+    "yolov8s"
+  ],
+  "dataset_files_verified": 1048,
+  "local_environment": {
+    "python": "3.10.11",
+    "torch": "2.7.1+cpu",
+    "cuda_build": null,
+    "ultralytics": "8.4.250",
+    "cuda_available": false,
+    "gpus": []
+  },
+  "cloud_gpu_or_mounts_verified": false,
+  "notebook_status": "all code cells compile; default switches False; nested mount discovery and training/GPU gates tested with fixtures; not executed in Kaggle",
+  "tools_upload_zip": "D:\\Projects\\Zunoor-FYP-Helmet-Detection-System\\submission\\YOLOv8_Cloud_Tools_v1.zip",
+  "tools_upload_zip_bytes": 26833432,
+  "tools_upload_zip_sha256": "1ca20da46225e00946c0444e7761e73eb445020ab5fae2613eb57ee67c70b0c8",
+  "zip_crc_and_payload_hashes": "PASS",
+  "files_created": [
+    "yolov8_training/common.py",
+    "yolov8_training/compare.py",
+    "yolov8_training/Kaggle_YOLOv8.ipynb",
+    "yolov8_training/README.md",
+    "yolov8_training/requirements.txt",
+    "yolov8_training/train.py",
+    "yolov8_training/__init__.py",
+    "yolov8_training/configs/yolov8n.yaml",
+    "yolov8_training/configs/yolov8s.yaml",
+    "yolov8_training/pretrained/provenance.json",
+    "yolov8_training/pretrained/yolov8n.pt",
+    "yolov8_training/pretrained/yolov8s.pt",
+    "docs/validation/yolov8/DATASET_VERIFICATION.json",
+    "docs/validation/yolov8/DATASET_VERIFICATION.md",
+    "docs/validation/yolov8/PREFLIGHT_YOLOV8N.json",
+    "docs/validation/yolov8/PREFLIGHT_YOLOV8S.json",
+    "docs/validation/yolov8/UNIVERSITY_COMPLIANCE.md",
+    "docs/validation/yolov8/YOLOV8_TRAINING_PLAN.md",
+    "tests/test_yolov8_training.py",
+    "docs/validation/yolov8/VERIFICATION.json",
+    "submission/YOLOv8_Cloud_Tools_v1.zip",
+    "submission/YOLOv8_Cloud_Tools_v1.zip.sha256"
+  ],
+  "blockers": [
+    "No local CUDA GPU; cloud allocation/dependencies/mounts not verified",
+    "No actual YOLOv8 helmet training or comparison results",
+    "Head-only annotation semantic review remains incomplete",
+    "Production still uses frozen YOLO11; university architecture compliance not yet complete"
+  ]
+}

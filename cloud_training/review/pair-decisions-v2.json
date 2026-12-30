@@ -1,0 +1,50 @@
+[
+  {
+    "pair": 1,
+    "keep": null,
+    "exclude": ["train/BikesHelmets11.png", "train/BikesHelmets97.png"],
+    "reason": "97 omits several visible helmeted heads. 11 covers more riders but still leaves visible helmeted heads unboxed, including immediately behind the central rider. Neither gives a defensible reference for this crowded scene."
+  },
+  {
+    "pair": 2,
+    "keep": "train/BikesHelmets18.png",
+    "exclude": ["train/BikesHelmets233.png"],
+    "reason": "18 boxes the pink-helmeted driver and silver-helmeted passenger of the scooter. 233 omits the clearly visible passenger."
+  },
+  {
+    "pair": 3,
+    "keep": null,
+    "exclude": ["train/BikesHelmets369.png", "train/BikesHelmets471.png"],
+    "reason": "Both box the same unhelmeted driver and omit the visibly unhelmeted passenger directly behind him. Both references are incomplete."
+  },
+  {
+    "pair": 4,
+    "keep": "train/BikesHelmets415.png",
+    "exclude": ["train/BikesHelmets530.png"],
+    "reason": "415 has one With Helmet box per visible cyclist. 530 adds box 1 over sky/foliage above the cyclists, separate from the three helmet boxes."
+  },
+  {
+    "pair": 5,
+    "keep": "val/BikesHelmets8.png",
+    "exclude": ["train/BikesHelmets558.png"],
+    "reason": "8 boxes both the helmeted driver and the visible unhelmeted passenger immediately behind the driver. 558 labels the driver only. Distant background people are not verified as riders."
+  },
+  {
+    "pair": 6,
+    "keep": "val/BikesHelmets648.png",
+    "exclude": ["train/BikesHelmets693.png"],
+    "reason": "648 boxes both helmeted children on scooters. 693 omits the child on the left with the silver helmet."
+  },
+  {
+    "pair": 7,
+    "keep": "val/BikesHelmets100.png",
+    "exclude": ["val/BikesHelmets209.png"],
+    "reason": "Both box the same two helmeted riders with minor box differences. 100 is the higher-resolution representative and both of its boxes align with the heads."
+  },
+  {
+    "pair": 8,
+    "keep": null,
+    "exclude": ["val/BikesHelmets344.png", "test/BikesHelmets514.png"],
+    "reason": "Both box the same three approaching cyclists. Other cyclists are visible, including riders heading away, but the intended coverage of unboxed and partially visible riders is uncertain. Neither annotation establishes a reliable complete reference for this crowded scene."
+  }
+]

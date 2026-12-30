@@ -1,0 +1,13 @@
+{
+  "protected_count": 1187,
+  "protected_changes": [],
+  "unchanged_image_inference_files": {
+    "backend/main.py": true,
+    "backend/detection.py": true,
+    "src/helmet_detection.py": true,
+    "frontend/src/ImagePage.jsx": true,
+    "frontend/src/api.js": true,
+    "frontend/src/ui.jsx": true
+  },
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242"
+}

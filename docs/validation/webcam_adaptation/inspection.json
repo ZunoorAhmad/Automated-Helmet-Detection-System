@@ -1,0 +1,44 @@
+{
+  "python": "3.10.11",
+  "torch": "2.7.1+cpu",
+  "cuda_available": false,
+  "cuda_devices": 0,
+  "ultralytics": "8.4.250",
+  "opencv": "5.1.0.95",
+  "verified_splits": {
+    "train": {
+      "images": 373,
+      "objects": {
+        "0": 479,
+        "1": 236
+      }
+    },
+    "val": {
+      "images": 76,
+      "objects": {
+        "1": 48,
+        "0": 91
+      }
+    }
+  },
+  "manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "camera_check": {
+    "physical_camera_available": true,
+    "width": 640,
+    "height": 480,
+    "saved_images": 0
+  },
+  "training_started": false,
+  "gpu_hardware": [
+    "AMD Radeon (TM) Graphics"
+  ],
+  "checkpoint_architecture": {
+    "scale": "n",
+    "nc": 2,
+    "task": "detect",
+    "names": {
+      "0": "With Helmet",
+      "1": "Without Helmet"
+    }
+  }
+}

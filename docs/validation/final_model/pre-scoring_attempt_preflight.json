@@ -1,0 +1,34 @@
+{
+  "selection_sha256": "65caaad77ffd0e1b48a937711aa8f491fa24c589307cb96e6137c294d1ed4769",
+  "evaluator_selection_sha256": "e7eb4a45bc840289c10d5d189fd71778ca250477c35f838656f9e7324164da5e",
+  "selection_freeze_receipt_sha256": "3949a9b14fc0774ed6e2067f0bed197af367f7d3b5371222fd1dc3a39877789c",
+  "selection_reverified_before_first_split_file_check_utc": "2026-12-27T17:54:28.315485+00:00",
+  "verified_before_inference_utc": "2026-12-27T17:55:45.316048+00:00",
+  "checkpoint_sha256": "3ceac7e394aff070acbdfecd2108851dd5f7aca1747acd6ecd52f75d34d3e242",
+  "dataset_manifest_sha256": "b1b46f6fb49e5840aada571779d61be94c4ffa03c5379a7115a4cfa9f719cc99",
+  "baseline_export_sha256": "d4604d7ec24baea958b329358982ce55d443291e8e94f102af129c06ba162843",
+  "experiment_sha256": "ddefd96c479366671554e42680bd33fde16cdceebb85adb8d3254ea8b6a25c8b",
+  "validation_metrics_sha256": "666c6a186ceb6f9e8f31d772db0b0bc69b85986419714d9248c6637796695df2",
+  "tools_sha256": {
+    "train.py": "45a276a5b261b4829ef18385454eb7d5fddc1f4a1b5c7e3d42c79a44ccf69292",
+    "evaluate.py": "6c4e2dc2bc4674ecf2bd3352128a6ef6f098db8d1d1a926a53b07254c1ce541d"
+  },
+  "dataset_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2",
+  "tools_mount": "/kaggle/input/datasets/zunoorahmad19/helmet-cloud-tools-v2/helmet-cloud-tools-v2-remediated",
+  "baseline_export_mount": "/kaggle/input/notebooks/zunoorahmad19/helmet-yolo11n-cloud-v2-baseline-20261221/yolo11n_cloud_v2_baseline_20261221_r01_export.zip",
+  "verified_split_image_counts": {
+    "train": 373,
+    "val": 76,
+    "test": 75
+  },
+  "known_duplicate_groups_cross_splits": false,
+  "test_objects_by_class": {
+    "0": 93,
+    "1": 44
+  },
+  "classes": {
+    "0": "With Helmet",
+    "1": "Without Helmet"
+  },
+  "test_loader_expected_path": "/kaggle/input/datasets/zunoorahmad19/helmet-detection-cloud-v2/images/test"
+}

@@ -1,0 +1,1983 @@
+[
+  {
+    "time": "2026-12-29T18:20:13.316Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7837923169136047,
+        "box": [
+          248.2412109375,
+          163.1878662109375,
+          417.076904296875,
+          355.92010498046875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          248.2412109375,
+          163.1878662109375,
+          417.076904296875,
+          355.92010498046875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7837923169136047,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7837923169136047,
+          "box": [
+            248.2412109375,
+            163.1878662109375,
+            417.076904296875,
+            355.92010498046875
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 69.8
+  },
+  {
+    "time": "2026-12-29T18:20:13.579Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.740503191947937,
+        "box": [
+          244.232177734375,
+          157.9921112060547,
+          417.9586181640625,
+          377.19879150390625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          244.232177734375,
+          157.9921112060547,
+          417.9586181640625,
+          377.19879150390625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7837923169136047,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.740503191947937,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.740503191947937,
+          "box": [
+            244.232177734375,
+            157.9921112060547,
+            417.9586181640625,
+            377.19879150390625
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 65.1
+  },
+  {
+    "time": "2026-12-29T18:20:13.693Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7679480910301208,
+        "box": [
+          243.54641723632812,
+          157.78770446777344,
+          417.3876647949219,
+          368.116943359375
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          243.54641723632812,
+          157.78770446777344,
+          417.3876647949219,
+          368.116943359375
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7837923169136047,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.740503191947937,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7679480910301208,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7679480910301208,
+          "box": [
+            243.54641723632812,
+            157.78770446777344,
+            417.3876647949219,
+            368.116943359375
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 388.5999999977648
+      }
+    ],
+    "processing_ms": 68.2
+  },
+  {
+    "time": "2026-12-29T18:20:13.859Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.781503438949585,
+        "box": [
+          243.17391967773438,
+          156.315673828125,
+          416.6482238769531,
+          366.7740478515625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          243.17391967773438,
+          156.315673828125,
+          416.6482238769531,
+          366.7740478515625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7837923169136047,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.740503191947937,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7679480910301208,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.781503438949585,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.781503438949585,
+          "box": [
+            243.17391967773438,
+            156.315673828125,
+            416.6482238769531,
+            366.7740478515625
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 559.0999999977648
+      }
+    ],
+    "processing_ms": 57.3
+  },
+  {
+    "time": "2026-12-29T18:20:14.043Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7840949296951294,
+        "box": [
+          244.3752899169922,
+          155.92250061035156,
+          417.83233642578125,
+          369.311767578125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          244.3752899169922,
+          155.92250061035156,
+          417.83233642578125,
+          369.311767578125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7837923169136047,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.740503191947937,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7679480910301208,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.781503438949585,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7840949296951294,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7840949296951294,
+          "box": [
+            244.3752899169922,
+            155.92250061035156,
+            417.83233642578125,
+            369.311767578125
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 741.3999999985099
+      }
+    ],
+    "processing_ms": 56.4
+  },
+  {
+    "time": "2026-12-29T18:20:14.226Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.792786180973053,
+        "box": [
+          245.0990447998047,
+          158.49008178710938,
+          417.94000244140625,
+          367.9668884277344
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          245.0990447998047,
+          158.49008178710938,
+          417.94000244140625,
+          367.9668884277344
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.740503191947937,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7679480910301208,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.781503438949585,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7840949296951294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.792786180973053,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.792786180973053,
+          "box": [
+            245.0990447998047,
+            158.49008178710938,
+            417.94000244140625,
+            367.9668884277344
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 925.0999999977648
+      }
+    ],
+    "processing_ms": 56.9
+  },
+  {
+    "time": "2026-12-29T18:20:14.411Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.796271562576294,
+        "box": [
+          243.8582763671875,
+          157.43531799316406,
+          418.90875244140625,
+          365.65087890625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          243.8582763671875,
+          157.43531799316406,
+          418.90875244140625,
+          365.65087890625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7679480910301208,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.781503438949585,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7840949296951294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.792786180973053,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.796271562576294,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.796271562576294,
+          "box": [
+            243.8582763671875,
+            157.43531799316406,
+            418.90875244140625,
+            365.65087890625
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1108.3999999985099
+      }
+    ],
+    "processing_ms": 57.9
+  },
+  {
+    "time": "2026-12-29T18:20:14.592Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7806344032287598,
+        "box": [
+          242.75820922851562,
+          156.4099884033203,
+          418.5650939941406,
+          366.43316650390625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          242.75820922851562,
+          156.4099884033203,
+          418.5650939941406,
+          366.43316650390625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.781503438949585,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7840949296951294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.792786180973053,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.796271562576294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7806344032287598,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7806344032287598,
+          "box": [
+            242.75820922851562,
+            156.4099884033203,
+            418.5650939941406,
+            366.43316650390625
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1290.699999999255
+      }
+    ],
+    "processing_ms": 55.7
+  },
+  {
+    "time": "2026-12-29T18:20:14.776Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7717472910881042,
+        "box": [
+          242.35015869140625,
+          157.4025421142578,
+          418.4268798828125,
+          375.60174560546875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          242.35015869140625,
+          157.4025421142578,
+          418.4268798828125,
+          375.60174560546875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7840949296951294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.792786180973053,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.796271562576294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7806344032287598,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7717472910881042,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7717472910881042,
+          "box": [
+            242.35015869140625,
+            157.4025421142578,
+            418.4268798828125,
+            375.60174560546875
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1472.8999999985099
+      }
+    ],
+    "processing_ms": 55.5
+  },
+  {
+    "time": "2026-12-29T18:20:14.959Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8107513785362244,
+        "box": [
+          245.2311248779297,
+          157.93321228027344,
+          417.30255126953125,
+          362.0069580078125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          245.2311248779297,
+          157.93321228027344,
+          417.30255126953125,
+          362.0069580078125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.792786180973053,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.796271562576294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7806344032287598,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7717472910881042,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8107513785362244,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8107513785362244,
+          "box": [
+            245.2311248779297,
+            157.93321228027344,
+            417.30255126953125,
+            362.0069580078125
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1657.2999999970198
+      }
+    ],
+    "processing_ms": 54.8
+  },
+  {
+    "time": "2026-12-29T18:20:15.213Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8151784539222717,
+        "box": [
+          246.5706329345703,
+          159.673583984375,
+          415.87042236328125,
+          363.64605712890625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          246.5706329345703,
+          159.673583984375,
+          415.87042236328125,
+          363.64605712890625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.796271562576294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7806344032287598,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7717472910881042,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8107513785362244,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8151784539222717,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8151784539222717,
+          "box": [
+            246.5706329345703,
+            159.673583984375,
+            415.87042236328125,
+            363.64605712890625
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1902
+      }
+    ],
+    "processing_ms": 117.5
+  },
+  {
+    "time": "2026-12-29T18:20:15.314Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8193732500076294,
+        "box": [
+          245.56967163085938,
+          158.93597412109375,
+          416.0660705566406,
+          367.4886474609375
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          245.56967163085938,
+          158.93597412109375,
+          416.0660705566406,
+          367.4886474609375
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7806344032287598,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7717472910881042,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8107513785362244,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8151784539222717,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8193732500076294,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8193732500076294,
+          "box": [
+            245.56967163085938,
+            158.93597412109375,
+            416.0660705566406,
+            367.4886474609375
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 2018.5999999977648
+      }
+    ],
+    "processing_ms": 51
+  },
+  {
+    "time": "2026-12-29T18:20:15.497Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7957500219345093,
+        "box": [
+          243.75982666015625,
+          159.079345703125,
+          416.73016357421875,
+          368.88836669921875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "box": [
+          243.75982666015625,
+          159.079345703125,
+          416.73016357421875,
+          368.88836669921875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7717472910881042,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8107513785362244,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8151784539222717,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8193732500076294,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7957500219345093,
+            "conflict": false
+          }
+        ],
+        "first": 1592.6000000014901,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7957500219345093,
+          "box": [
+            243.75982666015625,
+            159.079345703125,
+            416.73016357421875,
+            368.88836669921875
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 2202.5
+      }
+    ],
+    "processing_ms": 54.5
+  },
+  {
+    "time": "2026-12-29T18:20:15.679Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7602251172065735,
+        "box": [
+          242.5718994140625,
+          158.60589599609375,
+          418.15716552734375,
+          370.18389892578125
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.28546851873397827,
+        "box": [
+          239.17901611328125,
+          160.09710693359375,
+          418.9429931640625,
+          400.092041015625
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 2,
+        "box": [
+          242.5718994140625,
+          158.60589599609375,
+          418.15716552734375,
+          370.18389892578125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7602251172065735,
+            "conflict": true
+          }
+        ],
+        "first": 3976.60000000149,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7602251172065735,
+          "box": [
+            242.5718994140625,
+            158.60589599609375,
+            418.15716552734375,
+            370.18389892578125
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      },
+      {
+        "id": 3,
+        "box": [
+          239.17901611328125,
+          160.09710693359375,
+          418.9429931640625,
+          400.092041015625
+        ],
+        "history": [
+          {
+            "cls": 0,
+            "confidence": 0.28546851873397827,
+            "conflict": true
+          }
+        ],
+        "first": 3976.60000000149,
+        "raw": {
+          "class_id": 0,
+          "class_name": "With Helmet",
+          "confidence": 0.28546851873397827,
+          "box": [
+            239.17901611328125,
+            160.09710693359375,
+            418.9429931640625,
+            400.092041015625
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 52.3
+  },
+  {
+    "time": "2026-12-29T18:20:15.858Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7975994348526001,
+        "box": [
+          243.16363525390625,
+          158.10464477539062,
+          417.98834228515625,
+          372.2822570800781
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 4,
+        "box": [
+          243.16363525390625,
+          158.10464477539062,
+          417.98834228515625,
+          372.2822570800781
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7975994348526001,
+            "conflict": true
+          }
+        ],
+        "first": 4155.39999999851,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7975994348526001,
+          "box": [
+            243.16363525390625,
+            158.10464477539062,
+            417.98834228515625,
+            372.2822570800781
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 48
+  },
+  {
+    "time": "2026-12-29T18:20:16.050Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7996702194213867,
+        "box": [
+          243.9127197265625,
+          157.951904296875,
+          418.25640869140625,
+          368.88067626953125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 4,
+        "box": [
+          243.9127197265625,
+          157.951904296875,
+          418.25640869140625,
+          368.88067626953125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7975994348526001,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7996702194213867,
+            "conflict": false
+          }
+        ],
+        "first": 4155.39999999851,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7996702194213867,
+          "box": [
+            243.9127197265625,
+            157.951904296875,
+            418.25640869140625,
+            368.88067626953125
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 53.9
+  },
+  {
+    "time": "2026-12-29T18:20:16.288Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7340297698974609,
+        "box": [
+          243.2907257080078,
+          157.73452758789062,
+          418.59771728515625,
+          376.3087463378906
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.36210283637046814,
+        "box": [
+          239.72412109375,
+          159.22792053222656,
+          418.445556640625,
+          400.8929443359375
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 5,
+        "box": [
+          243.2907257080078,
+          157.73452758789062,
+          418.59771728515625,
+          376.3087463378906
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7340297698974609,
+            "conflict": true
+          }
+        ],
+        "first": 4582.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7340297698974609,
+          "box": [
+            243.2907257080078,
+            157.73452758789062,
+            418.59771728515625,
+            376.3087463378906
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      },
+      {
+        "id": 6,
+        "box": [
+          239.72412109375,
+          159.22792053222656,
+          418.445556640625,
+          400.8929443359375
+        ],
+        "history": [
+          {
+            "cls": 0,
+            "confidence": 0.36210283637046814,
+            "conflict": true
+          }
+        ],
+        "first": 4582.800000000745,
+        "raw": {
+          "class_id": 0,
+          "class_name": "With Helmet",
+          "confidence": 0.36210283637046814,
+          "box": [
+            239.72412109375,
+            159.22792053222656,
+            418.445556640625,
+            400.8929443359375
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 108.8
+  },
+  {
+    "time": "2026-12-29T18:20:16.417Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7880918979644775,
+        "box": [
+          243.9240264892578,
+          157.6409149169922,
+          417.50006103515625,
+          368.22723388671875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 7,
+        "box": [
+          243.9240264892578,
+          157.6409149169922,
+          417.50006103515625,
+          368.22723388671875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7880918979644775,
+            "conflict": true
+          }
+        ],
+        "first": 4711.699999999255,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7880918979644775,
+          "box": [
+            243.9240264892578,
+            157.6409149169922,
+            417.50006103515625,
+            368.22723388671875
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 53.5
+  },
+  {
+    "time": "2026-12-29T18:20:16.603Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7906541228294373,
+        "box": [
+          244.61781311035156,
+          158.89584350585938,
+          417.3709716796875,
+          370.9485778808594
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 7,
+        "box": [
+          244.61781311035156,
+          158.89584350585938,
+          417.3709716796875,
+          370.9485778808594
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7880918979644775,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7906541228294373,
+            "conflict": false
+          }
+        ],
+        "first": 4711.699999999255,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7906541228294373,
+          "box": [
+            244.61781311035156,
+            158.89584350585938,
+            417.3709716796875,
+            370.9485778808594
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 58.2
+  },
+  {
+    "time": "2026-12-29T18:20:16.781Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7804370522499084,
+        "box": [
+          243.0299072265625,
+          156.33714294433594,
+          419.57952880859375,
+          377.327392578125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 7,
+        "box": [
+          243.0299072265625,
+          156.33714294433594,
+          419.57952880859375,
+          377.327392578125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7880918979644775,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7906541228294373,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7804370522499084,
+            "conflict": false
+          }
+        ],
+        "first": 4711.699999999255,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7804370522499084,
+          "box": [
+            243.0299072265625,
+            156.33714294433594,
+            419.57952880859375,
+            377.327392578125
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 52.7
+  },
+  {
+    "time": "2026-12-29T18:20:16.967Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7443040013313293,
+        "box": [
+          245.62197875976562,
+          157.6995849609375,
+          419.0649719238281,
+          368.06671142578125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 7,
+        "box": [
+          245.62197875976562,
+          157.6995849609375,
+          419.0649719238281,
+          368.06671142578125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7880918979644775,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7906541228294373,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7804370522499084,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7443040013313293,
+            "conflict": false
+          }
+        ],
+        "first": 4711.699999999255,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7443040013313293,
+          "box": [
+            245.62197875976562,
+            157.6995849609375,
+            419.0649719238281,
+            368.06671142578125
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 53.2
+  },
+  {
+    "time": "2026-12-29T18:20:17.170Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.6814846992492676,
+        "box": [
+          243.8527374267578,
+          157.06097412109375,
+          421.17193603515625,
+          373.9107666015625
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "With Helmet",
+        "confidence": 0.398326575756073,
+        "box": [
+          236.13182067871094,
+          156.52462768554688,
+          421.2498779296875,
+          392.8427429199219
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 8,
+        "box": [
+          243.8527374267578,
+          157.06097412109375,
+          421.17193603515625,
+          373.9107666015625
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.6814846992492676,
+            "conflict": true
+          }
+        ],
+        "first": 5464.89999999851,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.6814846992492676,
+          "box": [
+            243.8527374267578,
+            157.06097412109375,
+            421.17193603515625,
+            373.9107666015625
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      },
+      {
+        "id": 9,
+        "box": [
+          236.13182067871094,
+          156.52462768554688,
+          421.2498779296875,
+          392.8427429199219
+        ],
+        "history": [
+          {
+            "cls": 0,
+            "confidence": 0.398326575756073,
+            "conflict": true
+          }
+        ],
+        "first": 5464.89999999851,
+        "raw": {
+          "class_id": 0,
+          "class_name": "With Helmet",
+          "confidence": 0.398326575756073,
+          "box": [
+            236.13182067871094,
+            156.52462768554688,
+            421.2498779296875,
+            392.8427429199219
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 56.5
+  },
+  {
+    "time": "2026-12-29T18:20:17.334Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7887694239616394,
+        "box": [
+          244.64451599121094,
+          157.45965576171875,
+          417.1951904296875,
+          362.8485107421875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          244.64451599121094,
+          157.45965576171875,
+          417.1951904296875,
+          362.8485107421875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7887694239616394,
+            "conflict": true
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7887694239616394,
+          "box": [
+            244.64451599121094,
+            157.45965576171875,
+            417.1951904296875,
+            362.8485107421875
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 54.3
+  },
+  {
+    "time": "2026-12-29T18:20:17.515Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8095844388008118,
+        "box": [
+          245.77548217773438,
+          158.87771606445312,
+          417.5945739746094,
+          370.1960144042969
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          245.77548217773438,
+          158.87771606445312,
+          417.5945739746094,
+          370.1960144042969
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7887694239616394,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8095844388008118,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8095844388008118,
+          "box": [
+            245.77548217773438,
+            158.87771606445312,
+            417.5945739746094,
+            370.1960144042969
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 53.5
+  },
+  {
+    "time": "2026-12-29T18:20:17.713Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7964628338813782,
+        "box": [
+          244.58175659179688,
+          157.37542724609375,
+          419.8271789550781,
+          374.08380126953125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          244.58175659179688,
+          157.37542724609375,
+          419.8271789550781,
+          374.08380126953125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7887694239616394,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8095844388008118,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7964628338813782,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7964628338813782,
+          "box": [
+            244.58175659179688,
+            157.37542724609375,
+            419.8271789550781,
+            374.08380126953125
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 52.6
+  },
+  {
+    "time": "2026-12-29T18:20:17.898Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7951909899711609,
+        "box": [
+          242.98583984375,
+          156.32485961914062,
+          417.886474609375,
+          369.6991271972656
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          242.98583984375,
+          156.32485961914062,
+          417.886474609375,
+          369.6991271972656
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7887694239616394,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8095844388008118,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7964628338813782,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7951909899711609,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7951909899711609,
+          "box": [
+            242.98583984375,
+            156.32485961914062,
+            417.886474609375,
+            369.6991271972656
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 55.8
+  },
+  {
+    "time": "2026-12-29T18:20:18.066Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.7909178733825684,
+        "box": [
+          243.77938842773438,
+          157.21395874023438,
+          418.8380432128906,
+          365.0413513183594
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          243.77938842773438,
+          157.21395874023438,
+          418.8380432128906,
+          365.0413513183594
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7887694239616394,
+            "conflict": true
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8095844388008118,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7964628338813782,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7951909899711609,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7909178733825684,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.7909178733825684,
+          "box": [
+            243.77938842773438,
+            157.21395874023438,
+            418.8380432128906,
+            365.0413513183594
+          ]
+        },
+        "stable_class": null,
+        "class_name": "Uncertain",
+        "stable_after_ms": null
+      }
+    ],
+    "processing_ms": 53.1
+  },
+  {
+    "time": "2026-12-29T18:20:18.246Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8053381443023682,
+        "box": [
+          245.0438995361328,
+          157.69593811035156,
+          417.12359619140625,
+          367.9884033203125
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          245.0438995361328,
+          157.69593811035156,
+          417.12359619140625,
+          367.9884033203125
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.8095844388008118,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7964628338813782,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7951909899711609,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7909178733825684,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8053381443023682,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8053381443023682,
+          "box": [
+            245.0438995361328,
+            157.69593811035156,
+            417.12359619140625,
+            367.9884033203125
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 912.5999999977648
+      }
+    ],
+    "processing_ms": 52.9
+  },
+  {
+    "time": "2026-12-29T18:20:18.429Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.8006147742271423,
+        "box": [
+          245.1376953125,
+          157.87435913085938,
+          417.514892578125,
+          372.1410217285156
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          245.1376953125,
+          157.87435913085938,
+          417.514892578125,
+          372.1410217285156
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7964628338813782,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7951909899711609,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7909178733825684,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8053381443023682,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8006147742271423,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.8006147742271423,
+          "box": [
+            245.1376953125,
+            157.87435913085938,
+            417.514892578125,
+            372.1410217285156
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1094.8999999985099
+      }
+    ],
+    "processing_ms": 50.7
+  },
+  {
+    "time": "2026-12-29T18:20:18.628Z",
+    "raw": [
+      {
+        "class_id": 1,
+        "class_name": "Without Helmet",
+        "confidence": 0.804948091506958,
+        "box": [
+          244.15061950683594,
+          158.74456787109375,
+          417.49267578125,
+          373.796875
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": 10,
+        "box": [
+          244.15061950683594,
+          158.74456787109375,
+          417.49267578125,
+          373.796875
+        ],
+        "history": [
+          {
+            "cls": 1,
+            "confidence": 0.7951909899711609,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.7909178733825684,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8053381443023682,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.8006147742271423,
+            "conflict": false
+          },
+          {
+            "cls": 1,
+            "confidence": 0.804948091506958,
+            "conflict": false
+          }
+        ],
+        "first": 5630.800000000745,
+        "raw": {
+          "class_id": 1,
+          "class_name": "Without Helmet",
+          "confidence": 0.804948091506958,
+          "box": [
+            244.15061950683594,
+            158.74456787109375,
+            417.49267578125,
+            373.796875
+          ]
+        },
+        "stable_class": 1,
+        "class_name": "Without Helmet",
+        "stable_after_ms": 1295.199999999255
+      }
+    ],
+    "processing_ms": 52.6
+  }
+]

@@ -10,7 +10,9 @@ htmlcov/
 
 # Virtual environments
 .venv/
+.venv-demo/
 venv/
+.venv-demo/
 env/
 .env/
 
@@ -44,3 +46,105 @@ models/*
 
 # Local logs/reports
 *.log
+
+# Web application dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+
+# Local configuration and verification scratch files
+.env
+.env.*
+!.env.example
+.tmp/
+
+# GitHub / second-laptop presentation: keep local-only outputs out of history.
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.zip.sha256
+*.bak
+*.tmp
+*.temp
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+kaggle.json
+credentials.json
+.ipynb_checkpoints/
+.venv*/
+.tox/
+.nox/
+.pyright/
+.coverage.*
+*.tsbuildinfo
+/submission/
+/data/webcam_adaptation/
+/docs/dataset/adjudication/
+/docs/dataset/duplicate_adjudication.json
+/docs/submission_audit_evidence/
+/docs/**/protected_before.json
+/docs/**/preservation_before.json
+/docs/**/FINAL_PROJECT_STATUS_BEFORE.md
+/docs/validation/**/inputs/
+/docs/validation/**/recovered/
+/docs/validation/**/labels/
+/docs/validation/final_model/false_positive_evidence/
+/docs/application_verification/**/*.png
+/docs/application_verification/**/*.jpg
+/docs/final_implementation/**/browser_live.png
+/docs/final_implementation/**/desktop_live.png
+
+# Retain the three registered, unique application checkpoints and experiment
+# metadata. Generic weights, last.pt, recovery ZIPs and other models stay local.
+!models/experiments/
+models/experiments/*
+!models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/
+!models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/
+!models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/
+!models/experiments/yolov8s_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt
+!models/experiments/yolov8n_cloud_v2_20261229T213751Z_6846b928/training/weights/best.pt
+!models/experiments/yolo11n_cloud_v2_baseline_20261221_r01/best.pt
+models/experiments/**/frozen_manifest.json
+models/experiments/**/progress.json
+
+# A checksum-protected manifest plus ONE validation sample/label for the
+# existing browser/API tests and image demo. This is NOT the full dataset.
+!data/processed/helmet_detection_cloud_v2/
+data/processed/helmet_detection_cloud_v2/*
+!data/processed/helmet_detection_cloud_v2/manifest.json
+!data/processed/helmet_detection_cloud_v2/dataset.yaml
+!data/processed/helmet_detection_cloud_v2/audit.json
+!data/processed/helmet_detection_cloud_v2/images/
+data/processed/helmet_detection_cloud_v2/images/*
+!data/processed/helmet_detection_cloud_v2/images/val/
+data/processed/helmet_detection_cloud_v2/images/val/*
+!data/processed/helmet_detection_cloud_v2/images/val/BikesHelmets303.png
+!data/processed/helmet_detection_cloud_v2/labels/
+data/processed/helmet_detection_cloud_v2/labels/*
+!data/processed/helmet_detection_cloud_v2/labels/val/
+data/processed/helmet_detection_cloud_v2/labels/val/*
+!data/processed/helmet_detection_cloud_v2/labels/val/BikesHelmets303.txt
+
+# Machine-specific credentials, agent state and tool caches
+.aws/
+.ssh/
+.codex/
+.agents/
+.npmrc
+.pypirc
+.netrc
+.cache/
+.vite/
+.eslintcache
+coverage/
+
+# Redundant live monitoring streams (final CSV/metadata are retained)
+models/experiments/**/*.ndjson
